@@ -1,0 +1,110 @@
+[
+ {
+  "date": "2026-12-22",
+  "items": [
+   {
+    "category": "패션 소품",
+    "content_idea": "한국 사람들이 줄 서서 사는 1만 원 스카프 6장을 펼쳐 보여 주는 릴스",
+    "evidence": "관련 인스타그램 릴스 조회수 130만~412만 회 (헤럴드경제 보도)",
+    "evidence_date": "2026-12-13",
+    "evidence_level": "direct",
+    "id": "kr-2026-12-22-b1",
+    "name_ko": "남대문 스카프 6장에 1만 원",
+    "name_orig": "남대문시장 한양사",
+    "price": "6장 1만 원",
+    "regulation": "",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://biz.heraldcorp.com/article/10967678"
+     }
+    ],
+    "why": "남대문시장 스카프 가게 영상이 인스타그램에서 퍼지면서 줄을 서서 사는 물건이 됐다고 기사가 전합니다.",
+    "metric": "릴스 조회 130만~412만"
+   },
+   {
+    "category": "간식",
+    "content_idea": "한국에서 유행하는 젤리 얼려 먹기를 직접 해 보는 짧은 영상",
+    "evidence": "인스타그램 릴스 1편 조회 453,748회. 릴스 1편의 수치라 넓은 유행인지는 확인 못 함",
+    "evidence_date": "2026-12-12 게시, 12-18 집계",
+    "evidence_level": "direct",
+    "id": "kr-2026-12-22-b2",
+    "name_ko": "하리보 파스타바스타 젤리 얼려 먹기",
+    "name_orig": "하리보 파스타바스타",
+    "price": "확인 못 함",
+    "regulation": "식품은 대만 반입·판매 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
+    "sources": [
+     {
+      "label": "릴스 분석 리포트",
+      "url": "https://www.hypenow.io/contents/2026-12-12_2026-12-15/analysis-report"
+     }
+    ],
+    "why": "새로 나온 하리보 젤리를 얼려 먹는 리뷰 릴스가 12월 12일 게시분 음식 분야 1위였습니다.",
+    "embed_url": "https://www.instagram.com/reel/Dg2V72aRn2V/",
+    "metric": "릴스 조회 45만"
+   },
+   {
+    "category": "완구",
+    "content_idea": "손에서 놓기 힘든 장난감이라는 한 줄과 함께 만지는 장면만 보여 주는 영상",
+    "evidence": "인스타그램 릴스 1편 조회 443,532회. 릴스 1편의 수치라 넓은 유행인지는 확인 못 함",
+    "evidence_date": "2026-12-12 게시, 12-18 집계",
+    "evidence_level": "direct",
+    "id": "kr-2026-12-22-b3",
+    "name_ko": "탱글 피젯 토이",
+    "name_orig": "Tangle fidget toy",
+    "price": "확인 못 함",
+    "regulation": "어린이용으로 팔면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
+    "sources": [
+     {
+      "label": "릴스 분석 리포트",
+      "url": "https://www.hypenow.io/contents/2026-12-12_2026-12-15/analysis-report"
+     }
+    ],
+    "why": "손으로 꼬고 푸는 피젯 토이를 보여 주는 릴스가 12월 12일 게시분 홈·리빙 분야 3위였습니다.",
+    "embed_url": "https://www.instagram.com/reel/Dg2W4GRSg9G/",
+    "metric": "릴스 조회 44만"
+   },
+   {
+    "category": "캐릭터 굿즈",
+    "content_idea": "한국의 치이카와 줄 서기 현장과 굿즈 가격을 정리한 카드 게시물",
+    "evidence": "지그재그에서 치이카와 검색량 전년 대비 1850%, 거래액 4127% 증가. SNS 조회수 같은 직접 수치는 기사에 없음",
+    "evidence_date": "2026-12-13",
+    "evidence_level": "indirect",
+    "id": "kr-2026-12-22-b4",
+    "name_ko": "치이카와 굿즈 오픈런 (맥도날드 해피밀 피규어 등)",
+    "name_orig": "먼작귀, ちいかわ",
+    "price": "랏코 키링 정가 2만 7천 원, 되팔이 14만 원대 매물",
+    "regulation": "",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://biz.heraldcorp.com/article/10967678"
+     }
+    ],
+    "why": "9월 극장판 개봉 뒤 굿즈 줄 서기가 이어지고 있습니다. 용산 팝업에는 새벽 3시부터 기다린 사람이 있었고, 맥도날드 해피밀 피규어는 12월 10일과 17일에 나뉘어 나왔습니다.",
+    "metric": "검색량 +1850%"
+   },
+   {
+    "category": "컵·텀블러",
+    "content_idea": "한국 스타벅스 한정 컵 실물과 구하는 방법 소개",
+    "evidence": "스레드에 자기 앞에서 품절됐다는 글이 올라왔다고 기사가 전함. 조회수나 게시물 수는 없음",
+    "evidence_date": "2026-12-13",
+    "evidence_level": "indirect",
+    "id": "kr-2026-12-22-b5",
+    "name_ko": "스타벅스 헬로키티 리유저블 컵",
+    "name_orig": "스타벅스 코리아",
+    "price": "개당 1만~2만 원대",
+    "regulation": "",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://biz.heraldcorp.com/article/10967678"
+     }
+    ],
+    "why": "매장에서 바로 품절되는 굿즈로 기사에 소개됐습니다.",
+    "metric": "품절 보도"
+   }
+  ],
+  "note": "오늘 한국 카드는 SNS 수치가 기사나 분석 리포트에 적힌 것만 골랐습니다."
+ }
+]
