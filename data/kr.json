@@ -1,5 +1,125 @@
 [
  {
+  "date": "2026-12-23",
+  "note": "직접 근거 1개, 간접 근거 4개입니다. 판매량과 검색량 기사는 SNS 조회수가 아니라서 간접 근거로 분류했습니다.",
+  "items": [
+   {
+    "category": "디저트",
+    "name_ko": "머랭롤",
+    "name_orig": "머랭롤 (CU 피스타치오, 라즈베리 요거트)",
+    "price": "CU 4,900원",
+    "why": "밀가루 반죽 대신 머랭 시트를 말아 만든 디저트입니다. 가로수길과 동대문 가게에 줄이 생겼고 CU가 12월 17일부터 편의점 제품으로 내놨습니다.",
+    "evidence_level": "indirect",
+    "evidence": "네이버 검색 관심도가 4일 만에 19에서 100으로 5배 넘게 올랐다는 보도(위키트리). SNS 조회수는 기사에 없음",
+    "evidence_date": "2026-11-26 (CU 출시 기사 2026-12-13)",
+    "metric": "검색 관심도 4일 만에 5배",
+    "embed_url": "https://www.youtube.com/watch?v=c-hmSvuPQzM",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+    "content_idea": "한국에서 줄 서서 사는 머랭롤 단면을 자르는 장면과 편의점 버전 비교",
+    "sources": [
+     {
+      "label": "유행 기사",
+      "url": "https://www.wikitree.co.kr/articles/1177950"
+     },
+     {
+      "label": "CU 출시 기사",
+      "url": "https://viva100.com/article/20261213500170"
+     }
+    ],
+    "id": "kr-2026-12-23-c1",
+    "regulation": ""
+   },
+   {
+    "category": "편의점 간식",
+    "name_ko": "GS25 떡볶퀸 치즈폭탄라볶퀸",
+    "name_orig": "치즈폭탄라볶퀸",
+    "price": "확인 못 함",
+    "why": "구독자 65만 떡볶이 유튜버 떡볶퀸과 GS25가 함께 만든 시리즈입니다. 치즈가 늘어나는 모습 때문에 인증 영상이 많이 올라온다고 기사가 전합니다.",
+    "evidence_level": "indirect",
+    "evidence": "시리즈 누적 판매 150만 개, 치즈폭탄라볶퀸은 출시 약 한 달 만에 30만 개 (GS25 발표, 신아일보). SNS 조회수는 기사에 없음",
+    "evidence_date": "2026-12-20",
+    "metric": "한 달 만에 30만 개",
+    "embed_url": "https://www.youtube.com/shorts/tUOIQzGHvjM",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+    "content_idea": "한국 편의점 치즈 떡볶이의 치즈 늘어나는 장면",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097098"
+     }
+    ],
+    "id": "kr-2026-12-23-c2",
+    "regulation": ""
+   },
+   {
+    "category": "카페 메뉴",
+    "name_ko": "메가MGC커피 컵어묵탕",
+    "name_orig": "엠지씨네 컵어묵탕",
+    "price": "3,300원",
+    "why": "저가 커피 가게에서 파는 컵 어묵탕입니다. 삼진어묵과 함께 만들었고 12월 3일 전국 매장에 나왔습니다.",
+    "evidence_level": "indirect",
+    "evidence": "전국 출시 7일 만에 누적 18만 개 판매 (회사 발표, 한국경제). 온라인 후기가 이어졌다는 언급만 있고 SNS 수치는 없음",
+    "evidence_date": "2026-12-10",
+    "metric": "7일 만에 18만 개",
+    "content_idea": "한국 카페에서 커피 대신 어묵탕을 사 먹는 겨울 풍경",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://www.hankyung.com/article/202612100688g"
+     }
+    ],
+    "id": "kr-2026-12-23-c3",
+    "regulation": ""
+   },
+   {
+    "category": "의류",
+    "name_ko": "다이소 5,000원 니트",
+    "name_orig": "다이소 니트 상의, 니트 긴팔 티",
+    "price": "5,000원",
+    "why": "다이소가 5,000원 균일가로 내놓은 니트입니다. 여성용 상의는 검정과 아이보리 두 색입니다.",
+    "evidence_level": "indirect",
+    "evidence": "상품 페이지를 하루 6,000명 이상이 조회했다는 보도(위키트리). 품절 수량이나 SNS 조회수는 기사에 없음",
+    "evidence_date": "2026-12-15",
+    "metric": "하루 6,000명 조회",
+    "embed_url": "https://www.youtube.com/watch?v=WqVYqp800mE",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+    "content_idea": "한국 다이소에서 5,000원으로 사는 겨울 옷 입어 보기",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://www.wikitree.co.kr/articles/1183475"
+     }
+    ],
+    "id": "kr-2026-12-23-c4",
+    "regulation": ""
+   },
+   {
+    "category": "베이커리",
+    "name_ko": "호떡모찌 베이글 릴스",
+    "name_orig": "호떡모찌 베이글",
+    "price": "확인 못 함",
+    "why": "호떡모찌 베이글을 다룬 릴스가 12월 8~11일 게시분 분류 1위였습니다. 메가MGC커피도 같은 이름의 빵을 12월 10일 내놨지만 릴스 속 제품과 같은지는 확인하지 못했습니다.",
+    "evidence_level": "direct",
+    "evidence": "인스타그램 릴스 조회수 461,182회 (hypenow 분석 리포트, 패션 분류 1위로 표기). 계정과 릴스 주소는 확인 못 함",
+    "evidence_date": "2026-12-08~12-11 게시, 리포트 2026-12-18",
+    "metric": "릴스 조회 46만",
+    "content_idea": "호떡과 모찌를 합친 한국식 베이글을 반으로 가르는 장면",
+    "sources": [
+     {
+      "label": "분석 리포트",
+      "url": "https://www.hypenow.io/contents/2026-12-08_2026-12-11/analysis-report"
+     },
+     {
+      "label": "메가커피 기사",
+      "url": "https://www.hankyung.com/article/202612100688g"
+     }
+    ],
+    "id": "kr-2026-12-23-c5",
+    "regulation": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "items": [
    {

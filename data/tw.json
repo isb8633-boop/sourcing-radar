@@ -1,5 +1,97 @@
 [
  {
+  "date": "2026-12-23",
+  "note": "오늘은 4개입니다. 근거가 있는 다섯 번째 제품을 찾지 못했습니다. 직접 근거 2개, 간접 근거 2개이고 가격은 출처에 없어 대부분 확인하지 못했습니다.",
+  "items": [
+   {
+    "category": "장난감",
+    "name_ko": "바삭 껍질 말랑이 (脆皮捏捏)",
+    "name_orig": "脆皮捏捏",
+    "price": "확인 못 함",
+    "why": "겉껍질이 바삭하게 깨지는 스트레스 해소 장난감입니다. 한 번 깨면 다시 쓸 수 없어 여러 개를 사게 됩니다. 중국에서 시작해 한국과 대만으로 퍼졌다고 합니다.",
+    "evidence_level": "direct",
+    "evidence": "KEYPO 기준 온라인 언급량 14,312건(10/27~11/26), 두 달 전의 약 38배 (DailyView). 페이스북, 유튜브, Threads, 틱톡, 인스타그램, 뉴스 등 포함",
+    "evidence_date": "2026-11-28",
+    "metric": "언급량 1.4만 건, 38배",
+    "embed_url": "https://www.youtube.com/watch?v=7xfEGbA_jy8",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+    "kr_note": "기사에 한국에도 퍼졌다고 나옵니다. 한국 판매 가격은 확인 못 함.",
+    "regulation": "기사에서 신경외과 의사가 검사받지 않은 온라인 제품의 중금속, 프탈레이트, 폼알데하이드 가능성을 경고했습니다. 어린이 제품 안전 인증 확인이 필요합니다.",
+    "sources": [
+     {
+      "label": "분석 기사",
+      "url": "https://dailyview.tw/popular/detail/34240"
+     }
+    ],
+    "id": "tw-2026-12-23-c1"
+   },
+   {
+    "category": "편의점 식품",
+    "name_ko": "세븐일레븐 단백질 간편식",
+    "name_orig": "蛋白質補給 (Simple Fit, 蛋白餐, 蛋白堡, 蛋白麵)",
+    "price": "확인 못 함",
+    "why": "대만 세븐일레븐의 2026년 화제 1위가 단백질 보충 식품이었습니다. 단백질 도시락, 버거, 면 같은 제품군입니다.",
+    "evidence_level": "direct",
+    "evidence": "온라인 언급량 98,721건으로 세븐일레븐 2026 화제 7개 중 1위 (DailyView·KEYPO, TVBS 보도). 집계 기간 2026-01-01~11-29, 제품군 단위",
+    "evidence_date": "2026-12-19",
+    "metric": "언급량 9.8만 건",
+    "kr_note": "제품군 단위라 대조하지 않았습니다.",
+    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://news.tvbs.com.tw/travel/4067729"
+     }
+    ],
+    "id": "tw-2026-12-23-c2"
+   },
+   {
+    "category": "편의점 식품",
+    "name_ko": "세븐일레븐 쯔위 협업 간편식",
+    "name_orig": "周子瑜聯名系列 (麻辣奶油鮮蝦義大利麵 등)",
+    "price": "확인 못 함",
+    "why": "TWICE 쯔위와 협업한 간편식 시리즈가 세븐일레븐 2026년 화제 5위(협업 식음료)에 들었습니다. 매운 크림 새우 파스타가 같은 순위표에 함께 나옵니다.",
+    "evidence_level": "indirect",
+    "evidence": "세븐일레븐 2026 화제 7개 중 5위 '협업 식음료'에 포함 (DailyView·KEYPO, TVBS 보도). 이 항목의 언급량 수치는 공개되지 않음",
+    "evidence_date": "2026-12-19",
+    "metric": "화제 순위 5위",
+    "embed_url": "https://www.youtube.com/watch?v=qe-SAOmdFbE",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+    "kr_note": "대만 한정 협업 제품으로 보이지만 확인 못 함.",
+    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://news.tvbs.com.tw/travel/4067729"
+     }
+    ],
+    "id": "tw-2026-12-23-c3"
+   },
+   {
+    "category": "먹는 법",
+    "name_ko": "홍차 음료에 끓인 탕위안",
+    "name_orig": "麥香紅茶煮湯圓",
+    "price": "확인 못 함",
+    "why": "동지에 먹는 탕위안을 팩 홍차 음료(麥香紅茶)나 밀크티, 두유에 끓여 먹는 방법이 Threads에서 화제가 됐다고 합니다. 굽거나 에어프라이어에 돌리는 방법도 함께 소개됐습니다.",
+    "evidence_level": "indirect",
+    "evidence": "Threads에서 화제가 된 동지 탕위안 먹는 법 4가지로 소개 (DailyView). 조회수나 언급량 수치는 없음",
+    "evidence_date": "2026-12-22",
+    "metric": "Threads 화제, 수치 없음",
+    "embed_url": "https://www.youtube.com/watch?v=RyuCumUrwL0",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+    "kr_note": "제품이 아니라 먹는 방법입니다.",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://dailyview.tw/popular/detail/34331"
+     }
+    ],
+    "id": "tw-2026-12-23-c4",
+    "regulation": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "items": [
    {
