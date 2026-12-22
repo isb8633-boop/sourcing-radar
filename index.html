@@ -57,17 +57,28 @@ main{flex:1;min-height:0;display:flex;flex-direction:column}
 .pills::-webkit-scrollbar{display:none}
 .pills button{flex:none;border:0;border-radius:999px;padding:0 14px;min-height:36px;font-size:14px;font-weight:600;background:var(--surface);color:var(--muted)}
 .pills button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
-.rank{list-style:none;margin:0;padding:0 0 4px;display:flex;flex-direction:column;gap:10px;overflow-y:auto;flex:1;min-height:0}
-.rank li{display:grid;grid-template-columns:34px 1fr auto;gap:4px 10px;align-items:center;background:var(--surface);border-radius:20px;padding:14px 12px 14px 16px;box-shadow:0 1px 2px rgba(23,26,29,.05)}
-.rank .n{font-family:var(--font-mark);font-size:22px;font-weight:600;color:var(--accent);grid-row:1/3}
-.rank .open{all:unset;cursor:pointer;display:block;font-weight:700;font-size:16px;letter-spacing:-.02em;line-height:1.35}
-.rank .sub{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px;color:var(--muted)}
+.rank{list-style:none;margin:0 -18px;padding:0 18px 8px;display:flex;flex-direction:column;gap:18px;overflow-y:auto;flex:1;min-height:0}
+.feed{background:var(--surface);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);flex-shrink:0}
+.feed .embed{border-radius:0}
+.poster{aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:18px 20px;background:linear-gradient(135deg,var(--warn-bg),var(--none-bg));position:relative}
+.poster.direct{background:linear-gradient(135deg,var(--tint),var(--none-bg))}
+.poster .pn{position:absolute;top:10px;right:18px;font-family:var(--font-mark);font-size:64px;font-weight:600;line-height:1;color:var(--ink);opacity:.12}
+.poster .pm{font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1.25}
+.poster .ps{font-size:12.5px;color:var(--muted)}
+.fb{padding:14px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.ft{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ft .n{font-family:var(--font-mark);font-size:17px;font-weight:600;color:var(--accent)}
+.feed .open{all:unset;cursor:pointer;display:block;font-weight:800;font-size:20px;letter-spacing:-.03em;line-height:1.3}
+.fw{margin:0;font-size:14.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fnote{margin:0;font-size:12px;color:var(--warn)}
+.fs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:2px}
+.fs .heart{margin-left:auto;border:0;background:var(--bg);width:44px;height:44px;border-radius:50%;font-size:20px;color:var(--muted)}
+.fs .heart[aria-pressed="true"]{color:#C2413B;background:var(--tint)}
+.more{align-self:flex-start;border:0;background:transparent;padding:6px 0 0;font-size:13.5px;font-weight:600;color:var(--accent);min-height:32px}
 .badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--none-bg);color:var(--muted)}
 .badge.direct{background:var(--tint);color:var(--accent)}
 .badge.indirect{background:var(--warn-bg);color:var(--warn)}
-.rank .heart{grid-row:1/3;grid-column:3;border:0;background:transparent;width:44px;height:44px;border-radius:50%;font-size:20px;color:var(--line)}
-.rank .heart[aria-pressed="true"]{color:var(--accent)}
-.start{min-height:54px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:16px}
+.start{min-height:46px;flex-shrink:0;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:16px}
 .deckbar{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .back-btn{border:0;background:transparent;color:var(--muted);font-weight:600;font-size:14px;min-height:36px;padding:0}
 .progress{display:flex;gap:6px;justify-content:center}
@@ -101,15 +112,17 @@ h2{font-size:25px;line-height:1.28;margin:0;font-weight:800;letter-spacing:-.035
 .embed iframe{display:block;width:100%!important;min-width:0!important;margin:0!important;border:0!important}
 .embed .instagram-media{margin:0!important;min-width:0!important;width:100%!important;max-width:100%!important;border:0!important;box-shadow:none!important;padding:14px 16px}
 .embed .instagram-media a{color:var(--accent);font-weight:600;text-decoration:none;font-size:14px}
-.yt{aspect-ratio:9/16;max-height:420px;width:100%}
+.yt{aspect-ratio:16/9;width:100%}
+.yt.tall{aspect-ratio:9/16;max-height:540px}
 .facts{display:flex;flex-direction:column;gap:8px;margin:0}
 .facts div{display:flex;gap:12px;font-size:14.5px}
 .facts dt{color:var(--muted);flex:0 0 76px}
 .facts dd{margin:0;flex:1}
 .facts .warn dd{color:var(--warn)}
-.sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.sources{display:flex;flex-wrap:wrap;gap:8px}
 a.src{display:inline-flex;align-items:center;gap:6px;padding:0 16px;min-height:44px;border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
 a.src:first-of-type{background:var(--ink);color:var(--surface)}
+.embed+.sources,.fnote+.sources{margin-top:-2px}
 a.src small{font-weight:500;font-size:12px;opacity:.7}
 .nosrc{font-size:13px;color:var(--muted);margin:0}
 .actions{display:flex;gap:10px}
@@ -154,7 +167,7 @@ a.src small{font-weight:500;font-size:12px;opacity:.7}
         <button class="start" id="btn-start" type="button">넘겨 보며 고르기</button>
       </div>
       <div class="mode" id="deck-mode" hidden>
-        <div class="deckbar"><button class="back-btn" id="btn-list" type="button">← 순위 목록</button><div class="progress" id="progress" aria-hidden="true"></div></div>
+        <div class="deckbar"><button class="back-btn" id="btn-list" type="button">← 목록</button><div class="progress" id="progress" aria-hidden="true"></div></div>
         <div class="deck" id="deck"></div>
         <div class="actions" id="actions" hidden>
           <button class="pass" id="btn-pass" type="button">넘기기</button>
@@ -170,6 +183,6 @@ a.src small{font-weight:500;font-size:12px;opacity:.7}
   </main>
 </div>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

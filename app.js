@@ -84,9 +84,11 @@
       return box;
     }
     if((m=YT.exec(u))){
-      var b=el("div","embed");var f=document.createElement("iframe");f.className="yt";
-      f.src="https://www.youtube-nocookie.com/embed/"+m[1];f.loading="lazy";f.title="영상";
-      f.setAttribute("allow","encrypted-media; picture-in-picture");f.setAttribute("allowfullscreen","");
+      var b=el("div","embed");var f=document.createElement("iframe");
+      f.className=u.indexOf("/shorts/")>0?"yt tall":"yt";
+      f.src="https://www.youtube-nocookie.com/embed/"+m[1]+"?playsinline=1&rel=0";f.loading="lazy";f.title="영상";
+      f.referrerPolicy="strict-origin-when-cross-origin";
+      f.setAttribute("allow","encrypted-media; picture-in-picture; fullscreen");f.setAttribute("allowfullscreen","");
       b.appendChild(f);return b;
     }
     return null;
@@ -111,28 +113,56 @@
     })}
     today.items.forEach(function(it,i){
       if(catFilter&&it.category!==catFilter)return;
-      var li=el("li");
-      li.appendChild(el("span","n",String(i+1)));
+      var li=el("li","feed");
+      var lv=EV_LABEL[it.evidence_level]?it.evidence_level:"none";
+      var emb=buildEmbed(it.embed_url);
+      if(emb){li.appendChild(emb)}
+      else{
+        var po=el("div","poster "+lv);
+        po.appendChild(el("span","pn",pad(i+1)));
+        po.appendChild(el("span","pm",it.metric||EV_LABEL[lv]));
+        po.appendChild(el("span","ps","올릴 수 있는 영상을 찾지 못했습니다. 아래 출처에서 확인하세요."));
+        li.appendChild(po);
+      }
+      var body=el("div","fb");
+      var top=el("div","ft");
+      top.appendChild(el("span","n",pad(i+1)));
+      if(it.category)top.appendChild(el("span","cat",it.category));
+      top.appendChild(el("span","badge "+lv,it.metric||(lv==="direct"?"직접 근거":lv==="indirect"?"간접 근거":"근거 없음")));
+      body.appendChild(top);
       var open=el("button","open",it.name_ko||"");open.type="button";
       open.addEventListener("click",function(){idx=i;review=true;setMode("deck");renderToday()});
-      li.appendChild(open);
+      body.appendChild(open);
+      if(it.why)body.appendChild(el("p","fw",it.why));
+      if(emb&&it.embed_note)body.appendChild(el("p","fnote",it.embed_note));
+      var row=el("div","fs");
+      var links=[];
+      (it.sources||[]).forEach(function(x){var u=safeUrl(x&&x.url);if(u)links.push({t:"출처 열기",u:u})});
+      var eu=safeUrl(it.embed_url);if(emb&&eu)links.push({t:"영상 원본",u:eu});
+      links.slice(0,3).forEach(function(l){
+        var a=el("a","src");a.href=l.u;a.target="_blank";a.rel="noopener noreferrer";
+        a.appendChild(el("span",null,l.t+" ↗"));a.appendChild(el("small",null,host(l.u)));row.appendChild(a);
+      });
+      if(!links.length)row.appendChild(el("p","nosrc","열 수 있는 출처 링크가 없습니다."));
       var liked=picks[it.id]&&picks[it.id].decision==="like";
       var heart=el("button","heart",liked?"♥":"♡");heart.type="button";
       heart.setAttribute("aria-pressed",liked?"true":"false");heart.setAttribute("aria-label",liked?"관심 해제":"관심에 담기");
       heart.addEventListener("click",function(){
         var on=!(picks[it.id]&&picks[it.id].decision==="like");
         picks[it.id]={itemId:it.id,region:region,date:today.date,name:it.name_ko||"",decision:on?"like":"pass",at:new Date().toISOString()};
-        saveLocal();renderList();renderSaved();
+        saveLocal();
+        heart.textContent=on?"♥":"♡";heart.setAttribute("aria-pressed",on?"true":"false");heart.setAttribute("aria-label",on?"관심 해제":"관심에 담기");
+        renderSaved();
       });
-      li.appendChild(heart);
-      var sub=el("div","sub");
-      var lv=EV_LABEL[it.evidence_level]?it.evidence_level:"none";
-      sub.appendChild(el("span","badge "+lv,it.metric||(lv==="direct"?"직접 근거":lv==="indirect"?"간접 근거":"근거 없음")));
-      if(it.category)sub.appendChild(el("span",null,it.category));
-      if(it.embed_url)sub.appendChild(el("span",null,"릴스 있음"));
-      li.appendChild(sub);
+      row.appendChild(heart);
+      body.appendChild(row);
+      var more=el("button","more","근거와 자세한 내용 보기");more.type="button";
+      more.addEventListener("click",function(){idx=i;review=true;setMode("deck");renderToday()});
+      body.appendChild(more);
+      li.appendChild(body);
       rank.appendChild(li);
     });
+    if(rank.querySelector("[data-ig]"))igProcess();
   }
   function showStatus(msg){
     var deck=$("deck");deck.textContent="";
@@ -159,6 +189,18 @@
     c.appendChild(el("h2",null,it.name_ko||""));
     if(it.name_orig)c.appendChild(el("p","orig",it.name_orig));
     var emb=buildEmbed(it.embed_url);if(emb)c.appendChild(emb);
+    if(emb&&it.embed_note)c.appendChild(el("p","fnote",it.embed_note));
+    var src=el("div","sources");var count=0;
+    var eu2=safeUrl(it.embed_url);
+    (it.sources||[]).concat(emb&&eu2?[{label:"영상 원본",url:eu2}]:[]).forEach(function(s){
+      var u=safeUrl(s&&s.url);if(!u)return;
+      var a=el("a","src");a.href=u;a.target="_blank";a.rel="noopener noreferrer";
+      a.appendChild(el("span",null,(s.label||"원본 보기")+" ↗"));
+      a.appendChild(el("small",null,host(u)));
+      src.appendChild(a);count++;
+    });
+    if(!count)src.appendChild(el("p","nosrc","열 수 있는 출처 링크가 없습니다."));
+    c.appendChild(src);
     if(it.why)c.appendChild(el("p","why",it.why));
     var lv=EV_LABEL[it.evidence_level]?it.evidence_level:"none";
     var ev=el("div","ev "+lv);
@@ -173,16 +215,6 @@
     add("콘텐츠",it.content_idea);
     add("규제 확인",it.regulation,"warn");
     if(dl.children.length)c.appendChild(dl);
-    var src=el("div","sources");var count=0;
-    (it.sources||[]).forEach(function(s){
-      var u=safeUrl(s&&s.url);if(!u)return;
-      var a=el("a","src");a.href=u;a.target="_blank";a.rel="noopener noreferrer";
-      a.appendChild(el("span",null,(s.label||"원본 보기")+" ↗"));
-      a.appendChild(el("small",null,host(u)));
-      src.appendChild(a);count++;
-    });
-    if(!count)src.appendChild(el("p","nosrc","열 수 있는 출처 링크가 없습니다."));
-    c.appendChild(src);
     return c;
   }
   function renderToday(){
