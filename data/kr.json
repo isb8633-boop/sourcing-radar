@@ -1,5 +1,125 @@
 [
  {
+  "date": "2026-12-24",
+  "note": "직접 근거 2개, 간접 근거 3개입니다. 딸기시루와 과일 찹쌀떡은 같은 기사에서 확인했습니다.",
+  "items": [
+   {
+    "category": "라면",
+    "name_ko": "오뚜기 스낵면 누룽지",
+    "name_orig": "오뚜기 스낵면 누룽지",
+    "price": "확인 못 함",
+    "why": "스낵면에 누룽지를 넣은 신제품입니다. 리뷰 영상 조회수가 닷새 만에 두 배 가까이 늘었다고 기사가 전합니다.",
+    "evidence_level": "direct",
+    "evidence": "관련 유튜브 영상 조회수가 12월 18일 363,123회에서 23일 692,780회로 약 1.9배 (미디어펜). 어느 영상들의 합계인지는 기사에 자세히 없음",
+    "evidence_date": "2026-12-23",
+    "metric": "유튜브 조회 69만",
+    "embed_url": "https://www.youtube.com/watch?v=T2YlhgT3IC4",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+    "content_idea": "한국 신상 라면에 누룽지가 들어간 모습과 끓이는 장면",
+    "regulation": "라면은 수입 신고와 표시 기준 확인이 필요합니다.",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://www.mediapen.com/news/view/1146838"
+     }
+    ],
+    "id": "kr-2026-12-24-d1"
+   },
+   {
+    "category": "케이크",
+    "name_ko": "배스킨라빈스 스노우 모찌 트리 케이크",
+    "name_orig": "스노우 모찌 트리",
+    "price": "36,000원",
+    "why": "배스킨라빈스의 크리스마스 아이스크림 케이크입니다. 해외 인플루언서의 매장 방문 영상이 크게 퍼졌고, 사전 예약 판매 순위 2위였습니다.",
+    "evidence_level": "direct",
+    "evidence": "해외 인플루언서의 배스킨라빈스 매장 리뷰 영상 1,469만 회, 해외 디저트 계정의 케이크 먹는 영상 286만 회 (한국경제). 플랫폼 이름은 기사에 없음",
+    "evidence_date": "2026-11-27",
+    "metric": "리뷰 영상 1,469만 회",
+    "embed_url": "https://www.youtube.com/watch?v=mnMjbz39sFQ",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+    "content_idea": "한국에서 크리스마스에 아이스크림 케이크를 통째로 퍼 먹는 문화 소개",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://www.hankyung.com/article/202611275054g"
+     },
+     {
+      "label": "판매 순위 기사",
+      "url": "https://www.segye.com/newsView/20261219502290"
+     }
+    ],
+    "id": "kr-2026-12-24-d2",
+    "regulation": ""
+   },
+   {
+    "category": "케이크",
+    "name_ko": "성심당 딸기시루",
+    "name_orig": "성심당 딸기시루",
+    "price": "확인 못 함",
+    "why": "대전 성심당의 겨울 한정 딸기 케이크입니다. 최근 일주일 식품·외식 화제 1위로 꼽혔고, 2.3kg 큰 제품은 케익부띠끄 본점에서만 팝니다.",
+    "evidence_level": "indirect",
+    "evidence": "구매 후기 기준 결제까지 40분, 받기까지 20분 더 대기 (미디어펜). SNS 조회수나 언급량 수치는 기사에 없음",
+    "evidence_date": "2026-12-23",
+    "metric": "결제까지 40분 줄",
+    "embed_url": "https://www.youtube.com/watch?v=5IbkHoxVvVY",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+    "content_idea": "한국에서 케이크 하나 사려고 줄 서는 풍경과 딸기가 쏟아지는 단면",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://www.mediapen.com/news/view/1146838"
+     }
+    ],
+    "id": "kr-2026-12-24-d3",
+    "regulation": ""
+   },
+   {
+    "category": "뷰티",
+    "name_ko": "다이소 바다포도 시트팩",
+    "name_orig": "다이소 바다포도 시트팩 80매",
+    "price": "5,000원",
+    "why": "다이소에서 5,000원에 80매가 든 시트팩입니다. 한 사람당 2개로 구매를 제한할 만큼 재입고 때마다 빨리 팔린다고 합니다.",
+    "evidence_level": "indirect",
+    "evidence": "9월 말까지 160만 개 넘게 판매, 12월 초 재입고 알림 신청 50,575명 (아시아경제). SNS 조회수는 기사에 없음",
+    "evidence_date": "2026-12-21",
+    "metric": "재입고 알림 5만 명",
+    "embed_url": "https://www.youtube.com/shorts/zhGB8rWBfAk",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+    "content_idea": "한국 다이소에서 구하기 어려운 5,000원 팩 사용 장면",
+    "regulation": "화장품은 수출입 시 성분과 표시 규정 확인이 필요합니다.",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://view.asiae.co.kr/visual-news/article/2026122100133224569"
+     }
+    ],
+    "id": "kr-2026-12-24-d4"
+   },
+   {
+    "category": "디저트",
+    "name_ko": "과일 찹쌀떡",
+    "name_orig": "과일 찹쌀떡",
+    "price": "확인 못 함",
+    "why": "과일을 통째로 넣은 찹쌀떡입니다. 디저트 검색량 집계에서 머랭롤을 제치고 1위였습니다.",
+    "evidence_level": "indirect",
+    "evidence": "최근 30일 디저트 검색량 1위 (디저트레이더 집계, 미디어펜 인용). 2위 머랭롤이 406,980회이고 과일 찹쌀떡의 수치는 기사에 없음",
+    "evidence_date": "2026-12-23",
+    "metric": "디저트 검색량 1위",
+    "embed_url": "https://www.youtube.com/watch?v=2lrUIqe8iLA",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+    "content_idea": "과일 찹쌀떡을 반으로 자르는 단면 영상",
+    "regulation": "유명 가게의 위생 적발을 다룬 뉴스 제목이 검색에 보였습니다. 내용은 확인하지 못했으니 특정 가게를 소개할 때는 확인이 필요합니다.",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://www.mediapen.com/news/view/1146838"
+     }
+    ],
+    "id": "kr-2026-12-24-d5"
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "note": "직접 근거 1개, 간접 근거 4개입니다. 판매량과 검색량 기사는 SNS 조회수가 아니라서 간접 근거로 분류했습니다.",
   "items": [
