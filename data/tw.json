@@ -1,113 +1,222 @@
 [
  {
   "date": "2026-12-24",
-  "note": "5개 모두 간접 근거입니다. 순위만 공개되고 언급량 수치는 없는 자료들이고, 뷰티 순위는 9월 발표(집계 6월까지)라 최신이 아닙니다. 대만에서 제품 단위로 최근 SNS 수치가 적힌 자료는 오늘 찾지 못했습니다.",
+  "window": "2026-12-17~2026-12-24",
+  "note": "최근 1주일(12월 17~24일) 안에 근거가 나온 10개입니다. 순위는 수치가 있는 것을 앞에 두고 제가 매긴 것이고 공식 집계가 아닙니다. 대만은 제품 단위 SNS 수치가 드물어 5위부터는 품목 단위 자료나 수치 없는 화제 소개이고, 세븐일레븐 3개는 같은 기사에서 나왔습니다.",
   "items": [
    {
-    "category": "뷰티",
-    "name_ko": "NARUKO 티트리 블랙 마스크팩",
-    "name_orig": "NARUKO 茶樹神奇痘痘黑面膜",
+    "category": "편의점 식품",
+    "name_ko": "세븐일레븐 단백질 간편식",
+    "name_orig": "蛋白質補給 (Simple Fit, 蛋白餐, 蛋白堡, 蛋白麵)",
     "price": "확인 못 함",
-    "why": "대만 브랜드 NARUKO의 티트리 마스크팩입니다. 대만 드럭스토어 화장품 언급량 시상에서 마스크팩 부문 1위였습니다.",
+    "why": "대만 세븐일레븐의 2026년 화제 1위가 단백질 보충 식품이었습니다. 단백질 도시락, 버거, 면 같은 제품군입니다.",
+    "evidence_level": "direct",
+    "evidence": "온라인 언급량 98,721건으로 세븐일레븐 2026 화제 7개 중 1위 (DailyView·KEYPO, TVBS 보도). 집계 기간 2026-01-01~11-29, 제품군 단위",
+    "evidence_date": "2026-12-19",
+    "metric": "언급량 9.8만 건",
+    "kr_note": "제품군 단위라 대조하지 않았습니다.",
+    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://news.tvbs.com.tw/travel/4067729"
+     }
+    ],
+    "id": "tw-2026-12-23-c2"
+   },
+   {
+    "category": "편의점 식품",
+    "name_ko": "세븐일레븐 쯔위 협업 간편식",
+    "name_orig": "周子瑜聯名系列 (麻辣奶油鮮蝦義大利麵 등)",
+    "price": "확인 못 함",
+    "why": "TWICE 쯔위와 협업한 간편식 시리즈가 세븐일레븐 2026년 화제 5위(협업 식음료)에 들었습니다. 매운 크림 새우 파스타가 같은 순위표에 함께 나옵니다.",
     "evidence_level": "indirect",
-    "evidence": "Marie Claire 대만판 '美妝聲量百大賞' 마스크팩 부문 1위. QSearch 소셜 데이터(페이스북, 인스타그램, Threads, 유튜브 등) 기준, 집계 2025-10-01~2026-06-30. 수치는 공개되지 않음",
-    "evidence_date": "2026-09-24 발표",
-    "metric": "마스크팩 부문 1위",
-    "embed_url": "https://www.youtube.com/watch?v=tBHtPEE_RY8",
+    "evidence": "세븐일레븐 2026 화제 7개 중 5위 '협업 식음료'에 포함 (DailyView·KEYPO, TVBS 보도). 이 항목의 언급량 수치는 공개되지 않음",
+    "evidence_date": "2026-12-19",
+    "metric": "화제 순위 5위",
+    "embed_url": "https://www.youtube.com/watch?v=qe-SAOmdFbE",
     "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "kr_note": "확인 못 함",
-    "regulation": "화장품 수입은 책임판매업 등록과 성분 확인이 필요합니다.",
+    "kr_note": "대만 한정 협업 제품으로 보이지만 확인 못 함.",
+    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
     "sources": [
      {
-      "label": "시상 기사",
-      "url": "https://www.marieclaire.com.tw/beauty/make-up/95895"
+      "label": "기사 보기",
+      "url": "https://news.tvbs.com.tw/travel/4067729"
      }
     ],
-    "id": "tw-2026-12-24-d1"
+    "id": "tw-2026-12-23-c3"
    },
    {
-    "category": "뷰티",
-    "name_ko": "FreshO2 보습 립밤 (小方糖)",
-    "name_orig": "FreshO2 超補水護唇小方糖",
+    "id": "tw-2026-12-24-e1",
+    "category": "편의점 식품",
+    "name_ko": "세븐일레븐 두바이 초콜릿·피스타치오 디저트",
+    "name_orig": "杜拜巧克力Q餅, 杜拜巧克力大福, 開心果泡芙",
     "price": "확인 못 함",
-    "why": "대만 브랜드 FreshO2의 각설탕 모양 립밤입니다. 같은 시상에서 입술·볼·눈 화장 부문 1위였습니다.",
+    "why": "대만 세븐일레븐 2026년 화제 3위가 피스타치오와 두바이 초콜릿 디저트였습니다. 한국에서 먼저 유행한 품목이라 한국 제품과 비교하는 소재가 됩니다.",
     "evidence_level": "indirect",
-    "evidence": "Marie Claire 대만판 '美妝聲量百大賞' 입술·볼·눈 화장 부문 1위. QSearch 소셜 데이터 기준, 집계 2025-10-01~2026-06-30. 수치는 공개되지 않음",
-    "evidence_date": "2026-09-24 발표",
-    "metric": "립 부문 1위",
-    "kr_note": "확인 못 함",
-    "regulation": "화장품 수입은 책임판매업 등록과 성분 확인이 필요합니다.",
+    "evidence": "세븐일레븐 2026 화제 7개 중 3위 (DailyView·KEYPO, TVBS 보도, 집계 2026-01-01~11-29). 이 항목의 수치는 공개되지 않음",
+    "evidence_date": "2026-12-19",
+    "metric": "화제 순위 3위",
+    "kr_note": "두바이 초콜릿 디저트는 한국에도 많습니다.",
+    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
     "sources": [
      {
-      "label": "시상 기사",
-      "url": "https://www.marieclaire.com.tw/beauty/make-up/95895"
+      "label": "기사 보기",
+      "url": "https://news.tvbs.com.tw/travel/4067729"
      }
-    ],
-    "id": "tw-2026-12-24-d2"
+    ]
    },
    {
-    "category": "시즌 선물",
-    "name_ko": "SABON 크리스마스 카운트다운 캘린더",
-    "name_orig": "SABON 聖誕倒數月曆",
-    "price": "24일용 8,880대만달러, 7일용 3,080대만달러",
-    "why": "하루에 한 칸씩 여는 크리스마스 캘린더입니다. 대만 온라인 언급량 상위 10개 가운데 4위였습니다. 올해 시즌은 오늘로 끝나니 내년 준비용 참고로 보세요.",
+    "category": "먹는 법",
+    "name_ko": "홍차 음료에 끓인 탕위안",
+    "name_orig": "麥香紅茶煮湯圓",
+    "price": "확인 못 함",
+    "why": "동지에 먹는 탕위안을 팩 홍차 음료(麥香紅茶)나 밀크티, 두유에 끓여 먹는 방법이 Threads에서 화제가 됐다고 합니다. 굽거나 에어프라이어에 돌리는 방법도 함께 소개됐습니다.",
     "evidence_level": "indirect",
-    "evidence": "KEYPO 기준 크리스마스 캘린더 언급량 TOP10 중 4위 (DailyView, 집계 2026-08-05~11-04). 순위만 공개, 수치 없음",
-    "evidence_date": "2026-11-11",
-    "metric": "캘린더 언급량 4위",
-    "embed_url": "https://www.youtube.com/watch?v=pGt9mWAdGHQ",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 올해 제품인지, 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "kr_note": "SABON은 한국에도 매장이 있는 브랜드입니다. 같은 제품의 한국 판매는 확인 못 함.",
+    "evidence": "Threads에서 화제가 된 동지 탕위안 먹는 법 4가지로 소개 (DailyView). 조회수나 언급량 수치는 없음. 12월 22~23일 24시간 화제 1위가 동지 탕위안 관련 Threads 글로 언급 2,310건 (DailyView 12/23, 먹는 법이 아니라 별자리별 개수 글)",
+    "evidence_date": "2026-12-22",
+    "metric": "Threads 화제, 수치 없음",
+    "embed_url": "https://www.youtube.com/watch?v=RyuCumUrwL0",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+    "kr_note": "제품이 아니라 먹는 방법입니다.",
     "sources": [
      {
-      "label": "순위 기사",
-      "url": "https://udn.com/news/story/7270/9870801"
+      "label": "기사 보기",
+      "url": "https://dailyview.tw/popular/detail/34331"
+     },
+     {
+      "label": "화제 순위",
+      "url": "https://dailyview.tw/popular/detail/34335"
      }
     ],
-    "id": "tw-2026-12-24-d3",
+    "id": "tw-2026-12-23-c4",
     "regulation": ""
    },
    {
-    "category": "시즌 선물",
-    "name_ko": "ACE 크리스마스 카운트다운 캘린더",
-    "name_orig": "ACE 聖誕倒數月曆",
-    "price": "599대만달러",
-    "why": "같은 순위에서 3위였고, 상위 10개 가운데 가격이 가장 낮습니다. 명품 화장품 캘린더 사이에서 저가 제품이 상위에 든 점이 눈에 띕니다.",
+    "category": "품목 단위",
+    "evidence": "OpView 소셜 데이터(토론 게시판, SNS, 뉴스, 블로그) 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님. 언급 수치는 공개되지 않음",
+    "evidence_date": "2026-12-21 발표 (집계 2025-12-01~2026-12-21)",
     "evidence_level": "indirect",
-    "evidence": "KEYPO 기준 크리스마스 캘린더 언급량 TOP10 중 3위 (DailyView, 집계 2026-08-05~11-04). 순위만 공개, 수치 없음. 구성품은 확인 못 함",
-    "evidence_date": "2026-11-11",
-    "metric": "캘린더 언급량 3위",
-    "kr_note": "확인 못 함",
+    "id": "tw-2026-12-22-b1",
+    "kr_note": "품목 단위라 대조하지 않았습니다.",
+    "name_ko": "가방에 다는 인형·키링",
+    "name_orig": "吊飾／鑰匙圈",
+    "price": "",
+    "regulation": "",
     "sources": [
      {
-      "label": "순위 기사",
-      "url": "https://udn.com/news/story/7270/9870801"
+      "label": "분석 자료 보기",
+      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
      }
     ],
-    "id": "tw-2026-12-24-d4",
-    "regulation": ""
+    "why": "대만 온라인에서 많이 언급된 크리스마스 교환 선물 10개 품목에 들었습니다. 가방 장식 유행과 이어져 있고 귀여운 작은 인형이 많다고 합니다.",
+    "metric": "언급량 상위 10 품목",
+    "embed_url": "https://www.youtube.com/shorts/8g3KbIfkxsA",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
    },
    {
-    "category": "식품",
-    "name_ko": "퉁이 러우짜오 라면",
-    "name_orig": "統一肉燥麵",
-    "price": "확인 못 함",
-    "why": "대만 사람들이 야식으로 많이 말한 품목에 라면이 들었고, 기사에서 달걀을 넣어 먹는 퉁이 러우짜오 라면이 대표로 언급됐습니다.",
+    "category": "품목 단위",
+    "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
+    "evidence_date": "2026-12-21 발표",
     "evidence_level": "indirect",
-    "evidence": "OpView 소셜 데이터 기준 야식 품목 언급량 TOP10에 라면 포함 (Social Lab, 집계 2026-08-10~11-10). 품목 단위이고 수치 없음",
-    "evidence_date": "2026-12-07",
-    "metric": "야식 언급량 상위 10",
-    "embed_url": "https://www.youtube.com/shorts/gZ4N-4-WJsU",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "kr_note": "확인 못 함",
-    "regulation": "육류 성분이 든 라면은 수입 검역 제한이 있을 수 있어 확인이 필요합니다.",
+    "id": "tw-2026-12-22-b2",
+    "kr_note": "품목 단위라 대조하지 않았습니다.",
+    "name_ko": "피규어·블라인드 박스",
+    "name_orig": "公仔／盲盒",
+    "price": "",
+    "regulation": "어린이용이면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
     "sources": [
      {
-      "label": "분석 자료",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E6%B7%B1%E5%A4%9C%E5%98%B4%E9%A5%9E%E5%90%83%E4%BB%80%E9%BA%BC%EF%BC%9F-%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0top10%E3%80%8C%E5%AE%B5%E5%A4%9C%E5%93%81%E9%A0%85%E3%80%8D%E4%B8%80%E6%AC%A1%E7%9C%8B/"
+      "label": "분석 자료 보기",
+      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
      }
     ],
-    "id": "tw-2026-12-24-d5"
+    "why": "열기 전까지 모르는 재미로 인기라고 합니다. 같은 자료의 교환 선물 상위 10개 품목에 들었습니다.",
+    "metric": "언급량 상위 10 품목",
+    "embed_url": "https://www.youtube.com/shorts/Pqoflf2xQYY",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+   },
+   {
+    "category": "품목 단위",
+    "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
+    "evidence_date": "2026-12-21 발표",
+    "evidence_level": "indirect",
+    "id": "tw-2026-12-22-b3",
+    "kr_note": "품목 단위라 대조하지 않았습니다.",
+    "name_ko": "복고풍 필름 카메라, 일회용 카메라",
+    "name_orig": "復古底片相機",
+    "price": "",
+    "regulation": "",
+    "sources": [
+     {
+      "label": "분석 자료 보기",
+      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+     }
+    ],
+    "why": "누구나 쓸 수 있다는 이유로 일회용 필름 카메라가 선물로 언급됩니다. 같은 자료의 상위 10개 품목에 들었습니다.",
+    "metric": "언급량 상위 10 품목",
+    "embed_url": "https://www.youtube.com/watch?v=oKxNw2Xk-aI",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+   },
+   {
+    "category": "품목 단위",
+    "evidence": "OpView 소셜 데이터 기준 언급량 1위 품목. 품목 단위이고 특정 제품이 아님",
+    "evidence_date": "2026-12-21 발표",
+    "evidence_level": "indirect",
+    "id": "tw-2026-12-22-b4",
+    "kr_note": "품목 단위라 대조하지 않았습니다.",
+    "name_ko": "향초·디퓨저·소용량 향수 세트",
+    "name_orig": "香水／香氛",
+    "price": "",
+    "regulation": "향수와 화장품류는 수입 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
+    "sources": [
+     {
+      "label": "분석 자료 보기",
+      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+     }
+    ],
+    "why": "교환 선물 언급 1위 품목입니다. 누가 받아도 무난하다는 반응과 향은 취향을 탄다는 반응이 함께 있습니다.",
+    "metric": "언급량 상위 10 품목"
+   },
+   {
+    "category": "품목 단위",
+    "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
+    "evidence_date": "2026-12-21 발표",
+    "evidence_level": "indirect",
+    "id": "tw-2026-12-22-b5",
+    "kr_note": "품목 단위라 대조하지 않았습니다.",
+    "name_ko": "에센셜 오일 수제 비누, 향 비누",
+    "name_orig": "精油手工皂、香氛皂",
+    "price": "",
+    "regulation": "비누는 화장품류로 분류될 수 있어 수입 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
+    "sources": [
+     {
+      "label": "분석 자료 보기",
+      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+     }
+    ],
+    "why": "같은 자료의 교환 선물 상위 10개 품목에 들었습니다.",
+    "metric": "언급량 상위 10 품목"
+   },
+   {
+    "id": "tw-2026-12-24-e2",
+    "category": "생활용품",
+    "name_ko": "코스트코 사블론 소독액",
+    "name_orig": "好市多 沙威隆消毒藥水",
+    "price": "확인 못 함",
+    "why": "코스트코에서 파는 소독액을 바닥 닦기와 빨래에 쓰는 방법을 공유한 글이 화제가 됐다고 합니다.",
+    "evidence_level": "indirect",
+    "evidence": "온라인에서 활용법 공유가 화제라는 소개 (DailyView). 조회수나 언급량 수치는 없음",
+    "evidence_date": "2026-12-21",
+    "metric": "화제, 수치 없음",
+    "kr_note": "확인 못 함",
+    "regulation": "소독제는 의약외품 또는 생활화학제품 규제 대상이라 개인 판매가 어렵습니다.",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://dailyview.tw/popular/detail/34300"
+     }
+    ]
    }
   ]
  },

@@ -103,8 +103,9 @@
     $("btn-start").hidden=false;
     var d=0,n=0;today.items.forEach(function(it){if(it.evidence_level==="direct")d++;else n++});
     var s=$("summary");s.textContent="";
-    s.appendChild(el("b",null,"오늘 "+today.items.length+"개"));
+    s.appendChild(el("b",null,"최근 1주일 TOP "+today.items.length));
     s.appendChild(document.createTextNode(" · SNS 직접 근거 "+d+"개, 간접 근거 "+n+"개"));
+    if(today.note){var nt=el("li","lnote",today.note);rank.appendChild(nt)}
     var cats=[];today.items.forEach(function(it){if(it.category&&cats.indexOf(it.category)<0)cats.push(it.category)});
     if(cats.indexOf(catFilter)<0)catFilter="";
     if(cats.length>1){[""].concat(cats).forEach(function(c){
@@ -235,11 +236,11 @@
     var deck=$("deck");
     var likes=today.items.filter(function(it){return picks[it.id]&&picks[it.id].decision==="like"}).length;
     var p=el("div","panel");
-    p.appendChild(el("h2",null,"오늘 "+today.items.length+"개를 모두 봤습니다"));
+    p.appendChild(el("h2",null,"TOP "+today.items.length+"을 모두 봤습니다"));
     p.appendChild(el("p",null,"관심 "+likes+"개를 골랐습니다. 내일 아침에 새 카드가 올라옵니다."));
     if(today.note)p.appendChild(el("p","small",today.note));
     var b=el("button","btn","관심 목록 보기");b.type="button";b.addEventListener("click",function(){show("saved")});p.appendChild(b);
-    var r=el("button","btn","오늘 카드 다시 보기");r.type="button";
+    var r=el("button","btn","처음부터 다시 보기");r.type="button";
     r.addEventListener("click",function(){idx=0;review=true;renderToday()});p.appendChild(r);
     deck.appendChild(p);
     $("actions").hidden=true;$("hint").hidden=true;
@@ -310,9 +311,9 @@
   /* ---------- 관심 목록 ---------- */
   function renderSaved(){
     var list=$("saved-list");list.textContent="";
-    var rows=[];
+    var rows=[],seen={};
     ["tw","kr"].forEach(function(rg){data[rg].forEach(function(d){
-      d.items.forEach(function(it){var p=picks[it.id];if(p&&p.decision==="like")rows.push({d:d.date,it:it,rg:rg==="tw"?"대만":"한국"})});
+      d.items.forEach(function(it){var p=picks[it.id];if(seen[it.id])return;seen[it.id]=1;if(p&&p.decision==="like")rows.push({d:d.date,it:it,rg:rg==="tw"?"대만":"한국"})});
     })});
     rows.sort(function(a,b){return a.d<b.d?1:-1});
     if(!rows.length){
@@ -331,9 +332,9 @@
     });
   }
   $("copy-saved").addEventListener("click",function(){
-    var lines=[];
+    var lines=[],seen={};
     ["tw","kr"].forEach(function(rg){data[rg].forEach(function(d){d.items.forEach(function(it){
-      var p=picks[it.id];if(!p||p.decision!=="like")return;
+      var p=picks[it.id];if(seen[it.id])return;seen[it.id]=1;if(!p||p.decision!=="like")return;
       var s=(it.sources||[]).map(function(x){return safeUrl(x&&x.url)}).filter(Boolean)[0]||"";
       lines.push((rg==="tw"?"[대만] ":"[한국] ")+d.date+" "+(it.name_ko||"")+" "+s);
     })})});
