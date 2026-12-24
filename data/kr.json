@@ -1,9 +1,30 @@
 [
  {
   "date": "2026-12-24",
-  "window": "2026-12-17~2026-12-24",
-  "note": "최근 1주일(12월 17~24일) 안에 근거가 나온 10개입니다. 순위는 SNS 수치가 있는 것을 앞에, 그다음 검색량, 판매량과 줄 서기 보도 순으로 제가 매긴 것이고 공식 집계가 아닙니다. 2위와 3위 릴스는 12월 12일 무렵 게시분이고 리포트 발표가 1주일 안입니다.",
+  "window": "2026-12-18~2026-12-24",
+  "note": "12월 24일 오후 5시 기준으로 다시 조사했습니다. 근거가 최근 1주일(12월 18~24일)에 나온 10개입니다. 순위는 SNS 조회수가 큰 순, 그다음 검색량, 판매량, 줄 서기 보도 순으로 제가 매긴 것이고 공식 집계가 아닙니다. 1위와 3위 릴스는 12월 16일 무렵 게시분이고 리포트가 12월 23일에 나왔습니다.",
   "items": [
+   {
+    "id": "kr-2026-12-24-f1",
+    "category": "생활용품",
+    "name_ko": "다이소 장우산 릴스",
+    "name_orig": "다이소 장우산",
+    "price": "확인 못 함",
+    "why": "다이소 장우산을 소재로 한 웃긴 릴스가 12월 16~19일 게시분 가운데 홈·리빙 분류 1위였습니다. 이 계정 평소 조회수(약 16만 회)의 20배가 넘습니다.",
+    "evidence_level": "direct",
+    "evidence": "인스타그램 릴스 조회수 3,545,439회, 계정 @qseolneon (hypenow 분석 리포트). 제품 판매량 자료는 아님",
+    "evidence_date": "2026-12-23 발표 (릴스 게시는 12월 16일 무렵)",
+    "metric": "릴스 조회 354만",
+    "embed_url": "https://www.instagram.com/reel/Dg_cURTT5_R/",
+    "content_idea": "한국 다이소 물건으로 만든 유머 릴스 형식을 대만용으로 따라 하기",
+    "regulation": "",
+    "sources": [
+     {
+      "label": "분석 리포트",
+      "url": "https://www.hypenow.io/contents/2026-12-16_2026-12-19/analysis-report"
+     }
+    ]
+   },
    {
     "category": "라면",
     "name_ko": "오뚜기 스낵면 누룽지",
@@ -27,46 +48,26 @@
     "id": "kr-2026-12-24-d1"
    },
    {
-    "category": "간식",
-    "content_idea": "한국에서 유행하는 젤리 얼려 먹기를 직접 해 보는 짧은 영상",
-    "evidence": "인스타그램 릴스 1편 조회 453,748회. 릴스 1편의 수치라 넓은 유행인지는 확인 못 함",
-    "evidence_date": "2026-12-12 게시, 12-18 집계 (릴스 게시는 12월 12일 무렵, 리포트 발표가 최근 1주일 안)",
-    "evidence_level": "direct",
-    "id": "kr-2026-12-22-b2",
-    "name_ko": "하리보 파스타바스타 젤리 얼려 먹기",
-    "name_orig": "하리보 파스타바스타",
+    "id": "kr-2026-12-24-f2",
+    "category": "디저트",
+    "name_ko": "배스킨라빈스 무제한 이용 릴스",
+    "name_orig": "배스킨라빈스 무제한 이용",
     "price": "확인 못 함",
-    "regulation": "식품은 대만 반입·판매 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
+    "why": "배스킨라빈스 아이스크림을 정해진 시간 동안 무제한으로 먹는 내용의 릴스가 F&B 분류 8위였습니다. 가격과 이용 조건은 출처에 없어 확인하지 못했습니다.",
+    "evidence_level": "direct",
+    "evidence": "인스타그램 릴스 조회수 667,703회 (hypenow 분석 리포트, F&B 8위). 계정과 릴스 주소는 확인 못 함",
+    "evidence_date": "2026-12-23 발표 (릴스 게시는 12월 16일 무렵)",
+    "metric": "릴스 조회 66만",
+    "embed_url": "https://www.youtube.com/shorts/RvVI6nrD5XU",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 리포트 속 릴스와 같은 내용인지, 조회수와 게시일은 확인하지 못했습니다.",
+    "content_idea": "한국 아이스크림 가게 무제한 이용 체험",
+    "regulation": "",
     "sources": [
      {
-      "label": "릴스 분석 리포트",
-      "url": "https://www.hypenow.io/contents/2026-12-12_2026-12-15/analysis-report"
+      "label": "분석 리포트",
+      "url": "https://www.hypenow.io/contents/2026-12-16_2026-12-19/analysis-report"
      }
-    ],
-    "why": "새로 나온 하리보 젤리를 얼려 먹는 리뷰 릴스가 12월 12일 게시분 음식 분야 1위였습니다.",
-    "embed_url": "https://www.instagram.com/reel/Dg2V72aRn2V/",
-    "metric": "릴스 조회 45만"
-   },
-   {
-    "category": "완구",
-    "content_idea": "손에서 놓기 힘든 장난감이라는 한 줄과 함께 만지는 장면만 보여 주는 영상",
-    "evidence": "인스타그램 릴스 1편 조회 443,532회. 릴스 1편의 수치라 넓은 유행인지는 확인 못 함",
-    "evidence_date": "2026-12-12 게시, 12-18 집계 (릴스 게시는 12월 12일 무렵, 리포트 발표가 최근 1주일 안)",
-    "evidence_level": "direct",
-    "id": "kr-2026-12-22-b3",
-    "name_ko": "탱글 피젯 토이",
-    "name_orig": "Tangle fidget toy",
-    "price": "확인 못 함",
-    "regulation": "어린이용으로 팔면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
-    "sources": [
-     {
-      "label": "릴스 분석 리포트",
-      "url": "https://www.hypenow.io/contents/2026-12-12_2026-12-15/analysis-report"
-     }
-    ],
-    "why": "손으로 꼬고 푸는 피젯 토이를 보여 주는 릴스가 12월 12일 게시분 홈·리빙 분야 3위였습니다.",
-    "embed_url": "https://www.instagram.com/reel/Dg2W4GRSg9G/",
-    "metric": "릴스 조회 44만"
+    ]
    },
    {
     "category": "디저트",
@@ -75,16 +76,16 @@
     "price": "CU 4,900원",
     "why": "밀가루 반죽 대신 머랭 시트를 말아 만든 디저트입니다. 가로수길과 동대문 가게에 줄이 생겼고 CU가 12월 17일부터 편의점 제품으로 내놨습니다.",
     "evidence_level": "indirect",
-    "evidence": "최근 30일 검색량 406,980회로 디저트 2위, 12월 17~22일 하루 1만 회 이상 (디저트레이더 집계, 미디어펜 인용). SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-12-23",
-    "metric": "검색 40만 회",
+    "evidence": "네이버 검색 관심도가 4일 만에 19에서 100으로 5배 넘게 올랐다는 보도(위키트리). SNS 조회수는 기사에 없음",
+    "evidence_date": "2026-11-26 (CU 출시 기사 2026-12-13)",
+    "metric": "검색 관심도 4일 만에 5배",
     "embed_url": "https://www.youtube.com/watch?v=c-hmSvuPQzM",
     "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
     "content_idea": "한국에서 줄 서서 사는 머랭롤 단면을 자르는 장면과 편의점 버전 비교",
     "sources": [
      {
-      "label": "기사 보기",
-      "url": "https://www.mediapen.com/news/view/1146838"
+      "label": "유행 기사",
+      "url": "https://www.wikitree.co.kr/articles/1177950"
      },
      {
       "label": "CU 출시 기사",
@@ -117,26 +118,24 @@
     "id": "kr-2026-12-24-d5"
    },
    {
-    "category": "케이크",
-    "name_ko": "성심당 딸기시루",
-    "name_orig": "성심당 딸기시루",
+    "id": "kr-2026-12-24-e1",
+    "category": "편의점 간식",
+    "name_ko": "CU 리센느 협업 빵과 호빵",
+    "name_orig": "BAKE405 리센느 빵, 리센느 호빵",
     "price": "확인 못 함",
-    "why": "대전 성심당의 겨울 한정 딸기 케이크입니다. 최근 일주일 식품·외식 화제 1위로 꼽혔고, 2.3kg 큰 제품은 케익부띠끄 본점에서만 팝니다.",
+    "why": "걸그룹 리센느와 협업한 CU 빵과 도시락입니다. 스티커(띠부씰)를 모으는 팬 구매가 이어져 12월 23일 호빵 3종이 새로 나왔습니다.",
     "evidence_level": "indirect",
-    "evidence": "구매 후기 기준 결제까지 40분, 받기까지 20분 더 대기 (미디어펜). SNS 조회수나 언급량 수치는 기사에 없음",
-    "evidence_date": "2026-12-23",
-    "metric": "결제까지 40분 줄",
-    "embed_url": "https://www.youtube.com/watch?v=5IbkHoxVvVY",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국에서 케이크 하나 사려고 줄 서는 풍경과 딸기가 쏟아지는 단면",
+    "evidence": "빵과 도시락 합계가 출시 3개월 만에 800만 개 돌파, 빵 5종만 680만 개 (뉴스핌). SNS 수치는 기사에 없음",
+    "evidence_date": "2026-12-20",
+    "metric": "3개월 만에 800만 개",
+    "content_idea": "한국 편의점 아이돌 협업 빵과 스티커 뽑기 장면",
+    "regulation": "",
     "sources": [
      {
       "label": "기사 보기",
-      "url": "https://www.mediapen.com/news/view/1146838"
+      "url": "https://www.newspim.com/news/view/20261220000062"
      }
-    ],
-    "id": "kr-2026-12-24-d3",
-    "regulation": ""
+    ]
    },
    {
     "category": "편의점 간식",
@@ -183,10 +182,32 @@
     "id": "kr-2026-12-24-d4"
    },
    {
+    "category": "케이크",
+    "name_ko": "성심당 딸기시루",
+    "name_orig": "성심당 딸기시루",
+    "price": "확인 못 함",
+    "why": "대전 성심당의 겨울 한정 딸기 케이크입니다. 최근 일주일 식품·외식 화제 1위로 꼽혔고, 2.3kg 큰 제품은 케익부띠끄 본점에서만 팝니다.",
+    "evidence_level": "indirect",
+    "evidence": "구매 후기 기준 결제까지 40분, 받기까지 20분 더 대기 (미디어펜). SNS 조회수나 언급량 수치는 기사에 없음",
+    "evidence_date": "2026-12-23",
+    "metric": "결제까지 40분 줄",
+    "embed_url": "https://www.youtube.com/watch?v=5IbkHoxVvVY",
+    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+    "content_idea": "한국에서 케이크 하나 사려고 줄 서는 풍경과 딸기가 쏟아지는 단면",
+    "sources": [
+     {
+      "label": "기사 보기",
+      "url": "https://www.mediapen.com/news/view/1146838"
+     }
+    ],
+    "id": "kr-2026-12-24-d3",
+    "regulation": ""
+   },
+   {
     "category": "캐릭터 굿즈",
     "content_idea": "한국의 치이카와 줄 서기 현장과 굿즈 가격을 정리한 카드 게시물",
-    "evidence": "12월 10일 출시, 17일 2차 판매는 새벽 4~7시에 1인 4세트 제한, 일부 매장은 새벽 1시부터 줄. 중고 거래 1만~3만 원 (아시아경제). SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-12-21",
+    "evidence": "지그재그에서 치이카와 검색량 전년 대비 1850%, 거래액 4127% 증가. SNS 조회수 같은 직접 수치는 기사에 없음",
+    "evidence_date": "2026-12-13",
     "evidence_level": "indirect",
     "id": "kr-2026-12-22-b4",
     "name_ko": "치이카와 굿즈 오픈런 (맥도날드 해피밀 피규어 등)",
@@ -196,33 +217,13 @@
     "sources": [
      {
       "label": "기사 보기",
-      "url": "https://view.asiae.co.kr/visual-news/article/2026122100133224569"
+      "url": "https://biz.heraldcorp.com/article/10967678"
      }
     ],
     "why": "9월 극장판 개봉 뒤 굿즈 줄 서기가 이어지고 있습니다. 용산 팝업에는 새벽 3시부터 기다린 사람이 있었고, 맥도날드 해피밀 피규어는 12월 10일과 17일에 나뉘어 나왔습니다.",
-    "metric": "새벽 1시부터 줄",
+    "metric": "검색량 +1850%",
     "embed_url": "https://www.youtube.com/shorts/2wPcsvJLKFA",
     "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "id": "kr-2026-12-24-e1",
-    "category": "편의점 간식",
-    "name_ko": "CU 리센느 협업 빵과 호빵",
-    "name_orig": "BAKE405 리센느 빵, 리센느 호빵",
-    "price": "확인 못 함",
-    "why": "걸그룹 리센느와 협업한 CU 빵과 도시락입니다. 스티커(띠부씰)를 모으는 팬 구매가 이어져 12월 23일 호빵 3종이 새로 나왔습니다.",
-    "evidence_level": "indirect",
-    "evidence": "빵과 도시락 합계가 출시 3개월 만에 800만 개 돌파, 빵 5종만 680만 개 (뉴스핌). SNS 수치는 기사에 없음",
-    "evidence_date": "2026-12-20",
-    "metric": "3개월 만에 800만 개",
-    "content_idea": "한국 편의점 아이돌 협업 빵과 스티커 뽑기 장면",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.newspim.com/news/view/20261220000062"
-     }
-    ]
    }
   ]
  },
