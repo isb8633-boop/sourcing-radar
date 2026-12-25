@@ -1,620 +1,701 @@
 [
- {
-  "date": "2026-12-25",
-  "window": "2026-12-19~2026-12-25",
-  "note": "근거가 최근 1주일(12월 19~25일)에 나온 것만 남겨 오늘은 9개입니다. 포켓몬센터 굿즈는 근거 날짜(12월 18일)가 1주일을 넘어 뺐고, 수치나 SNS 반응이 확인되는 새 제품은 찾지 못했습니다. 순위는 제가 매긴 것이고 공식 집계가 아닙니다. 직접 근거는 1위와 2위뿐이고 6위부터는 품목 단위 자료입니다.",
-  "items": [
-   {
-    "id": "tw-2026-12-24-f1",
-    "category": "편의점 빵",
-    "name_ko": "패밀리마트 소금 초콜릿 모찌 빵",
-    "name_orig": "全家 海鹽巧克力麻吉麵包",
-    "price": "39대만달러",
-    "why": "대만 패밀리마트의 39대만달러짜리 빵입니다. 한 입 베면 속이 터져 나오고 너무 달지 않다는 Threads 글이 퍼졌습니다.",
-    "evidence_level": "direct",
-    "evidence": "Threads 글 조회 40만 회 이상, 좋아요 8,400개 (Yahoo 대만 뉴스 전재 기사)",
-    "evidence_date": "2026-12-22",
-    "metric": "Threads 조회 40만",
-    "kr_note": "확인 못 함",
-    "regulation": "빵은 유통기한이 짧아 구매대행이 어렵습니다. 콘텐츠 소재로 보세요.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://tw.news.yahoo.com/%E8%B6%85%E5%95%86%E6%9C%80%E5%BC%B7%E7%94%9C%E9%BB%9E%E7%AB%84%E7%B4%85-%E4%B8%8D%E5%88%B040%E5%85%83-%E5%92%AC%E7%88%86%E9%A4%A1-%E5%85%A7%E8%A1%8C%E7%98%8B%E6%90%B6-%E5%A5%BD%E5%90%83%E4%B8%8D%E6%AD%BB%E7%94%9C-032423300.html"
-     }
+  {
+    "date": "2026-12-26",
+    "window": "2026-12-24~2026-12-26",
+    "note": "12월 24~26일에 나온 근거만 모았습니다. 대만은 제품 단위로 SNS 수치가 실린 최근 기사가 적어 3개만 올립니다. 순서는 공식 집계가 아니라 Claude가 조회수 순으로 매긴 것입니다. 올릴 수 있는 영상은 찾지 못했습니다.",
+    "items": [
+      {
+        "id": "tw-1226-1",
+        "category": "선물·잡화",
+        "name_ko": "합법인데 이상한 선물 교환 아이템",
+        "name_orig": "「合法但有病」交換禮物",
+        "price": "대부분 가격 표시 없음. 시랜드 공국 귀족 칭호는 29.99달러부터",
+        "why": "Threads에서 '2,000대만달러 안쪽, 합법이지만 황당한 선물'을 묻는 글이 300만 회 넘게 조회됐다고 udn이 12월 24일 보도했습니다. 금색 마이크 샤워기, 빛나는 대형 치실, 온통 흰색 또는 검은색 1,000조각 퍼즐, 반야심경 필사책 등이 꼽혔습니다.",
+        "evidence_level": "direct",
+        "evidence": "udn 女子漾 2026-12-24 기사: Threads 글 조회 300만 회 초과, 10가지 선물 소개. 원본 게시물 주소와 좋아요 수는 기사에 없음. 품목별 판매량은 확인 못 함.",
+        "evidence_date": "2026-12-24",
+        "metric": "Threads 300만 회 이상",
+        "embed_url": "",
+        "embed_note": "",
+        "kr_note": "웃음을 주는 선물 수요가 확인됩니다. 한국의 재미있는 소품(이색 문구, 장난감 소품)을 '한국판 황당 선물'로 소개하는 방향을 생각해 볼 수 있습니다. 한국 판매 여부는 품목별로 확인 못 함.",
+        "regulation": "품목이 여러 가지라 개별 확인이 필요합니다.",
+        "sources": [
+          {
+            "label": "udn 12-24",
+            "url": "https://woman.udn.com/woman/story/123164/9959706"
+          }
+        ]
+      },
+      {
+        "id": "tw-1226-2",
+        "category": "먹거리",
+        "name_ko": "안성탕면에 죽순 통조림 반 캔",
+        "name_orig": "安城湯麵＋半罐幼筍",
+        "price": "대만 편의점 1+1 행사 때 2봉지 49대만달러 (12월 11일 보도 기준)",
+        "why": "대만 Threads에서 안성탕면에 어린 죽순 통조림 반 캔을 넣는 조리법이 퍼져, 따라 한 글의 조회수가 100만 회에 가깝고 좋아요가 2만 개를 넘었습니다. 슈퍼에서 죽순 통조림이 동났다는 보도도 있었습니다.",
+        "evidence_level": "direct",
+        "evidence": "위키트리 2026-12-24, 아시아경제 2026-12-24 기사: 조회수 100만 회 육박, 좋아요 2만 개 초과(12월 10일 기준 수치), 농심 발표 1~11월 안성탕면 대만 수출액 23.6% 증가. 주의: 대만에서 퍼진 시점은 12월 10일 무렵이고 최근 3일 근거는 한국 언론 보도입니다. 지금도 품절인지는 확인 못 함.",
+        "evidence_date": "2026-12-24",
+        "metric": "Threads 약 100만 회",
+        "embed_url": "",
+        "embed_note": "",
+        "kr_note": "한국 제품이 대만에서 뜬 사례라 바로 쓸 수 있습니다. 한국에서 파는 안성탕면 묶음과 한국식으로 끓이는 법을 함께 소개하면 구매 의뢰로 이어질 수 있습니다. 대만 편의점과 코스트코에서도 팔고 있어 가격 차이는 확인이 필요합니다.",
+        "regulation": "라면 스프의 육류 성분 때문에 대만 반입 제한이 있을 수 있습니다 (확인 못 함).",
+        "sources": [
+          {
+            "label": "위키트리 12-24",
+            "url": "https://www.wikitree.co.kr/articles/1185647"
+          },
+          {
+            "label": "아시아경제 12-24",
+            "url": "https://view.asiae.co.kr/article/2026122418392230084"
+          },
+          {
+            "label": "食尚玩家 12-11",
+            "url": "https://supertaste.tvbs.com.tw/food/362909"
+          }
+        ]
+      },
+      {
+        "id": "tw-1226-3",
+        "category": "장난감",
+        "name_ko": "다시 뜸: 바삭 껍질 말랑이 (脆皮捏捏)",
+        "name_orig": "脆皮捏捏",
+        "price": "중국 소매가 10위안대~30위안, 해외 5~15달러",
+        "why": "새 수치: 중국 이우의 공장이 하루 5만 세트를 내보내도 모자란다는 기사가 12월 25일 대만 매체에 실렸습니다. 샤오훙수 관련 주제 조회는 10.7억 회입니다.",
+        "evidence_level": "indirect",
+        "evidence": "愛傳媒 2026-12-25 기사(LIFE 生活網 게재): 하루 5만 세트 출하, 샤오훙수 주제 10.7억 회 조회와 235.7만 건 토론(12월 2일 기준), 공장 제작 영상 100만 회 이상. 모두 중국과 해외 수치이고 기사에 대만 판매 수치는 없어 간접 근거로 분류했습니다.",
+        "evidence_date": "2026-12-25",
+        "metric": "하루 5만 세트 출하",
+        "embed_url": "",
+        "embed_note": "",
+        "kr_note": "한국 판매 여부 확인 못 함.",
+        "regulation": "어린이 완구는 대만 상품검사 표시 대상일 수 있습니다 (확인 못 함).",
+        "sources": [
+          {
+            "label": "LIFE 生活網 12-25",
+            "url": "https://life.tw/article/%E4%B8%80%E5%A4%A9%E5%87%BA%E8%B2%A85%E8%90%AC%E5%A5%97%E9%82%84%E4%B8%8D%E5%A4%A0%E8%B3%A3-%E7%BE%A9%E7%83%8F-%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F-%E5%85%A8%E7%90%83%E7%88%86%E5%96%AE-3283442"
+          }
+        ]
+      }
     ]
-   },
-   {
-    "category": "편의점 식품",
-    "name_ko": "세븐일레븐 단백질 간편식",
-    "name_orig": "蛋白質補給 (Simple Fit, 蛋白餐, 蛋白堡, 蛋白麵)",
-    "price": "확인 못 함",
-    "why": "대만 세븐일레븐의 2026년 화제 1위가 단백질 보충 식품이었습니다. 단백질 도시락, 버거, 면 같은 제품군입니다.",
-    "evidence_level": "direct",
-    "evidence": "온라인 언급량 98,721건으로 세븐일레븐 2026 화제 7개 중 1위 (DailyView·KEYPO, TVBS 보도). 집계 기간 2026-01-01~11-29, 제품군 단위",
-    "evidence_date": "2026-12-19",
-    "metric": "언급량 9.8만 건",
-    "kr_note": "제품군 단위라 대조하지 않았습니다.",
-    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://news.tvbs.com.tw/travel/4067729"
-     }
-    ],
-    "id": "tw-2026-12-23-c2"
-   },
-   {
-    "id": "tw-2026-12-24-e1",
-    "category": "편의점 식품",
-    "name_ko": "세븐일레븐 두바이 초콜릿·피스타치오 디저트",
-    "name_orig": "杜拜巧克力Q餅, 杜拜巧克力大福, 開心果泡芙",
-    "price": "확인 못 함",
-    "why": "대만 세븐일레븐 2026년 화제 3위가 피스타치오와 두바이 초콜릿 디저트였습니다. 한국에서 먼저 유행한 품목이라 한국 제품과 비교하는 소재가 됩니다.",
-    "evidence_level": "indirect",
-    "evidence": "세븐일레븐 2026 화제 7개 중 3위 (DailyView·KEYPO, TVBS 보도, 집계 2026-01-01~11-29). 이 항목의 수치는 공개되지 않음",
-    "evidence_date": "2026-12-19",
-    "metric": "화제 순위 3위",
-    "kr_note": "두바이 초콜릿 디저트는 한국에도 많습니다.",
-    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://news.tvbs.com.tw/travel/4067729"
-     }
+  },
+  {
+    "date": "2026-12-25",
+    "window": "2026-12-19~2026-12-25",
+    "note": "근거가 최근 1주일(12월 19~25일)에 나온 것만 남겨 오늘은 9개입니다. 포켓몬센터 굿즈는 근거 날짜(12월 18일)가 1주일을 넘어 뺐고, 수치나 SNS 반응이 확인되는 새 제품은 찾지 못했습니다. 순위는 제가 매긴 것이고 공식 집계가 아닙니다. 직접 근거는 1위와 2위뿐이고 6위부터는 품목 단위 자료입니다.",
+    "items": [
+      {
+        "id": "tw-2026-12-24-f1",
+        "category": "편의점 빵",
+        "name_ko": "패밀리마트 소금 초콜릿 모찌 빵",
+        "name_orig": "全家 海鹽巧克力麻吉麵包",
+        "price": "39대만달러",
+        "why": "대만 패밀리마트의 39대만달러짜리 빵입니다. 한 입 베면 속이 터져 나오고 너무 달지 않다는 Threads 글이 퍼졌습니다.",
+        "evidence_level": "direct",
+        "evidence": "Threads 글 조회 40만 회 이상, 좋아요 8,400개 (Yahoo 대만 뉴스 전재 기사)",
+        "evidence_date": "2026-12-22",
+        "metric": "Threads 조회 40만",
+        "kr_note": "확인 못 함",
+        "regulation": "빵은 유통기한이 짧아 구매대행이 어렵습니다. 콘텐츠 소재로 보세요.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://tw.news.yahoo.com/%E8%B6%85%E5%95%86%E6%9C%80%E5%BC%B7%E7%94%9C%E9%BB%9E%E7%AB%84%E7%B4%85-%E4%B8%8D%E5%88%B040%E5%85%83-%E5%92%AC%E7%88%86%E9%A4%A1-%E5%85%A7%E8%A1%8C%E7%98%8B%E6%90%B6-%E5%A5%BD%E5%90%83%E4%B8%8D%E6%AD%BB%E7%94%9C-032423300.html"
+          }
+        ]
+      },
+      {
+        "category": "편의점 식품",
+        "name_ko": "세븐일레븐 단백질 간편식",
+        "name_orig": "蛋白質補給 (Simple Fit, 蛋白餐, 蛋白堡, 蛋白麵)",
+        "price": "확인 못 함",
+        "why": "대만 세븐일레븐의 2026년 화제 1위가 단백질 보충 식품이었습니다. 단백질 도시락, 버거, 면 같은 제품군입니다.",
+        "evidence_level": "direct",
+        "evidence": "온라인 언급량 98,721건으로 세븐일레븐 2026 화제 7개 중 1위 (DailyView·KEYPO, TVBS 보도). 집계 기간 2026-01-01~11-29, 제품군 단위",
+        "evidence_date": "2026-12-19",
+        "metric": "언급량 9.8만 건",
+        "kr_note": "제품군 단위라 대조하지 않았습니다.",
+        "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://news.tvbs.com.tw/travel/4067729"
+          }
+        ],
+        "id": "tw-2026-12-23-c2"
+      },
+      {
+        "id": "tw-2026-12-24-e1",
+        "category": "편의점 식품",
+        "name_ko": "세븐일레븐 두바이 초콜릿·피스타치오 디저트",
+        "name_orig": "杜拜巧克力Q餅, 杜拜巧克力大福, 開心果泡芙",
+        "price": "확인 못 함",
+        "why": "대만 세븐일레븐 2026년 화제 3위가 피스타치오와 두바이 초콜릿 디저트였습니다. 한국에서 먼저 유행한 품목이라 한국 제품과 비교하는 소재가 됩니다.",
+        "evidence_level": "indirect",
+        "evidence": "세븐일레븐 2026 화제 7개 중 3위 (DailyView·KEYPO, TVBS 보도, 집계 2026-01-01~11-29). 이 항목의 수치는 공개되지 않음",
+        "evidence_date": "2026-12-19",
+        "metric": "화제 순위 3위",
+        "kr_note": "두바이 초콜릿 디저트는 한국에도 많습니다.",
+        "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://news.tvbs.com.tw/travel/4067729"
+          }
+        ]
+      },
+      {
+        "category": "편의점 식품",
+        "name_ko": "세븐일레븐 쯔위 협업 간편식",
+        "name_orig": "周子瑜聯名系列 (麻辣奶油鮮蝦義大利麵 등)",
+        "price": "확인 못 함",
+        "why": "TWICE 쯔위와 협업한 간편식 시리즈가 세븐일레븐 2026년 화제 5위(협업 식음료)에 들었습니다. 매운 크림 새우 파스타가 같은 순위표에 함께 나옵니다.",
+        "evidence_level": "indirect",
+        "evidence": "세븐일레븐 2026 화제 7개 중 5위 '협업 식음료'에 포함 (DailyView·KEYPO, TVBS 보도). 이 항목의 언급량 수치는 공개되지 않음",
+        "evidence_date": "2026-12-19",
+        "metric": "화제 순위 5위",
+        "embed_url": "https://www.youtube.com/watch?v=qe-SAOmdFbE",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+        "kr_note": "대만 한정 협업 제품으로 보이지만 확인 못 함.",
+        "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://news.tvbs.com.tw/travel/4067729"
+          }
+        ],
+        "id": "tw-2026-12-23-c3"
+      },
+      {
+        "category": "먹는 법",
+        "name_ko": "홍차 음료에 끓인 탕위안",
+        "name_orig": "麥香紅茶煮湯圓",
+        "price": "확인 못 함",
+        "why": "동지에 먹는 탕위안을 팩 홍차 음료(麥香紅茶)나 밀크티, 두유에 끓여 먹는 방법이 Threads에서 화제가 됐다고 합니다. 굽거나 에어프라이어에 돌리는 방법도 함께 소개됐습니다.",
+        "evidence_level": "indirect",
+        "evidence": "Threads에서 화제가 된 동지 탕위안 먹는 법 4가지로 소개 (DailyView). 조회수나 언급량 수치는 없음",
+        "evidence_date": "2026-12-22",
+        "metric": "Threads 화제, 수치 없음",
+        "embed_url": "https://www.youtube.com/watch?v=RyuCumUrwL0",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+        "kr_note": "제품이 아니라 먹는 방법입니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://dailyview.tw/popular/detail/34331"
+          }
+        ],
+        "id": "tw-2026-12-23-c4",
+        "regulation": ""
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터(토론 게시판, SNS, 뉴스, 블로그) 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님. 언급 수치는 공개되지 않음",
+        "evidence_date": "2026-12-21 발표 (집계 2025-12-01~2026-12-21)",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b1",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "가방에 다는 인형·키링",
+        "name_orig": "吊飾／鑰匙圈",
+        "price": "",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "대만 온라인에서 많이 언급된 크리스마스 교환 선물 10개 품목에 들었습니다. 가방 장식 유행과 이어져 있고 귀여운 작은 인형이 많다고 합니다.",
+        "metric": "언급량 상위 10 품목",
+        "embed_url": "https://www.youtube.com/shorts/8g3KbIfkxsA",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
+        "evidence_date": "2026-12-21 발표",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b2",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "피규어·블라인드 박스",
+        "name_orig": "公仔／盲盒",
+        "price": "",
+        "regulation": "어린이용이면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "열기 전까지 모르는 재미로 인기라고 합니다. 같은 자료의 교환 선물 상위 10개 품목에 들었습니다.",
+        "metric": "언급량 상위 10 품목",
+        "embed_url": "https://www.youtube.com/shorts/Pqoflf2xQYY",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
+        "evidence_date": "2026-12-21 발표",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b3",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "복고풍 필름 카메라, 일회용 카메라",
+        "name_orig": "復古底片相機",
+        "price": "",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "누구나 쓸 수 있다는 이유로 일회용 필름 카메라가 선물로 언급됩니다. 같은 자료의 상위 10개 품목에 들었습니다.",
+        "metric": "언급량 상위 10 품목",
+        "embed_url": "https://www.youtube.com/watch?v=oKxNw2Xk-aI",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터 기준 언급량 1위 품목. 품목 단위이고 특정 제품이 아님",
+        "evidence_date": "2026-12-21 발표",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b4",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "향초·디퓨저·소용량 향수 세트",
+        "name_orig": "香水／香氛",
+        "price": "",
+        "regulation": "향수와 화장품류는 수입 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "교환 선물 언급 1위 품목입니다. 누가 받아도 무난하다는 반응과 향은 취향을 탄다는 반응이 함께 있습니다.",
+        "metric": "언급량 상위 10 품목"
+      }
     ]
-   },
-   {
-    "category": "편의점 식품",
-    "name_ko": "세븐일레븐 쯔위 협업 간편식",
-    "name_orig": "周子瑜聯名系列 (麻辣奶油鮮蝦義大利麵 등)",
-    "price": "확인 못 함",
-    "why": "TWICE 쯔위와 협업한 간편식 시리즈가 세븐일레븐 2026년 화제 5위(협업 식음료)에 들었습니다. 매운 크림 새우 파스타가 같은 순위표에 함께 나옵니다.",
-    "evidence_level": "indirect",
-    "evidence": "세븐일레븐 2026 화제 7개 중 5위 '협업 식음료'에 포함 (DailyView·KEYPO, TVBS 보도). 이 항목의 언급량 수치는 공개되지 않음",
-    "evidence_date": "2026-12-19",
-    "metric": "화제 순위 5위",
-    "embed_url": "https://www.youtube.com/watch?v=qe-SAOmdFbE",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "kr_note": "대만 한정 협업 제품으로 보이지만 확인 못 함.",
-    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://news.tvbs.com.tw/travel/4067729"
-     }
-    ],
-    "id": "tw-2026-12-23-c3"
-   },
-   {
-    "category": "먹는 법",
-    "name_ko": "홍차 음료에 끓인 탕위안",
-    "name_orig": "麥香紅茶煮湯圓",
-    "price": "확인 못 함",
-    "why": "동지에 먹는 탕위안을 팩 홍차 음료(麥香紅茶)나 밀크티, 두유에 끓여 먹는 방법이 Threads에서 화제가 됐다고 합니다. 굽거나 에어프라이어에 돌리는 방법도 함께 소개됐습니다.",
-    "evidence_level": "indirect",
-    "evidence": "Threads에서 화제가 된 동지 탕위안 먹는 법 4가지로 소개 (DailyView). 조회수나 언급량 수치는 없음",
-    "evidence_date": "2026-12-22",
-    "metric": "Threads 화제, 수치 없음",
-    "embed_url": "https://www.youtube.com/watch?v=RyuCumUrwL0",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "kr_note": "제품이 아니라 먹는 방법입니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://dailyview.tw/popular/detail/34331"
-     }
-    ],
-    "id": "tw-2026-12-23-c4",
-    "regulation": ""
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터(토론 게시판, SNS, 뉴스, 블로그) 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님. 언급 수치는 공개되지 않음",
-    "evidence_date": "2026-12-21 발표 (집계 2025-12-01~2026-12-21)",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b1",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "가방에 다는 인형·키링",
-    "name_orig": "吊飾／鑰匙圈",
-    "price": "",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "대만 온라인에서 많이 언급된 크리스마스 교환 선물 10개 품목에 들었습니다. 가방 장식 유행과 이어져 있고 귀여운 작은 인형이 많다고 합니다.",
-    "metric": "언급량 상위 10 품목",
-    "embed_url": "https://www.youtube.com/shorts/8g3KbIfkxsA",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
-    "evidence_date": "2026-12-21 발표",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b2",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "피규어·블라인드 박스",
-    "name_orig": "公仔／盲盒",
-    "price": "",
-    "regulation": "어린이용이면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "열기 전까지 모르는 재미로 인기라고 합니다. 같은 자료의 교환 선물 상위 10개 품목에 들었습니다.",
-    "metric": "언급량 상위 10 품목",
-    "embed_url": "https://www.youtube.com/shorts/Pqoflf2xQYY",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
-    "evidence_date": "2026-12-21 발표",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b3",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "복고풍 필름 카메라, 일회용 카메라",
-    "name_orig": "復古底片相機",
-    "price": "",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "누구나 쓸 수 있다는 이유로 일회용 필름 카메라가 선물로 언급됩니다. 같은 자료의 상위 10개 품목에 들었습니다.",
-    "metric": "언급량 상위 10 품목",
-    "embed_url": "https://www.youtube.com/watch?v=oKxNw2Xk-aI",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터 기준 언급량 1위 품목. 품목 단위이고 특정 제품이 아님",
-    "evidence_date": "2026-12-21 발표",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b4",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "향초·디퓨저·소용량 향수 세트",
-    "name_orig": "香水／香氛",
-    "price": "",
-    "regulation": "향수와 화장품류는 수입 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "교환 선물 언급 1위 품목입니다. 누가 받아도 무난하다는 반응과 향은 취향을 탄다는 반응이 함께 있습니다.",
-    "metric": "언급량 상위 10 품목"
-   }
-  ]
- },
- {
-  "date": "2026-12-24",
-  "window": "2026-12-18~2026-12-24",
-  "note": "12월 24일 오후 5시 기준으로 다시 조사했습니다. 근거가 최근 1주일(12월 18~24일)에 나온 10개입니다. 순위는 수치가 있는 것을 앞에 두고 제가 매긴 것이고 공식 집계가 아닙니다. 직접 근거는 1위와 2위뿐이고, 7위부터는 제품이 아니라 품목 단위 자료입니다. 세븐일레븐 3개는 같은 기사에서 나왔습니다.",
-  "items": [
-   {
-    "id": "tw-2026-12-24-f1",
-    "category": "편의점 빵",
-    "name_ko": "패밀리마트 소금 초콜릿 모찌 빵",
-    "name_orig": "全家 海鹽巧克力麻吉麵包",
-    "price": "39대만달러",
-    "why": "대만 패밀리마트의 39대만달러짜리 빵입니다. 한 입 베면 속이 터져 나오고 너무 달지 않다는 Threads 글이 퍼졌습니다.",
-    "evidence_level": "direct",
-    "evidence": "Threads 글 조회 40만 회 이상, 좋아요 8,400개 (Yahoo 대만 뉴스 전재 기사)",
-    "evidence_date": "2026-12-22",
-    "metric": "Threads 조회 40만",
-    "kr_note": "확인 못 함",
-    "regulation": "빵은 유통기한이 짧아 구매대행이 어렵습니다. 콘텐츠 소재로 보세요.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://tw.news.yahoo.com/%E8%B6%85%E5%95%86%E6%9C%80%E5%BC%B7%E7%94%9C%E9%BB%9E%E7%AB%84%E7%B4%85-%E4%B8%8D%E5%88%B040%E5%85%83-%E5%92%AC%E7%88%86%E9%A4%A1-%E5%85%A7%E8%A1%8C%E7%98%8B%E6%90%B6-%E5%A5%BD%E5%90%83%E4%B8%8D%E6%AD%BB%E7%94%9C-032423300.html"
-     }
+  },
+  {
+    "date": "2026-12-24",
+    "window": "2026-12-18~2026-12-24",
+    "note": "12월 24일 오후 5시 기준으로 다시 조사했습니다. 근거가 최근 1주일(12월 18~24일)에 나온 10개입니다. 순위는 수치가 있는 것을 앞에 두고 제가 매긴 것이고 공식 집계가 아닙니다. 직접 근거는 1위와 2위뿐이고, 7위부터는 제품이 아니라 품목 단위 자료입니다. 세븐일레븐 3개는 같은 기사에서 나왔습니다.",
+    "items": [
+      {
+        "id": "tw-2026-12-24-f1",
+        "category": "편의점 빵",
+        "name_ko": "패밀리마트 소금 초콜릿 모찌 빵",
+        "name_orig": "全家 海鹽巧克力麻吉麵包",
+        "price": "39대만달러",
+        "why": "대만 패밀리마트의 39대만달러짜리 빵입니다. 한 입 베면 속이 터져 나오고 너무 달지 않다는 Threads 글이 퍼졌습니다.",
+        "evidence_level": "direct",
+        "evidence": "Threads 글 조회 40만 회 이상, 좋아요 8,400개 (Yahoo 대만 뉴스 전재 기사)",
+        "evidence_date": "2026-12-22",
+        "metric": "Threads 조회 40만",
+        "kr_note": "확인 못 함",
+        "regulation": "빵은 유통기한이 짧아 구매대행이 어렵습니다. 콘텐츠 소재로 보세요.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://tw.news.yahoo.com/%E8%B6%85%E5%95%86%E6%9C%80%E5%BC%B7%E7%94%9C%E9%BB%9E%E7%AB%84%E7%B4%85-%E4%B8%8D%E5%88%B040%E5%85%83-%E5%92%AC%E7%88%86%E9%A4%A1-%E5%85%A7%E8%A1%8C%E7%98%8B%E6%90%B6-%E5%A5%BD%E5%90%83%E4%B8%8D%E6%AD%BB%E7%94%9C-032423300.html"
+          }
+        ]
+      },
+      {
+        "category": "편의점 식품",
+        "name_ko": "세븐일레븐 단백질 간편식",
+        "name_orig": "蛋白質補給 (Simple Fit, 蛋白餐, 蛋白堡, 蛋白麵)",
+        "price": "확인 못 함",
+        "why": "대만 세븐일레븐의 2026년 화제 1위가 단백질 보충 식품이었습니다. 단백질 도시락, 버거, 면 같은 제품군입니다.",
+        "evidence_level": "direct",
+        "evidence": "온라인 언급량 98,721건으로 세븐일레븐 2026 화제 7개 중 1위 (DailyView·KEYPO, TVBS 보도). 집계 기간 2026-01-01~11-29, 제품군 단위",
+        "evidence_date": "2026-12-19",
+        "metric": "언급량 9.8만 건",
+        "kr_note": "제품군 단위라 대조하지 않았습니다.",
+        "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://news.tvbs.com.tw/travel/4067729"
+          }
+        ],
+        "id": "tw-2026-12-23-c2"
+      },
+      {
+        "id": "tw-2026-12-24-e1",
+        "category": "편의점 식품",
+        "name_ko": "세븐일레븐 두바이 초콜릿·피스타치오 디저트",
+        "name_orig": "杜拜巧克力Q餅, 杜拜巧克力大福, 開心果泡芙",
+        "price": "확인 못 함",
+        "why": "대만 세븐일레븐 2026년 화제 3위가 피스타치오와 두바이 초콜릿 디저트였습니다. 한국에서 먼저 유행한 품목이라 한국 제품과 비교하는 소재가 됩니다.",
+        "evidence_level": "indirect",
+        "evidence": "세븐일레븐 2026 화제 7개 중 3위 (DailyView·KEYPO, TVBS 보도, 집계 2026-01-01~11-29). 이 항목의 수치는 공개되지 않음",
+        "evidence_date": "2026-12-19",
+        "metric": "화제 순위 3위",
+        "kr_note": "두바이 초콜릿 디저트는 한국에도 많습니다.",
+        "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://news.tvbs.com.tw/travel/4067729"
+          }
+        ]
+      },
+      {
+        "category": "편의점 식품",
+        "name_ko": "세븐일레븐 쯔위 협업 간편식",
+        "name_orig": "周子瑜聯名系列 (麻辣奶油鮮蝦義大利麵 등)",
+        "price": "확인 못 함",
+        "why": "TWICE 쯔위와 협업한 간편식 시리즈가 세븐일레븐 2026년 화제 5위(협업 식음료)에 들었습니다. 매운 크림 새우 파스타가 같은 순위표에 함께 나옵니다.",
+        "evidence_level": "indirect",
+        "evidence": "세븐일레븐 2026 화제 7개 중 5위 '협업 식음료'에 포함 (DailyView·KEYPO, TVBS 보도). 이 항목의 언급량 수치는 공개되지 않음",
+        "evidence_date": "2026-12-19",
+        "metric": "화제 순위 5위",
+        "embed_url": "https://www.youtube.com/watch?v=qe-SAOmdFbE",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+        "kr_note": "대만 한정 협업 제품으로 보이지만 확인 못 함.",
+        "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://news.tvbs.com.tw/travel/4067729"
+          }
+        ],
+        "id": "tw-2026-12-23-c3"
+      },
+      {
+        "category": "먹는 법",
+        "name_ko": "홍차 음료에 끓인 탕위안",
+        "name_orig": "麥香紅茶煮湯圓",
+        "price": "확인 못 함",
+        "why": "동지에 먹는 탕위안을 팩 홍차 음료(麥香紅茶)나 밀크티, 두유에 끓여 먹는 방법이 Threads에서 화제가 됐다고 합니다. 굽거나 에어프라이어에 돌리는 방법도 함께 소개됐습니다.",
+        "evidence_level": "indirect",
+        "evidence": "Threads에서 화제가 된 동지 탕위안 먹는 법 4가지로 소개 (DailyView). 조회수나 언급량 수치는 없음",
+        "evidence_date": "2026-12-22",
+        "metric": "Threads 화제, 수치 없음",
+        "embed_url": "https://www.youtube.com/watch?v=RyuCumUrwL0",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+        "kr_note": "제품이 아니라 먹는 방법입니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://dailyview.tw/popular/detail/34331"
+          }
+        ],
+        "id": "tw-2026-12-23-c4",
+        "regulation": ""
+      },
+      {
+        "id": "tw-2026-12-24-f2",
+        "category": "캐릭터 굿즈",
+        "name_ko": "포켓몬센터 타이베이 크리스마스 굿즈",
+        "name_orig": "Pokémon Center TAIPEI Holiday Helpers 系列",
+        "price": "100~2,200대만달러",
+        "why": "타이베이 포켓몬센터가 12월 19일 크리스마스 굿즈 22종을 내놨습니다. 랜덤 피규어 200대만달러, 열쇠고리 190대만달러, 크리스마스 스웨터 2,200대만달러 등입니다.",
+        "evidence_level": "indirect",
+        "evidence": "발매 기사 제목에 되팔이가 또 사 갈 것이라는 누리꾼 반응이 실림 (udn). 조회수나 판매 수치는 없음",
+        "evidence_date": "2026-12-18",
+        "metric": "12월 19일 발매, 수치 없음",
+        "kr_note": "한국에도 포켓몬 굿즈 매장이 있습니다. 같은 제품의 한국 판매는 확인 못 함.",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://tech.udn.com/tech/story/123154/9948094"
+          }
+        ]
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터(토론 게시판, SNS, 뉴스, 블로그) 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님. 언급 수치는 공개되지 않음",
+        "evidence_date": "2026-12-21 발표 (집계 2025-12-01~2026-12-21)",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b1",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "가방에 다는 인형·키링",
+        "name_orig": "吊飾／鑰匙圈",
+        "price": "",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "대만 온라인에서 많이 언급된 크리스마스 교환 선물 10개 품목에 들었습니다. 가방 장식 유행과 이어져 있고 귀여운 작은 인형이 많다고 합니다.",
+        "metric": "언급량 상위 10 품목",
+        "embed_url": "https://www.youtube.com/shorts/8g3KbIfkxsA",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
+        "evidence_date": "2026-12-21 발표",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b2",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "피규어·블라인드 박스",
+        "name_orig": "公仔／盲盒",
+        "price": "",
+        "regulation": "어린이용이면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "열기 전까지 모르는 재미로 인기라고 합니다. 같은 자료의 교환 선물 상위 10개 품목에 들었습니다.",
+        "metric": "언급량 상위 10 품목",
+        "embed_url": "https://www.youtube.com/shorts/Pqoflf2xQYY",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
+        "evidence_date": "2026-12-21 발표",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b3",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "복고풍 필름 카메라, 일회용 카메라",
+        "name_orig": "復古底片相機",
+        "price": "",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "누구나 쓸 수 있다는 이유로 일회용 필름 카메라가 선물로 언급됩니다. 같은 자료의 상위 10개 품목에 들었습니다.",
+        "metric": "언급량 상위 10 품목",
+        "embed_url": "https://www.youtube.com/watch?v=oKxNw2Xk-aI",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터 기준 언급량 1위 품목. 품목 단위이고 특정 제품이 아님",
+        "evidence_date": "2026-12-21 발표",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b4",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "향초·디퓨저·소용량 향수 세트",
+        "name_orig": "香水／香氛",
+        "price": "",
+        "regulation": "향수와 화장품류는 수입 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "교환 선물 언급 1위 품목입니다. 누가 받아도 무난하다는 반응과 향은 취향을 탄다는 반응이 함께 있습니다.",
+        "metric": "언급량 상위 10 품목"
+      }
     ]
-   },
-   {
-    "category": "편의점 식품",
-    "name_ko": "세븐일레븐 단백질 간편식",
-    "name_orig": "蛋白質補給 (Simple Fit, 蛋白餐, 蛋白堡, 蛋白麵)",
-    "price": "확인 못 함",
-    "why": "대만 세븐일레븐의 2026년 화제 1위가 단백질 보충 식품이었습니다. 단백질 도시락, 버거, 면 같은 제품군입니다.",
-    "evidence_level": "direct",
-    "evidence": "온라인 언급량 98,721건으로 세븐일레븐 2026 화제 7개 중 1위 (DailyView·KEYPO, TVBS 보도). 집계 기간 2026-01-01~11-29, 제품군 단위",
-    "evidence_date": "2026-12-19",
-    "metric": "언급량 9.8만 건",
-    "kr_note": "제품군 단위라 대조하지 않았습니다.",
-    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://news.tvbs.com.tw/travel/4067729"
-     }
-    ],
-    "id": "tw-2026-12-23-c2"
-   },
-   {
-    "id": "tw-2026-12-24-e1",
-    "category": "편의점 식품",
-    "name_ko": "세븐일레븐 두바이 초콜릿·피스타치오 디저트",
-    "name_orig": "杜拜巧克力Q餅, 杜拜巧克力大福, 開心果泡芙",
-    "price": "확인 못 함",
-    "why": "대만 세븐일레븐 2026년 화제 3위가 피스타치오와 두바이 초콜릿 디저트였습니다. 한국에서 먼저 유행한 품목이라 한국 제품과 비교하는 소재가 됩니다.",
-    "evidence_level": "indirect",
-    "evidence": "세븐일레븐 2026 화제 7개 중 3위 (DailyView·KEYPO, TVBS 보도, 집계 2026-01-01~11-29). 이 항목의 수치는 공개되지 않음",
-    "evidence_date": "2026-12-19",
-    "metric": "화제 순위 3위",
-    "kr_note": "두바이 초콜릿 디저트는 한국에도 많습니다.",
-    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://news.tvbs.com.tw/travel/4067729"
-     }
+  },
+  {
+    "date": "2026-12-23",
+    "note": "오늘은 4개입니다. 근거가 있는 다섯 번째 제품을 찾지 못했습니다. 직접 근거 2개, 간접 근거 2개이고 가격은 출처에 없어 대부분 확인하지 못했습니다.",
+    "items": [
+      {
+        "category": "장난감",
+        "name_ko": "바삭 껍질 말랑이 (脆皮捏捏)",
+        "name_orig": "脆皮捏捏",
+        "price": "확인 못 함",
+        "why": "겉껍질이 바삭하게 깨지는 스트레스 해소 장난감입니다. 한 번 깨면 다시 쓸 수 없어 여러 개를 사게 됩니다. 중국에서 시작해 한국과 대만으로 퍼졌다고 합니다.",
+        "evidence_level": "direct",
+        "evidence": "KEYPO 기준 온라인 언급량 14,312건(10/27~11/26), 두 달 전의 약 38배 (DailyView). 페이스북, 유튜브, Threads, 틱톡, 인스타그램, 뉴스 등 포함",
+        "evidence_date": "2026-11-28",
+        "metric": "언급량 1.4만 건, 38배",
+        "embed_url": "https://www.youtube.com/watch?v=7xfEGbA_jy8",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+        "kr_note": "기사에 한국에도 퍼졌다고 나옵니다. 한국 판매 가격은 확인 못 함.",
+        "regulation": "기사에서 신경외과 의사가 검사받지 않은 온라인 제품의 중금속, 프탈레이트, 폼알데하이드 가능성을 경고했습니다. 어린이 제품 안전 인증 확인이 필요합니다.",
+        "sources": [
+          {
+            "label": "분석 기사",
+            "url": "https://dailyview.tw/popular/detail/34240"
+          }
+        ],
+        "id": "tw-2026-12-23-c1"
+      },
+      {
+        "category": "편의점 식품",
+        "name_ko": "세븐일레븐 단백질 간편식",
+        "name_orig": "蛋白質補給 (Simple Fit, 蛋白餐, 蛋白堡, 蛋白麵)",
+        "price": "확인 못 함",
+        "why": "대만 세븐일레븐의 2026년 화제 1위가 단백질 보충 식품이었습니다. 단백질 도시락, 버거, 면 같은 제품군입니다.",
+        "evidence_level": "direct",
+        "evidence": "온라인 언급량 98,721건으로 세븐일레븐 2026 화제 7개 중 1위 (DailyView·KEYPO, TVBS 보도). 집계 기간 2026-01-01~11-29, 제품군 단위",
+        "evidence_date": "2026-12-19",
+        "metric": "언급량 9.8만 건",
+        "kr_note": "제품군 단위라 대조하지 않았습니다.",
+        "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://news.tvbs.com.tw/travel/4067729"
+          }
+        ],
+        "id": "tw-2026-12-23-c2"
+      },
+      {
+        "category": "편의점 식품",
+        "name_ko": "세븐일레븐 쯔위 협업 간편식",
+        "name_orig": "周子瑜聯名系列 (麻辣奶油鮮蝦義大利麵 등)",
+        "price": "확인 못 함",
+        "why": "TWICE 쯔위와 협업한 간편식 시리즈가 세븐일레븐 2026년 화제 5위(협업 식음료)에 들었습니다. 매운 크림 새우 파스타가 같은 순위표에 함께 나옵니다.",
+        "evidence_level": "indirect",
+        "evidence": "세븐일레븐 2026 화제 7개 중 5위 '협업 식음료'에 포함 (DailyView·KEYPO, TVBS 보도). 이 항목의 언급량 수치는 공개되지 않음",
+        "evidence_date": "2026-12-19",
+        "metric": "화제 순위 5위",
+        "embed_url": "https://www.youtube.com/watch?v=qe-SAOmdFbE",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+        "kr_note": "대만 한정 협업 제품으로 보이지만 확인 못 함.",
+        "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://news.tvbs.com.tw/travel/4067729"
+          }
+        ],
+        "id": "tw-2026-12-23-c3"
+      },
+      {
+        "category": "먹는 법",
+        "name_ko": "홍차 음료에 끓인 탕위안",
+        "name_orig": "麥香紅茶煮湯圓",
+        "price": "확인 못 함",
+        "why": "동지에 먹는 탕위안을 팩 홍차 음료(麥香紅茶)나 밀크티, 두유에 끓여 먹는 방법이 Threads에서 화제가 됐다고 합니다. 굽거나 에어프라이어에 돌리는 방법도 함께 소개됐습니다.",
+        "evidence_level": "indirect",
+        "evidence": "Threads에서 화제가 된 동지 탕위안 먹는 법 4가지로 소개 (DailyView). 조회수나 언급량 수치는 없음",
+        "evidence_date": "2026-12-22",
+        "metric": "Threads 화제, 수치 없음",
+        "embed_url": "https://www.youtube.com/watch?v=RyuCumUrwL0",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
+        "kr_note": "제품이 아니라 먹는 방법입니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://dailyview.tw/popular/detail/34331"
+          }
+        ],
+        "id": "tw-2026-12-23-c4",
+        "regulation": ""
+      }
     ]
-   },
-   {
-    "category": "편의점 식품",
-    "name_ko": "세븐일레븐 쯔위 협업 간편식",
-    "name_orig": "周子瑜聯名系列 (麻辣奶油鮮蝦義大利麵 등)",
-    "price": "확인 못 함",
-    "why": "TWICE 쯔위와 협업한 간편식 시리즈가 세븐일레븐 2026년 화제 5위(협업 식음료)에 들었습니다. 매운 크림 새우 파스타가 같은 순위표에 함께 나옵니다.",
-    "evidence_level": "indirect",
-    "evidence": "세븐일레븐 2026 화제 7개 중 5위 '협업 식음료'에 포함 (DailyView·KEYPO, TVBS 보도). 이 항목의 언급량 수치는 공개되지 않음",
-    "evidence_date": "2026-12-19",
-    "metric": "화제 순위 5위",
-    "embed_url": "https://www.youtube.com/watch?v=qe-SAOmdFbE",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "kr_note": "대만 한정 협업 제품으로 보이지만 확인 못 함.",
-    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://news.tvbs.com.tw/travel/4067729"
-     }
+  },
+  {
+    "date": "2026-12-22",
+    "items": [
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터(토론 게시판, SNS, 뉴스, 블로그) 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님. 언급 수치는 공개되지 않음",
+        "evidence_date": "2026-12-21 발표 (집계 2025-12-01~2026-12-21)",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b1",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "가방에 다는 인형·키링",
+        "name_orig": "吊飾／鑰匙圈",
+        "price": "",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "대만 온라인에서 많이 언급된 크리스마스 교환 선물 10개 품목에 들었습니다. 가방 장식 유행과 이어져 있고 귀여운 작은 인형이 많다고 합니다.",
+        "metric": "언급량 상위 10 품목",
+        "embed_url": "https://www.youtube.com/shorts/8g3KbIfkxsA",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
+        "evidence_date": "2026-12-21 발표",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b2",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "피규어·블라인드 박스",
+        "name_orig": "公仔／盲盒",
+        "price": "",
+        "regulation": "어린이용이면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "열기 전까지 모르는 재미로 인기라고 합니다. 같은 자료의 교환 선물 상위 10개 품목에 들었습니다.",
+        "metric": "언급량 상위 10 품목",
+        "embed_url": "https://www.youtube.com/shorts/Pqoflf2xQYY",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
+        "evidence_date": "2026-12-21 발표",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b3",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "복고풍 필름 카메라, 일회용 카메라",
+        "name_orig": "復古底片相機",
+        "price": "",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "누구나 쓸 수 있다는 이유로 일회용 필름 카메라가 선물로 언급됩니다. 같은 자료의 상위 10개 품목에 들었습니다.",
+        "metric": "언급량 상위 10 품목",
+        "embed_url": "https://www.youtube.com/watch?v=oKxNw2Xk-aI",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터 기준 언급량 1위 품목. 품목 단위이고 특정 제품이 아님",
+        "evidence_date": "2026-12-21 발표",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b4",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "향초·디퓨저·소용량 향수 세트",
+        "name_orig": "香水／香氛",
+        "price": "",
+        "regulation": "향수와 화장품류는 수입 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "교환 선물 언급 1위 품목입니다. 누가 받아도 무난하다는 반응과 향은 취향을 탄다는 반응이 함께 있습니다.",
+        "metric": "언급량 상위 10 품목"
+      },
+      {
+        "category": "품목 단위",
+        "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
+        "evidence_date": "2026-12-21 발표",
+        "evidence_level": "indirect",
+        "id": "tw-2026-12-22-b5",
+        "kr_note": "품목 단위라 대조하지 않았습니다.",
+        "name_ko": "에센셜 오일 수제 비누, 향 비누",
+        "name_orig": "精油手工皂、香氛皂",
+        "price": "",
+        "regulation": "비누는 화장품류로 분류될 수 있어 수입 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
+        "sources": [
+          {
+            "label": "분석 자료 보기",
+            "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
+          }
+        ],
+        "why": "같은 자료의 교환 선물 상위 10개 품목에 들었습니다.",
+        "metric": "언급량 상위 10 품목"
+      }
     ],
-    "id": "tw-2026-12-23-c3"
-   },
-   {
-    "category": "먹는 법",
-    "name_ko": "홍차 음료에 끓인 탕위안",
-    "name_orig": "麥香紅茶煮湯圓",
-    "price": "확인 못 함",
-    "why": "동지에 먹는 탕위안을 팩 홍차 음료(麥香紅茶)나 밀크티, 두유에 끓여 먹는 방법이 Threads에서 화제가 됐다고 합니다. 굽거나 에어프라이어에 돌리는 방법도 함께 소개됐습니다.",
-    "evidence_level": "indirect",
-    "evidence": "Threads에서 화제가 된 동지 탕위안 먹는 법 4가지로 소개 (DailyView). 조회수나 언급량 수치는 없음",
-    "evidence_date": "2026-12-22",
-    "metric": "Threads 화제, 수치 없음",
-    "embed_url": "https://www.youtube.com/watch?v=RyuCumUrwL0",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "kr_note": "제품이 아니라 먹는 방법입니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://dailyview.tw/popular/detail/34331"
-     }
-    ],
-    "id": "tw-2026-12-23-c4",
-    "regulation": ""
-   },
-   {
-    "id": "tw-2026-12-24-f2",
-    "category": "캐릭터 굿즈",
-    "name_ko": "포켓몬센터 타이베이 크리스마스 굿즈",
-    "name_orig": "Pokémon Center TAIPEI Holiday Helpers 系列",
-    "price": "100~2,200대만달러",
-    "why": "타이베이 포켓몬센터가 12월 19일 크리스마스 굿즈 22종을 내놨습니다. 랜덤 피규어 200대만달러, 열쇠고리 190대만달러, 크리스마스 스웨터 2,200대만달러 등입니다.",
-    "evidence_level": "indirect",
-    "evidence": "발매 기사 제목에 되팔이가 또 사 갈 것이라는 누리꾼 반응이 실림 (udn). 조회수나 판매 수치는 없음",
-    "evidence_date": "2026-12-18",
-    "metric": "12월 19일 발매, 수치 없음",
-    "kr_note": "한국에도 포켓몬 굿즈 매장이 있습니다. 같은 제품의 한국 판매는 확인 못 함.",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://tech.udn.com/tech/story/123154/9948094"
-     }
-    ]
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터(토론 게시판, SNS, 뉴스, 블로그) 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님. 언급 수치는 공개되지 않음",
-    "evidence_date": "2026-12-21 발표 (집계 2025-12-01~2026-12-21)",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b1",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "가방에 다는 인형·키링",
-    "name_orig": "吊飾／鑰匙圈",
-    "price": "",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "대만 온라인에서 많이 언급된 크리스마스 교환 선물 10개 품목에 들었습니다. 가방 장식 유행과 이어져 있고 귀여운 작은 인형이 많다고 합니다.",
-    "metric": "언급량 상위 10 품목",
-    "embed_url": "https://www.youtube.com/shorts/8g3KbIfkxsA",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
-    "evidence_date": "2026-12-21 발표",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b2",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "피규어·블라인드 박스",
-    "name_orig": "公仔／盲盒",
-    "price": "",
-    "regulation": "어린이용이면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "열기 전까지 모르는 재미로 인기라고 합니다. 같은 자료의 교환 선물 상위 10개 품목에 들었습니다.",
-    "metric": "언급량 상위 10 품목",
-    "embed_url": "https://www.youtube.com/shorts/Pqoflf2xQYY",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
-    "evidence_date": "2026-12-21 발표",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b3",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "복고풍 필름 카메라, 일회용 카메라",
-    "name_orig": "復古底片相機",
-    "price": "",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "누구나 쓸 수 있다는 이유로 일회용 필름 카메라가 선물로 언급됩니다. 같은 자료의 상위 10개 품목에 들었습니다.",
-    "metric": "언급량 상위 10 품목",
-    "embed_url": "https://www.youtube.com/watch?v=oKxNw2Xk-aI",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터 기준 언급량 1위 품목. 품목 단위이고 특정 제품이 아님",
-    "evidence_date": "2026-12-21 발표",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b4",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "향초·디퓨저·소용량 향수 세트",
-    "name_orig": "香水／香氛",
-    "price": "",
-    "regulation": "향수와 화장품류는 수입 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "교환 선물 언급 1위 품목입니다. 누가 받아도 무난하다는 반응과 향은 취향을 탄다는 반응이 함께 있습니다.",
-    "metric": "언급량 상위 10 품목"
-   }
-  ]
- },
- {
-  "date": "2026-12-23",
-  "note": "오늘은 4개입니다. 근거가 있는 다섯 번째 제품을 찾지 못했습니다. 직접 근거 2개, 간접 근거 2개이고 가격은 출처에 없어 대부분 확인하지 못했습니다.",
-  "items": [
-   {
-    "category": "장난감",
-    "name_ko": "바삭 껍질 말랑이 (脆皮捏捏)",
-    "name_orig": "脆皮捏捏",
-    "price": "확인 못 함",
-    "why": "겉껍질이 바삭하게 깨지는 스트레스 해소 장난감입니다. 한 번 깨면 다시 쓸 수 없어 여러 개를 사게 됩니다. 중국에서 시작해 한국과 대만으로 퍼졌다고 합니다.",
-    "evidence_level": "direct",
-    "evidence": "KEYPO 기준 온라인 언급량 14,312건(10/27~11/26), 두 달 전의 약 38배 (DailyView). 페이스북, 유튜브, Threads, 틱톡, 인스타그램, 뉴스 등 포함",
-    "evidence_date": "2026-11-28",
-    "metric": "언급량 1.4만 건, 38배",
-    "embed_url": "https://www.youtube.com/watch?v=7xfEGbA_jy8",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "kr_note": "기사에 한국에도 퍼졌다고 나옵니다. 한국 판매 가격은 확인 못 함.",
-    "regulation": "기사에서 신경외과 의사가 검사받지 않은 온라인 제품의 중금속, 프탈레이트, 폼알데하이드 가능성을 경고했습니다. 어린이 제품 안전 인증 확인이 필요합니다.",
-    "sources": [
-     {
-      "label": "분석 기사",
-      "url": "https://dailyview.tw/popular/detail/34240"
-     }
-    ],
-    "id": "tw-2026-12-23-c1"
-   },
-   {
-    "category": "편의점 식품",
-    "name_ko": "세븐일레븐 단백질 간편식",
-    "name_orig": "蛋白質補給 (Simple Fit, 蛋白餐, 蛋白堡, 蛋白麵)",
-    "price": "확인 못 함",
-    "why": "대만 세븐일레븐의 2026년 화제 1위가 단백질 보충 식품이었습니다. 단백질 도시락, 버거, 면 같은 제품군입니다.",
-    "evidence_level": "direct",
-    "evidence": "온라인 언급량 98,721건으로 세븐일레븐 2026 화제 7개 중 1위 (DailyView·KEYPO, TVBS 보도). 집계 기간 2026-01-01~11-29, 제품군 단위",
-    "evidence_date": "2026-12-19",
-    "metric": "언급량 9.8만 건",
-    "kr_note": "제품군 단위라 대조하지 않았습니다.",
-    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://news.tvbs.com.tw/travel/4067729"
-     }
-    ],
-    "id": "tw-2026-12-23-c2"
-   },
-   {
-    "category": "편의점 식품",
-    "name_ko": "세븐일레븐 쯔위 협업 간편식",
-    "name_orig": "周子瑜聯名系列 (麻辣奶油鮮蝦義大利麵 등)",
-    "price": "확인 못 함",
-    "why": "TWICE 쯔위와 협업한 간편식 시리즈가 세븐일레븐 2026년 화제 5위(협업 식음료)에 들었습니다. 매운 크림 새우 파스타가 같은 순위표에 함께 나옵니다.",
-    "evidence_level": "indirect",
-    "evidence": "세븐일레븐 2026 화제 7개 중 5위 '협업 식음료'에 포함 (DailyView·KEYPO, TVBS 보도). 이 항목의 언급량 수치는 공개되지 않음",
-    "evidence_date": "2026-12-19",
-    "metric": "화제 순위 5위",
-    "embed_url": "https://www.youtube.com/watch?v=qe-SAOmdFbE",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "kr_note": "대만 한정 협업 제품으로 보이지만 확인 못 함.",
-    "regulation": "식품은 수입 신고와 한글 표시가 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://news.tvbs.com.tw/travel/4067729"
-     }
-    ],
-    "id": "tw-2026-12-23-c3"
-   },
-   {
-    "category": "먹는 법",
-    "name_ko": "홍차 음료에 끓인 탕위안",
-    "name_orig": "麥香紅茶煮湯圓",
-    "price": "확인 못 함",
-    "why": "동지에 먹는 탕위안을 팩 홍차 음료(麥香紅茶)나 밀크티, 두유에 끓여 먹는 방법이 Threads에서 화제가 됐다고 합니다. 굽거나 에어프라이어에 돌리는 방법도 함께 소개됐습니다.",
-    "evidence_level": "indirect",
-    "evidence": "Threads에서 화제가 된 동지 탕위안 먹는 법 4가지로 소개 (DailyView). 조회수나 언급량 수치는 없음",
-    "evidence_date": "2026-12-22",
-    "metric": "Threads 화제, 수치 없음",
-    "embed_url": "https://www.youtube.com/watch?v=RyuCumUrwL0",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "kr_note": "제품이 아니라 먹는 방법입니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://dailyview.tw/popular/detail/34331"
-     }
-    ],
-    "id": "tw-2026-12-23-c4",
-    "regulation": ""
-   }
-  ]
- },
- {
-  "date": "2026-12-22",
-  "items": [
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터(토론 게시판, SNS, 뉴스, 블로그) 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님. 언급 수치는 공개되지 않음",
-    "evidence_date": "2026-12-21 발표 (집계 2025-12-01~2026-12-21)",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b1",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "가방에 다는 인형·키링",
-    "name_orig": "吊飾／鑰匙圈",
-    "price": "",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "대만 온라인에서 많이 언급된 크리스마스 교환 선물 10개 품목에 들었습니다. 가방 장식 유행과 이어져 있고 귀여운 작은 인형이 많다고 합니다.",
-    "metric": "언급량 상위 10 품목",
-    "embed_url": "https://www.youtube.com/shorts/8g3KbIfkxsA",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
-    "evidence_date": "2026-12-21 발표",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b2",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "피규어·블라인드 박스",
-    "name_orig": "公仔／盲盒",
-    "price": "",
-    "regulation": "어린이용이면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "열기 전까지 모르는 재미로 인기라고 합니다. 같은 자료의 교환 선물 상위 10개 품목에 들었습니다.",
-    "metric": "언급량 상위 10 품목",
-    "embed_url": "https://www.youtube.com/shorts/Pqoflf2xQYY",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
-    "evidence_date": "2026-12-21 발표",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b3",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "복고풍 필름 카메라, 일회용 카메라",
-    "name_orig": "復古底片相機",
-    "price": "",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "누구나 쓸 수 있다는 이유로 일회용 필름 카메라가 선물로 언급됩니다. 같은 자료의 상위 10개 품목에 들었습니다.",
-    "metric": "언급량 상위 10 품목",
-    "embed_url": "https://www.youtube.com/watch?v=oKxNw2Xk-aI",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 대만 계정인지, 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터 기준 언급량 1위 품목. 품목 단위이고 특정 제품이 아님",
-    "evidence_date": "2026-12-21 발표",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b4",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "향초·디퓨저·소용량 향수 세트",
-    "name_orig": "香水／香氛",
-    "price": "",
-    "regulation": "향수와 화장품류는 수입 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "교환 선물 언급 1위 품목입니다. 누가 받아도 무난하다는 반응과 향은 취향을 탄다는 반응이 함께 있습니다.",
-    "metric": "언급량 상위 10 품목"
-   },
-   {
-    "category": "품목 단위",
-    "evidence": "OpView 소셜 데이터 기준 언급량 상위 10개 품목. 품목 단위이고 특정 제품이 아님",
-    "evidence_date": "2026-12-21 발표",
-    "evidence_level": "indirect",
-    "id": "tw-2026-12-22-b5",
-    "kr_note": "품목 단위라 대조하지 않았습니다.",
-    "name_ko": "에센셜 오일 수제 비누, 향 비누",
-    "name_orig": "精油手工皂、香氛皂",
-    "price": "",
-    "regulation": "비누는 화장품류로 분류될 수 있어 수입 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
-    "sources": [
-     {
-      "label": "분석 자료 보기",
-      "url": "https://www.social-lab.cc/2026/12/trending-pressrelease/%E8%81%96%E8%AA%95%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9%E9%80%81%E4%BB%80%E9%BA%BC%EF%BC%9F%E7%B6%B2%E5%8F%8B%E7%86%B1%E8%AD%B0%E5%8D%81%E5%A4%A7%E5%93%81%E9%A0%85-%E7%99%82%E7%99%92%E5%B0%8F%E7%89%A9/"
-     }
-    ],
-    "why": "같은 자료의 교환 선물 상위 10개 품목에 들었습니다.",
-    "metric": "언급량 상위 10 품목"
-   }
-  ],
-  "note": "대만은 제품 단위로 SNS에서 뜬다는 직접 근거를 무료 경로로 찾지 못했습니다. 오늘은 대만 소셜 분석 자료에 나온 품목 단위 카드입니다."
- }
+    "note": "대만은 제품 단위로 SNS에서 뜬다는 직접 근거를 무료 경로로 찾지 못했습니다. 오늘은 대만 소셜 분석 자료에 나온 품목 단위 카드입니다."
+  }
 ]

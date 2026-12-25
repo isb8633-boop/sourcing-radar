@@ -1,692 +1,857 @@
 [
- {
-  "date": "2026-12-25",
-  "window": "2026-12-19~2026-12-25",
-  "note": "근거가 최근 1주일(12월 19~25일)에 나온 10개입니다. 어제 목록에서 치이카와 해피밀을 빼고 GS25 캐치티니핑 굿즈를 넣었습니다. 순위는 SNS 조회수가 큰 순, 그다음 검색량, 판매량, 줄 서기 보도 순으로 제가 매긴 것이고 공식 집계가 아닙니다. 1위와 3위 릴스는 12월 16일 무렵 게시분이고 리포트가 12월 23일에 나왔습니다.",
-  "items": [
-   {
-    "id": "kr-2026-12-24-f1",
-    "category": "생활용품",
-    "name_ko": "다이소 장우산 릴스",
-    "name_orig": "다이소 장우산",
-    "price": "확인 못 함",
-    "why": "다이소 장우산을 소재로 한 웃긴 릴스가 12월 16~19일 게시분 가운데 홈·리빙 분류 1위였습니다. 이 계정 평소 조회수(약 16만 회)의 20배가 넘습니다.",
-    "evidence_level": "direct",
-    "evidence": "인스타그램 릴스 조회수 3,545,439회, 계정 @qseolneon (hypenow 분석 리포트). 제품 판매량 자료는 아님",
-    "evidence_date": "2026-12-23 발표 (릴스 게시는 12월 16일 무렵)",
-    "metric": "릴스 조회 354만",
-    "embed_url": "https://www.instagram.com/reel/Dg_cURTT5_R/",
-    "content_idea": "한국 다이소 물건으로 만든 유머 릴스 형식을 대만용으로 따라 하기",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "분석 리포트",
-      "url": "https://www.hypenow.io/contents/2026-12-16_2026-12-19/analysis-report"
-     }
+  {
+    "date": "2026-12-26",
+    "window": "2026-12-24~2026-12-26",
+    "note": "12월 24~26일에 나온 근거만 모았고 지난 30일 카드와 겹치지 않게 골랐습니다. 새로 확인된 것이 7개뿐이라 10개를 채우지 않았습니다. 순서는 공식 집계가 아니라 Claude가 조회수, 그다음 최근 날짜 순으로 매긴 것입니다. 올릴 수 있는 영상은 찾지 못했습니다.",
+    "items": [
+      {
+        "id": "kr-1226-1",
+        "category": "먹거리",
+        "name_ko": "이삭토스트 베이글 시리즈",
+        "name_orig": "이삭토스트 베이글",
+        "price": "기사에 가격 없음 (확인 못 함)",
+        "why": "전 아르바이트생 '이순채'가 나온 유튜브 영상 두 편이 2,700만 회를 넘겼고, 베이글 시리즈는 출시 약 한 달 만에 76만 개가 팔렸다고 한국경제가 12월 25일 보도했습니다.",
+        "evidence_level": "direct",
+        "evidence": "한국경제 2026-12-25 기사: 유튜브 영상 2편 합계 2,700만 회 초과, 베이글 시리즈 약 한 달 만에 76만 개 판매, 이달 첫 주 일평균 매출이 전달 16일~말일 대비 27% 증가. 영상 주소와 영상별 조회수는 확인 못 함.",
+        "evidence_date": "2026-12-25",
+        "metric": "유튜브 2,700만 회",
+        "embed_url": "",
+        "embed_note": "",
+        "content_idea": "대만 여행객에게 익숙한 이삭토스트의 새 메뉴입니다. '한국 1020이 다시 찾는 추억의 가게' 흐름으로 묶어 매장 방문 영상을 올리기 좋습니다.",
+        "regulation": "매장 조리 식품이라 구매대행 대상은 아니고 콘텐츠 소재입니다.",
+        "sources": [
+          {
+            "label": "한국경제 12-25",
+            "url": "https://www.hankyung.com/article/2026122523121"
+          }
+        ]
+      },
+      {
+        "id": "kr-1226-2",
+        "category": "먹거리",
+        "name_ko": "아마스빈 버블티",
+        "name_orig": "아마스빈",
+        "price": "기사에 메뉴 가격 없음 (확인 못 함)",
+        "why": "2008년 부산에서 시작한 버블티 가게에 1020이 다시 몰려, 이달 1~15일 점포당 매출이 작년 같은 기간의 두 배를 넘었다고 한국경제가 12월 25일 보도했습니다.",
+        "evidence_level": "indirect",
+        "evidence": "한국경제 2026-12-25 기사: 12월 1~15일 점포당 매출 전년 동기 대비 두 배 이상, 매장 수는 한때 300여 개에서 100여 개로 감소. SNS 조회수는 기사에 없음.",
+        "evidence_date": "2026-12-25",
+        "metric": "매출 2배 이상",
+        "embed_url": "",
+        "embed_note": "",
+        "content_idea": "버블티 본고장 대만 사람에게 '한국에서 다시 뜨는 버블티 가게'는 비교 소재가 됩니다. 대만 버블티와 맛, 가격을 견주는 영상이 어울립니다.",
+        "regulation": "매장 음료라 콘텐츠 소재입니다.",
+        "sources": [
+          {
+            "label": "한국경제 12-25",
+            "url": "https://www.hankyung.com/article/2026122523121"
+          }
+        ]
+      },
+      {
+        "id": "kr-1226-3",
+        "category": "먹거리",
+        "name_ko": "다시 뜸: 성심당 딸기시루",
+        "name_orig": "성심당 딸기시루",
+        "price": "이 기사 본문에 정가 없음 (확인 못 함)",
+        "why": "새 사건: 크리스마스 당일 새벽 2시부터 대전 성심당 앞에 줄이 섰고, 대전역 지하철 역사 안까지 이어졌다고 한국경제가 12월 25일 보도했습니다. 말차시루, 망고시루도 함께 팔립니다.",
+        "evidence_level": "indirect",
+        "evidence": "한국경제 2026-12-25 16:20 기사: 새벽 2시, 4시 무렵 대기 인증 글, 임신부 프리패스 동반 입장을 3만 원에 사겠다는 중고 거래 글 언급. 대기 인원, 판매량, SNS 조회수는 기사에 없음.",
+        "evidence_date": "2026-12-25",
+        "metric": "새벽 2시부터 대기",
+        "embed_url": "",
+        "embed_note": "",
+        "content_idea": "새벽 줄 서기 현장과 케이크 단면은 대만에서도 잘 통하는 장면입니다. '한국 크리스마스에 벌어진 일'로 정리하기 좋습니다.",
+        "regulation": "생크림 케이크라 해외 배송은 어렵습니다. 콘텐츠 소재입니다.",
+        "sources": [
+          {
+            "label": "한국경제 12-25",
+            "url": "https://www.hankyung.com/article/2026122522267"
+          }
+        ]
+      },
+      {
+        "id": "kr-1226-4",
+        "category": "먹거리",
+        "name_ko": "이마트 트레이더스 대형 크리스마스 케이크",
+        "name_orig": "트레이더스 케이크 (신세계푸드)",
+        "price": "2만~3만 원대",
+        "why": "4인용 대형 케이크가 출시 3주 만에 6만 개 팔렸다고 서울신문이 12월 25일 자로 보도했습니다. 헤럴드경제는 대용량 케이크 매출이 작년보다 33% 늘었다고 전했습니다.",
+        "evidence_level": "indirect",
+        "evidence": "서울신문 2026-12-25 지면: 출시 3주 만에 6만 개 판매. 헤럴드경제 2026-12-25: 대용량 케이크 매출 전년 대비 33% 증가. SNS 수치는 두 기사 모두 없음.",
+        "evidence_date": "2026-12-25",
+        "metric": "3주 만에 6만 개",
+        "embed_url": "",
+        "embed_note": "",
+        "content_idea": "수십만 원 호텔 케이크와 2만 원대 마트 케이크를 나란히 보여 주는 '한국 크리스마스 케이크 양극화' 소재입니다.",
+        "regulation": "크리스마스 시즌 상품이라 지금은 판매가 끝났을 수 있습니다 (확인 못 함).",
+        "sources": [
+          {
+            "label": "서울신문 12-25",
+            "url": "https://www.seoul.co.kr/news/economy/2026/12/25/20261225030003"
+          },
+          {
+            "label": "헤럴드경제 12-25",
+            "url": "https://biz.heraldcorp.com/article/10980029"
+          }
+        ]
+      },
+      {
+        "id": "kr-1226-5",
+        "category": "캐릭터",
+        "name_ko": "파리바게뜨 포켓몬 서프라이즈 케이크",
+        "name_orig": "파리바게뜨 포켓몬 서프라이즈",
+        "price": "기사에 가격 없음 (확인 못 함)",
+        "why": "작년 캐릭터 케이크보다 예약 실적이 약 5배라고 헤럴드경제가 12월 25일 보도했습니다.",
+        "evidence_level": "indirect",
+        "evidence": "헤럴드경제 2026-12-25 기사: 포켓몬 서프라이즈 예약 실적이 지난해 캐릭터 케이크 대비 약 5배. 판매 개수와 SNS 수치는 기사에 없음.",
+        "evidence_date": "2026-12-25",
+        "metric": "예약 약 5배",
+        "embed_url": "",
+        "embed_note": "",
+        "content_idea": "포켓몬은 대만에서도 팬이 많아 한국 한정 포켓몬 케이크는 반응을 얻기 쉽습니다.",
+        "regulation": "시즌 케이크라 판매가 끝났을 수 있습니다 (확인 못 함). 콘텐츠 소재입니다.",
+        "sources": [
+          {
+            "label": "헤럴드경제 12-25",
+            "url": "https://biz.heraldcorp.com/article/10980029"
+          }
+        ]
+      },
+      {
+        "id": "kr-1226-6",
+        "category": "먹거리",
+        "name_ko": "이마트 떠먹는 메리 케이크 3종",
+        "name_orig": "떠먹는 메리 케이크",
+        "price": "8,000~9,000원대",
+        "why": "혼자 먹는 소용량 케이크가 신세계푸드 크리스마스 케이크 판매량의 20% 이상을 차지했다고 헤럴드경제가 12월 25일 보도했습니다.",
+        "evidence_level": "indirect",
+        "evidence": "헤럴드경제 2026-12-25 기사: 떠먹는 메리 케이크 3종이 신세계푸드 집계 크리스마스 케이크 판매량의 20% 이상. SNS 수치는 기사에 없음.",
+        "evidence_date": "2026-12-25",
+        "metric": "케이크 판매의 20% 이상",
+        "embed_url": "",
+        "embed_note": "",
+        "content_idea": "'혼자 떠먹는 1만 원 이하 케이크'는 한국의 실속 연말 분위기를 보여 주는 짧은 영상 소재입니다.",
+        "regulation": "시즌 상품이라 판매가 끝났을 수 있습니다 (확인 못 함).",
+        "sources": [
+          {
+            "label": "헤럴드경제 12-25",
+            "url": "https://biz.heraldcorp.com/article/10980029"
+          }
+        ]
+      },
+      {
+        "id": "kr-1226-7",
+        "category": "뷰티",
+        "name_ko": "모다모다 제로그레이 블랙샴푸10",
+        "name_orig": "모다모다 제로그레이 블랙샴푸10",
+        "price": "기사에 가격 없음 (확인 못 함)",
+        "why": "12월 올리브영 세일에서 브랜드 매출이 직전 행사보다 200% 늘었고, 이 샴푸는 여러 번 일시 품절되면서도 브랜드 매출의 절반 이상을 차지했다고 스포츠경향이 12월 24일 보도했습니다.",
+        "evidence_level": "indirect",
+        "evidence": "스포츠경향 2026-12-24 기사(회사 발표 인용): 올영세일 매출 직전 행사 대비 200% 증가, 수차례 일시 품절, 올리브영 누적 리뷰 2,800건 이상, 평점 4.6. SNS 수치는 없음. 회사 발표라 제3자 확인은 못 함.",
+        "evidence_date": "2026-12-24",
+        "metric": "올영세일 매출 200% 증가",
+        "embed_url": "",
+        "embed_note": "",
+        "content_idea": "새치 커버 샴푸는 부모님 선물용 구매 의뢰로 이어지기 쉬운 품목입니다. 올리브영 매대 품절 장면과 함께 소개할 만합니다.",
+        "regulation": "기능성 화장품입니다. 대만 반입과 판매 규정은 확인 못 함.",
+        "sources": [
+          {
+            "label": "스포츠경향 12-24",
+            "url": "https://sports.khan.co.kr/article/202612240511003/"
+          }
+        ]
+      }
     ]
-   },
-   {
-    "category": "라면",
-    "name_ko": "오뚜기 스낵면 누룽지",
-    "name_orig": "오뚜기 스낵면 누룽지",
-    "price": "확인 못 함",
-    "why": "스낵면에 누룽지를 넣은 신제품입니다. 리뷰 영상 조회수가 닷새 만에 두 배 가까이 늘었다고 기사가 전합니다.",
-    "evidence_level": "direct",
-    "evidence": "관련 유튜브 영상 조회수가 12월 18일 363,123회에서 23일 692,780회로 약 1.9배 (미디어펜). 어느 영상들의 합계인지는 기사에 자세히 없음",
-    "evidence_date": "2026-12-23",
-    "metric": "유튜브 조회 69만",
-    "embed_url": "https://www.youtube.com/watch?v=T2YlhgT3IC4",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 신상 라면에 누룽지가 들어간 모습과 끓이는 장면",
-    "regulation": "라면은 수입 신고와 표시 기준 확인이 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.mediapen.com/news/view/1146838"
-     }
-    ],
-    "id": "kr-2026-12-24-d1"
-   },
-   {
-    "id": "kr-2026-12-24-f2",
-    "category": "디저트",
-    "name_ko": "배스킨라빈스 무제한 이용 릴스",
-    "name_orig": "배스킨라빈스 무제한 이용",
-    "price": "확인 못 함",
-    "why": "배스킨라빈스 아이스크림을 정해진 시간 동안 무제한으로 먹는 내용의 릴스가 F&B 분류 8위였습니다. 가격과 이용 조건은 출처에 없어 확인하지 못했습니다.",
-    "evidence_level": "direct",
-    "evidence": "인스타그램 릴스 조회수 667,703회 (hypenow 분석 리포트, F&B 8위). 계정과 릴스 주소는 확인 못 함",
-    "evidence_date": "2026-12-23 발표 (릴스 게시는 12월 16일 무렵)",
-    "metric": "릴스 조회 66만",
-    "embed_url": "https://www.youtube.com/shorts/RvVI6nrD5XU",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 리포트 속 릴스와 같은 내용인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 아이스크림 가게 무제한 이용 체험",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "분석 리포트",
-      "url": "https://www.hypenow.io/contents/2026-12-16_2026-12-19/analysis-report"
-     }
+  },
+  {
+    "date": "2026-12-25",
+    "window": "2026-12-19~2026-12-25",
+    "note": "근거가 최근 1주일(12월 19~25일)에 나온 10개입니다. 어제 목록에서 치이카와 해피밀을 빼고 GS25 캐치티니핑 굿즈를 넣었습니다. 순위는 SNS 조회수가 큰 순, 그다음 검색량, 판매량, 줄 서기 보도 순으로 제가 매긴 것이고 공식 집계가 아닙니다. 1위와 3위 릴스는 12월 16일 무렵 게시분이고 리포트가 12월 23일에 나왔습니다.",
+    "items": [
+      {
+        "id": "kr-2026-12-24-f1",
+        "category": "생활용품",
+        "name_ko": "다이소 장우산 릴스",
+        "name_orig": "다이소 장우산",
+        "price": "확인 못 함",
+        "why": "다이소 장우산을 소재로 한 웃긴 릴스가 12월 16~19일 게시분 가운데 홈·리빙 분류 1위였습니다. 이 계정 평소 조회수(약 16만 회)의 20배가 넘습니다.",
+        "evidence_level": "direct",
+        "evidence": "인스타그램 릴스 조회수 3,545,439회, 계정 @qseolneon (hypenow 분석 리포트). 제품 판매량 자료는 아님",
+        "evidence_date": "2026-12-23 발표 (릴스 게시는 12월 16일 무렵)",
+        "metric": "릴스 조회 354만",
+        "embed_url": "https://www.instagram.com/reel/Dg_cURTT5_R/",
+        "content_idea": "한국 다이소 물건으로 만든 유머 릴스 형식을 대만용으로 따라 하기",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "분석 리포트",
+            "url": "https://www.hypenow.io/contents/2026-12-16_2026-12-19/analysis-report"
+          }
+        ]
+      },
+      {
+        "category": "라면",
+        "name_ko": "오뚜기 스낵면 누룽지",
+        "name_orig": "오뚜기 스낵면 누룽지",
+        "price": "확인 못 함",
+        "why": "스낵면에 누룽지를 넣은 신제품입니다. 리뷰 영상 조회수가 닷새 만에 두 배 가까이 늘었다고 기사가 전합니다.",
+        "evidence_level": "direct",
+        "evidence": "관련 유튜브 영상 조회수가 12월 18일 363,123회에서 23일 692,780회로 약 1.9배 (미디어펜). 어느 영상들의 합계인지는 기사에 자세히 없음",
+        "evidence_date": "2026-12-23",
+        "metric": "유튜브 조회 69만",
+        "embed_url": "https://www.youtube.com/watch?v=T2YlhgT3IC4",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 신상 라면에 누룽지가 들어간 모습과 끓이는 장면",
+        "regulation": "라면은 수입 신고와 표시 기준 확인이 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.mediapen.com/news/view/1146838"
+          }
+        ],
+        "id": "kr-2026-12-24-d1"
+      },
+      {
+        "id": "kr-2026-12-24-f2",
+        "category": "디저트",
+        "name_ko": "배스킨라빈스 무제한 이용 릴스",
+        "name_orig": "배스킨라빈스 무제한 이용",
+        "price": "확인 못 함",
+        "why": "배스킨라빈스 아이스크림을 정해진 시간 동안 무제한으로 먹는 내용의 릴스가 F&B 분류 8위였습니다. 가격과 이용 조건은 출처에 없어 확인하지 못했습니다.",
+        "evidence_level": "direct",
+        "evidence": "인스타그램 릴스 조회수 667,703회 (hypenow 분석 리포트, F&B 8위). 계정과 릴스 주소는 확인 못 함",
+        "evidence_date": "2026-12-23 발표 (릴스 게시는 12월 16일 무렵)",
+        "metric": "릴스 조회 66만",
+        "embed_url": "https://www.youtube.com/shorts/RvVI6nrD5XU",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 리포트 속 릴스와 같은 내용인지, 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 아이스크림 가게 무제한 이용 체험",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "분석 리포트",
+            "url": "https://www.hypenow.io/contents/2026-12-16_2026-12-19/analysis-report"
+          }
+        ]
+      },
+      {
+        "category": "디저트",
+        "name_ko": "머랭롤",
+        "name_orig": "머랭롤 (CU 피스타치오, 라즈베리 요거트)",
+        "price": "CU 4,900원",
+        "why": "밀가루 반죽 대신 머랭 시트를 말아 만든 디저트입니다. 가로수길과 동대문 가게에 줄이 생겼고 CU가 12월 17일부터 편의점 제품으로 내놨습니다.",
+        "evidence_level": "indirect",
+        "evidence": "네이버 검색 관심도가 4일 만에 19에서 100으로 5배 넘게 올랐다는 보도(위키트리). SNS 조회수는 기사에 없음",
+        "evidence_date": "2026-11-26 (CU 출시 기사 2026-12-13)",
+        "metric": "검색 관심도 4일 만에 5배",
+        "embed_url": "https://www.youtube.com/watch?v=c-hmSvuPQzM",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국에서 줄 서서 사는 머랭롤 단면을 자르는 장면과 편의점 버전 비교",
+        "sources": [
+          {
+            "label": "유행 기사",
+            "url": "https://www.wikitree.co.kr/articles/1177950"
+          },
+          {
+            "label": "CU 출시 기사",
+            "url": "https://viva100.com/article/20261213500170"
+          }
+        ],
+        "id": "kr-2026-12-23-c1",
+        "regulation": ""
+      },
+      {
+        "category": "디저트",
+        "name_ko": "과일 찹쌀떡",
+        "name_orig": "과일 찹쌀떡",
+        "price": "확인 못 함",
+        "why": "과일을 통째로 넣은 찹쌀떡입니다. 디저트 검색량 집계에서 머랭롤을 제치고 1위였습니다.",
+        "evidence_level": "indirect",
+        "evidence": "최근 30일 디저트 검색량 1위 (디저트레이더 집계, 미디어펜 인용). 2위 머랭롤이 406,980회이고 과일 찹쌀떡의 수치는 기사에 없음",
+        "evidence_date": "2026-12-23",
+        "metric": "디저트 검색량 1위",
+        "embed_url": "https://www.youtube.com/watch?v=2lrUIqe8iLA",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "과일 찹쌀떡을 반으로 자르는 단면 영상",
+        "regulation": "유명 가게의 위생 적발을 다룬 뉴스 제목이 검색에 보였습니다. 내용은 확인하지 못했으니 특정 가게를 소개할 때는 확인이 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.mediapen.com/news/view/1146838"
+          }
+        ],
+        "id": "kr-2026-12-24-d5"
+      },
+      {
+        "id": "kr-2026-12-24-e1",
+        "category": "편의점 간식",
+        "name_ko": "CU 리센느 협업 빵과 호빵",
+        "name_orig": "BAKE405 리센느 빵, 리센느 호빵",
+        "price": "확인 못 함",
+        "why": "걸그룹 리센느와 협업한 CU 빵과 도시락입니다. 스티커(띠부씰)를 모으는 팬 구매가 이어져 12월 23일 호빵 3종이 새로 나왔습니다.",
+        "evidence_level": "indirect",
+        "evidence": "빵과 도시락 합계가 출시 3개월 만에 800만 개 돌파, 빵 5종만 680만 개 (뉴스핌). SNS 수치는 기사에 없음",
+        "evidence_date": "2026-12-20",
+        "metric": "3개월 만에 800만 개",
+        "content_idea": "한국 편의점 아이돌 협업 빵과 스티커 뽑기 장면",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.newspim.com/news/view/20261220000062"
+          }
+        ]
+      },
+      {
+        "category": "편의점 간식",
+        "name_ko": "GS25 떡볶퀸 치즈폭탄라볶퀸",
+        "name_orig": "치즈폭탄라볶퀸",
+        "price": "확인 못 함",
+        "why": "구독자 65만 떡볶이 유튜버 떡볶퀸과 GS25가 함께 만든 시리즈입니다. 치즈가 늘어나는 모습 때문에 인증 영상이 많이 올라온다고 기사가 전합니다.",
+        "evidence_level": "indirect",
+        "evidence": "시리즈 누적 판매 150만 개, 치즈폭탄라볶퀸은 출시 약 한 달 만에 30만 개 (GS25 발표, 신아일보). SNS 조회수는 기사에 없음",
+        "evidence_date": "2026-12-20",
+        "metric": "한 달 만에 30만 개",
+        "embed_url": "https://www.youtube.com/shorts/tUOIQzGHvjM",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 편의점 치즈 떡볶이의 치즈 늘어나는 장면",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097098"
+          }
+        ],
+        "id": "kr-2026-12-23-c2",
+        "regulation": ""
+      },
+      {
+        "category": "뷰티",
+        "name_ko": "다이소 바다포도 시트팩",
+        "name_orig": "다이소 바다포도 시트팩 80매",
+        "price": "5,000원",
+        "why": "다이소에서 5,000원에 80매가 든 시트팩입니다. 한 사람당 2개로 구매를 제한할 만큼 재입고 때마다 빨리 팔린다고 합니다.",
+        "evidence_level": "indirect",
+        "evidence": "9월 말까지 160만 개 넘게 판매, 12월 초 재입고 알림 신청 50,575명 (아시아경제). SNS 조회수는 기사에 없음",
+        "evidence_date": "2026-12-21",
+        "metric": "재입고 알림 5만 명",
+        "embed_url": "https://www.youtube.com/shorts/zhGB8rWBfAk",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 다이소에서 구하기 어려운 5,000원 팩 사용 장면",
+        "regulation": "화장품은 수출입 시 성분과 표시 규정 확인이 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://view.asiae.co.kr/visual-news/article/2026122100133224569"
+          }
+        ],
+        "id": "kr-2026-12-24-d4"
+      },
+      {
+        "category": "케이크",
+        "name_ko": "성심당 딸기시루",
+        "name_orig": "성심당 딸기시루",
+        "price": "확인 못 함",
+        "why": "대전 성심당의 겨울 한정 딸기 케이크입니다. 최근 일주일 식품·외식 화제 1위로 꼽혔고, 2.3kg 큰 제품은 케익부띠끄 본점에서만 팝니다.",
+        "evidence_level": "indirect",
+        "evidence": "구매 후기 기준 결제까지 40분, 받기까지 20분 더 대기 (미디어펜). SNS 조회수나 언급량 수치는 기사에 없음",
+        "evidence_date": "2026-12-23",
+        "metric": "결제까지 40분 줄",
+        "embed_url": "https://www.youtube.com/watch?v=5IbkHoxVvVY",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국에서 케이크 하나 사려고 줄 서는 풍경과 딸기가 쏟아지는 단면",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.mediapen.com/news/view/1146838"
+          }
+        ],
+        "id": "kr-2026-12-24-d3",
+        "regulation": ""
+      },
+      {
+        "id": "kr-2026-12-25-g1",
+        "category": "캐릭터 굿즈",
+        "name_ko": "GS25 캐치티니핑 키캡과 크리스마스 씰",
+        "name_orig": "캐치티니핑 키캡, 캐치티니핑 크리스마스 씰",
+        "price": "키캡 5,000원, 씰 3,000원",
+        "why": "GS25가 크리스마스 용품으로 내놓은 캐치티니핑 굿즈입니다. 불황에 1만 원 안팎으로 기분을 내는 소비가 늘었다는 기사에 소개됐습니다.",
+        "evidence_level": "indirect",
+        "evidence": "GS25 크리스마스 용품 매출이 12월 1~16일 전년 대비 109.4% 증가 (이데일리). 이 굿즈만의 판매량이나 SNS 수치는 기사에 없음",
+        "evidence_date": "2026-12-21",
+        "metric": "크리스마스 용품 매출 +109%",
+        "embed_url": "https://www.youtube.com/watch?v=89kHVLHbjE4",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. GS25 제품과 같은 키캡인지, 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 편의점에서 파는 캐릭터 키캡 언박싱",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02545286645680816"
+          }
+        ]
+      }
     ]
-   },
-   {
-    "category": "디저트",
-    "name_ko": "머랭롤",
-    "name_orig": "머랭롤 (CU 피스타치오, 라즈베리 요거트)",
-    "price": "CU 4,900원",
-    "why": "밀가루 반죽 대신 머랭 시트를 말아 만든 디저트입니다. 가로수길과 동대문 가게에 줄이 생겼고 CU가 12월 17일부터 편의점 제품으로 내놨습니다.",
-    "evidence_level": "indirect",
-    "evidence": "네이버 검색 관심도가 4일 만에 19에서 100으로 5배 넘게 올랐다는 보도(위키트리). SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-11-26 (CU 출시 기사 2026-12-13)",
-    "metric": "검색 관심도 4일 만에 5배",
-    "embed_url": "https://www.youtube.com/watch?v=c-hmSvuPQzM",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국에서 줄 서서 사는 머랭롤 단면을 자르는 장면과 편의점 버전 비교",
-    "sources": [
-     {
-      "label": "유행 기사",
-      "url": "https://www.wikitree.co.kr/articles/1177950"
-     },
-     {
-      "label": "CU 출시 기사",
-      "url": "https://viva100.com/article/20261213500170"
-     }
-    ],
-    "id": "kr-2026-12-23-c1",
-    "regulation": ""
-   },
-   {
-    "category": "디저트",
-    "name_ko": "과일 찹쌀떡",
-    "name_orig": "과일 찹쌀떡",
-    "price": "확인 못 함",
-    "why": "과일을 통째로 넣은 찹쌀떡입니다. 디저트 검색량 집계에서 머랭롤을 제치고 1위였습니다.",
-    "evidence_level": "indirect",
-    "evidence": "최근 30일 디저트 검색량 1위 (디저트레이더 집계, 미디어펜 인용). 2위 머랭롤이 406,980회이고 과일 찹쌀떡의 수치는 기사에 없음",
-    "evidence_date": "2026-12-23",
-    "metric": "디저트 검색량 1위",
-    "embed_url": "https://www.youtube.com/watch?v=2lrUIqe8iLA",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "과일 찹쌀떡을 반으로 자르는 단면 영상",
-    "regulation": "유명 가게의 위생 적발을 다룬 뉴스 제목이 검색에 보였습니다. 내용은 확인하지 못했으니 특정 가게를 소개할 때는 확인이 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.mediapen.com/news/view/1146838"
-     }
-    ],
-    "id": "kr-2026-12-24-d5"
-   },
-   {
-    "id": "kr-2026-12-24-e1",
-    "category": "편의점 간식",
-    "name_ko": "CU 리센느 협업 빵과 호빵",
-    "name_orig": "BAKE405 리센느 빵, 리센느 호빵",
-    "price": "확인 못 함",
-    "why": "걸그룹 리센느와 협업한 CU 빵과 도시락입니다. 스티커(띠부씰)를 모으는 팬 구매가 이어져 12월 23일 호빵 3종이 새로 나왔습니다.",
-    "evidence_level": "indirect",
-    "evidence": "빵과 도시락 합계가 출시 3개월 만에 800만 개 돌파, 빵 5종만 680만 개 (뉴스핌). SNS 수치는 기사에 없음",
-    "evidence_date": "2026-12-20",
-    "metric": "3개월 만에 800만 개",
-    "content_idea": "한국 편의점 아이돌 협업 빵과 스티커 뽑기 장면",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.newspim.com/news/view/20261220000062"
-     }
+  },
+  {
+    "date": "2026-12-24",
+    "window": "2026-12-18~2026-12-24",
+    "note": "12월 24일 오후 5시 기준으로 다시 조사했습니다. 근거가 최근 1주일(12월 18~24일)에 나온 10개입니다. 순위는 SNS 조회수가 큰 순, 그다음 검색량, 판매량, 줄 서기 보도 순으로 제가 매긴 것이고 공식 집계가 아닙니다. 1위와 3위 릴스는 12월 16일 무렵 게시분이고 리포트가 12월 23일에 나왔습니다.",
+    "items": [
+      {
+        "id": "kr-2026-12-24-f1",
+        "category": "생활용품",
+        "name_ko": "다이소 장우산 릴스",
+        "name_orig": "다이소 장우산",
+        "price": "확인 못 함",
+        "why": "다이소 장우산을 소재로 한 웃긴 릴스가 12월 16~19일 게시분 가운데 홈·리빙 분류 1위였습니다. 이 계정 평소 조회수(약 16만 회)의 20배가 넘습니다.",
+        "evidence_level": "direct",
+        "evidence": "인스타그램 릴스 조회수 3,545,439회, 계정 @qseolneon (hypenow 분석 리포트). 제품 판매량 자료는 아님",
+        "evidence_date": "2026-12-23 발표 (릴스 게시는 12월 16일 무렵)",
+        "metric": "릴스 조회 354만",
+        "embed_url": "https://www.instagram.com/reel/Dg_cURTT5_R/",
+        "content_idea": "한국 다이소 물건으로 만든 유머 릴스 형식을 대만용으로 따라 하기",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "분석 리포트",
+            "url": "https://www.hypenow.io/contents/2026-12-16_2026-12-19/analysis-report"
+          }
+        ]
+      },
+      {
+        "category": "라면",
+        "name_ko": "오뚜기 스낵면 누룽지",
+        "name_orig": "오뚜기 스낵면 누룽지",
+        "price": "확인 못 함",
+        "why": "스낵면에 누룽지를 넣은 신제품입니다. 리뷰 영상 조회수가 닷새 만에 두 배 가까이 늘었다고 기사가 전합니다.",
+        "evidence_level": "direct",
+        "evidence": "관련 유튜브 영상 조회수가 12월 18일 363,123회에서 23일 692,780회로 약 1.9배 (미디어펜). 어느 영상들의 합계인지는 기사에 자세히 없음",
+        "evidence_date": "2026-12-23",
+        "metric": "유튜브 조회 69만",
+        "embed_url": "https://www.youtube.com/watch?v=T2YlhgT3IC4",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 신상 라면에 누룽지가 들어간 모습과 끓이는 장면",
+        "regulation": "라면은 수입 신고와 표시 기준 확인이 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.mediapen.com/news/view/1146838"
+          }
+        ],
+        "id": "kr-2026-12-24-d1"
+      },
+      {
+        "id": "kr-2026-12-24-f2",
+        "category": "디저트",
+        "name_ko": "배스킨라빈스 무제한 이용 릴스",
+        "name_orig": "배스킨라빈스 무제한 이용",
+        "price": "확인 못 함",
+        "why": "배스킨라빈스 아이스크림을 정해진 시간 동안 무제한으로 먹는 내용의 릴스가 F&B 분류 8위였습니다. 가격과 이용 조건은 출처에 없어 확인하지 못했습니다.",
+        "evidence_level": "direct",
+        "evidence": "인스타그램 릴스 조회수 667,703회 (hypenow 분석 리포트, F&B 8위). 계정과 릴스 주소는 확인 못 함",
+        "evidence_date": "2026-12-23 발표 (릴스 게시는 12월 16일 무렵)",
+        "metric": "릴스 조회 66만",
+        "embed_url": "https://www.youtube.com/shorts/RvVI6nrD5XU",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 리포트 속 릴스와 같은 내용인지, 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 아이스크림 가게 무제한 이용 체험",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "분석 리포트",
+            "url": "https://www.hypenow.io/contents/2026-12-16_2026-12-19/analysis-report"
+          }
+        ]
+      },
+      {
+        "category": "디저트",
+        "name_ko": "머랭롤",
+        "name_orig": "머랭롤 (CU 피스타치오, 라즈베리 요거트)",
+        "price": "CU 4,900원",
+        "why": "밀가루 반죽 대신 머랭 시트를 말아 만든 디저트입니다. 가로수길과 동대문 가게에 줄이 생겼고 CU가 12월 17일부터 편의점 제품으로 내놨습니다.",
+        "evidence_level": "indirect",
+        "evidence": "네이버 검색 관심도가 4일 만에 19에서 100으로 5배 넘게 올랐다는 보도(위키트리). SNS 조회수는 기사에 없음",
+        "evidence_date": "2026-11-26 (CU 출시 기사 2026-12-13)",
+        "metric": "검색 관심도 4일 만에 5배",
+        "embed_url": "https://www.youtube.com/watch?v=c-hmSvuPQzM",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국에서 줄 서서 사는 머랭롤 단면을 자르는 장면과 편의점 버전 비교",
+        "sources": [
+          {
+            "label": "유행 기사",
+            "url": "https://www.wikitree.co.kr/articles/1177950"
+          },
+          {
+            "label": "CU 출시 기사",
+            "url": "https://viva100.com/article/20261213500170"
+          }
+        ],
+        "id": "kr-2026-12-23-c1",
+        "regulation": ""
+      },
+      {
+        "category": "디저트",
+        "name_ko": "과일 찹쌀떡",
+        "name_orig": "과일 찹쌀떡",
+        "price": "확인 못 함",
+        "why": "과일을 통째로 넣은 찹쌀떡입니다. 디저트 검색량 집계에서 머랭롤을 제치고 1위였습니다.",
+        "evidence_level": "indirect",
+        "evidence": "최근 30일 디저트 검색량 1위 (디저트레이더 집계, 미디어펜 인용). 2위 머랭롤이 406,980회이고 과일 찹쌀떡의 수치는 기사에 없음",
+        "evidence_date": "2026-12-23",
+        "metric": "디저트 검색량 1위",
+        "embed_url": "https://www.youtube.com/watch?v=2lrUIqe8iLA",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "과일 찹쌀떡을 반으로 자르는 단면 영상",
+        "regulation": "유명 가게의 위생 적발을 다룬 뉴스 제목이 검색에 보였습니다. 내용은 확인하지 못했으니 특정 가게를 소개할 때는 확인이 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.mediapen.com/news/view/1146838"
+          }
+        ],
+        "id": "kr-2026-12-24-d5"
+      },
+      {
+        "id": "kr-2026-12-24-e1",
+        "category": "편의점 간식",
+        "name_ko": "CU 리센느 협업 빵과 호빵",
+        "name_orig": "BAKE405 리센느 빵, 리센느 호빵",
+        "price": "확인 못 함",
+        "why": "걸그룹 리센느와 협업한 CU 빵과 도시락입니다. 스티커(띠부씰)를 모으는 팬 구매가 이어져 12월 23일 호빵 3종이 새로 나왔습니다.",
+        "evidence_level": "indirect",
+        "evidence": "빵과 도시락 합계가 출시 3개월 만에 800만 개 돌파, 빵 5종만 680만 개 (뉴스핌). SNS 수치는 기사에 없음",
+        "evidence_date": "2026-12-20",
+        "metric": "3개월 만에 800만 개",
+        "content_idea": "한국 편의점 아이돌 협업 빵과 스티커 뽑기 장면",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.newspim.com/news/view/20261220000062"
+          }
+        ]
+      },
+      {
+        "category": "편의점 간식",
+        "name_ko": "GS25 떡볶퀸 치즈폭탄라볶퀸",
+        "name_orig": "치즈폭탄라볶퀸",
+        "price": "확인 못 함",
+        "why": "구독자 65만 떡볶이 유튜버 떡볶퀸과 GS25가 함께 만든 시리즈입니다. 치즈가 늘어나는 모습 때문에 인증 영상이 많이 올라온다고 기사가 전합니다.",
+        "evidence_level": "indirect",
+        "evidence": "시리즈 누적 판매 150만 개, 치즈폭탄라볶퀸은 출시 약 한 달 만에 30만 개 (GS25 발표, 신아일보). SNS 조회수는 기사에 없음",
+        "evidence_date": "2026-12-20",
+        "metric": "한 달 만에 30만 개",
+        "embed_url": "https://www.youtube.com/shorts/tUOIQzGHvjM",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 편의점 치즈 떡볶이의 치즈 늘어나는 장면",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097098"
+          }
+        ],
+        "id": "kr-2026-12-23-c2",
+        "regulation": ""
+      },
+      {
+        "category": "뷰티",
+        "name_ko": "다이소 바다포도 시트팩",
+        "name_orig": "다이소 바다포도 시트팩 80매",
+        "price": "5,000원",
+        "why": "다이소에서 5,000원에 80매가 든 시트팩입니다. 한 사람당 2개로 구매를 제한할 만큼 재입고 때마다 빨리 팔린다고 합니다.",
+        "evidence_level": "indirect",
+        "evidence": "9월 말까지 160만 개 넘게 판매, 12월 초 재입고 알림 신청 50,575명 (아시아경제). SNS 조회수는 기사에 없음",
+        "evidence_date": "2026-12-21",
+        "metric": "재입고 알림 5만 명",
+        "embed_url": "https://www.youtube.com/shorts/zhGB8rWBfAk",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 다이소에서 구하기 어려운 5,000원 팩 사용 장면",
+        "regulation": "화장품은 수출입 시 성분과 표시 규정 확인이 필요합니다.",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://view.asiae.co.kr/visual-news/article/2026122100133224569"
+          }
+        ],
+        "id": "kr-2026-12-24-d4"
+      },
+      {
+        "category": "케이크",
+        "name_ko": "성심당 딸기시루",
+        "name_orig": "성심당 딸기시루",
+        "price": "확인 못 함",
+        "why": "대전 성심당의 겨울 한정 딸기 케이크입니다. 최근 일주일 식품·외식 화제 1위로 꼽혔고, 2.3kg 큰 제품은 케익부띠끄 본점에서만 팝니다.",
+        "evidence_level": "indirect",
+        "evidence": "구매 후기 기준 결제까지 40분, 받기까지 20분 더 대기 (미디어펜). SNS 조회수나 언급량 수치는 기사에 없음",
+        "evidence_date": "2026-12-23",
+        "metric": "결제까지 40분 줄",
+        "embed_url": "https://www.youtube.com/watch?v=5IbkHoxVvVY",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국에서 케이크 하나 사려고 줄 서는 풍경과 딸기가 쏟아지는 단면",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.mediapen.com/news/view/1146838"
+          }
+        ],
+        "id": "kr-2026-12-24-d3",
+        "regulation": ""
+      },
+      {
+        "category": "캐릭터 굿즈",
+        "content_idea": "한국의 치이카와 줄 서기 현장과 굿즈 가격을 정리한 카드 게시물",
+        "evidence": "지그재그에서 치이카와 검색량 전년 대비 1850%, 거래액 4127% 증가. SNS 조회수 같은 직접 수치는 기사에 없음",
+        "evidence_date": "2026-12-13",
+        "evidence_level": "indirect",
+        "id": "kr-2026-12-22-b4",
+        "name_ko": "치이카와 굿즈 오픈런 (맥도날드 해피밀 피규어 등)",
+        "name_orig": "먼작귀, ちいかわ",
+        "price": "랏코 키링 정가 2만 7천 원, 되팔이 14만 원대 매물",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://biz.heraldcorp.com/article/10967678"
+          }
+        ],
+        "why": "9월 극장판 개봉 뒤 굿즈 줄 서기가 이어지고 있습니다. 용산 팝업에는 새벽 3시부터 기다린 사람이 있었고, 맥도날드 해피밀 피규어는 12월 10일과 17일에 나뉘어 나왔습니다.",
+        "metric": "검색량 +1850%",
+        "embed_url": "https://www.youtube.com/shorts/2wPcsvJLKFA",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다."
+      }
     ]
-   },
-   {
-    "category": "편의점 간식",
-    "name_ko": "GS25 떡볶퀸 치즈폭탄라볶퀸",
-    "name_orig": "치즈폭탄라볶퀸",
-    "price": "확인 못 함",
-    "why": "구독자 65만 떡볶이 유튜버 떡볶퀸과 GS25가 함께 만든 시리즈입니다. 치즈가 늘어나는 모습 때문에 인증 영상이 많이 올라온다고 기사가 전합니다.",
-    "evidence_level": "indirect",
-    "evidence": "시리즈 누적 판매 150만 개, 치즈폭탄라볶퀸은 출시 약 한 달 만에 30만 개 (GS25 발표, 신아일보). SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-12-20",
-    "metric": "한 달 만에 30만 개",
-    "embed_url": "https://www.youtube.com/shorts/tUOIQzGHvjM",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 편의점 치즈 떡볶이의 치즈 늘어나는 장면",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097098"
-     }
-    ],
-    "id": "kr-2026-12-23-c2",
-    "regulation": ""
-   },
-   {
-    "category": "뷰티",
-    "name_ko": "다이소 바다포도 시트팩",
-    "name_orig": "다이소 바다포도 시트팩 80매",
-    "price": "5,000원",
-    "why": "다이소에서 5,000원에 80매가 든 시트팩입니다. 한 사람당 2개로 구매를 제한할 만큼 재입고 때마다 빨리 팔린다고 합니다.",
-    "evidence_level": "indirect",
-    "evidence": "9월 말까지 160만 개 넘게 판매, 12월 초 재입고 알림 신청 50,575명 (아시아경제). SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-12-21",
-    "metric": "재입고 알림 5만 명",
-    "embed_url": "https://www.youtube.com/shorts/zhGB8rWBfAk",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 다이소에서 구하기 어려운 5,000원 팩 사용 장면",
-    "regulation": "화장품은 수출입 시 성분과 표시 규정 확인이 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://view.asiae.co.kr/visual-news/article/2026122100133224569"
-     }
-    ],
-    "id": "kr-2026-12-24-d4"
-   },
-   {
-    "category": "케이크",
-    "name_ko": "성심당 딸기시루",
-    "name_orig": "성심당 딸기시루",
-    "price": "확인 못 함",
-    "why": "대전 성심당의 겨울 한정 딸기 케이크입니다. 최근 일주일 식품·외식 화제 1위로 꼽혔고, 2.3kg 큰 제품은 케익부띠끄 본점에서만 팝니다.",
-    "evidence_level": "indirect",
-    "evidence": "구매 후기 기준 결제까지 40분, 받기까지 20분 더 대기 (미디어펜). SNS 조회수나 언급량 수치는 기사에 없음",
-    "evidence_date": "2026-12-23",
-    "metric": "결제까지 40분 줄",
-    "embed_url": "https://www.youtube.com/watch?v=5IbkHoxVvVY",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국에서 케이크 하나 사려고 줄 서는 풍경과 딸기가 쏟아지는 단면",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.mediapen.com/news/view/1146838"
-     }
-    ],
-    "id": "kr-2026-12-24-d3",
-    "regulation": ""
-   },
-   {
-    "id": "kr-2026-12-25-g1",
-    "category": "캐릭터 굿즈",
-    "name_ko": "GS25 캐치티니핑 키캡과 크리스마스 씰",
-    "name_orig": "캐치티니핑 키캡, 캐치티니핑 크리스마스 씰",
-    "price": "키캡 5,000원, 씰 3,000원",
-    "why": "GS25가 크리스마스 용품으로 내놓은 캐치티니핑 굿즈입니다. 불황에 1만 원 안팎으로 기분을 내는 소비가 늘었다는 기사에 소개됐습니다.",
-    "evidence_level": "indirect",
-    "evidence": "GS25 크리스마스 용품 매출이 12월 1~16일 전년 대비 109.4% 증가 (이데일리). 이 굿즈만의 판매량이나 SNS 수치는 기사에 없음",
-    "evidence_date": "2026-12-21",
-    "metric": "크리스마스 용품 매출 +109%",
-    "embed_url": "https://www.youtube.com/watch?v=89kHVLHbjE4",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. GS25 제품과 같은 키캡인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 편의점에서 파는 캐릭터 키캡 언박싱",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02545286645680816"
-     }
+  },
+  {
+    "date": "2026-12-23",
+    "note": "직접 근거 1개, 간접 근거 4개입니다. 판매량과 검색량 기사는 SNS 조회수가 아니라서 간접 근거로 분류했습니다.",
+    "items": [
+      {
+        "category": "디저트",
+        "name_ko": "머랭롤",
+        "name_orig": "머랭롤 (CU 피스타치오, 라즈베리 요거트)",
+        "price": "CU 4,900원",
+        "why": "밀가루 반죽 대신 머랭 시트를 말아 만든 디저트입니다. 가로수길과 동대문 가게에 줄이 생겼고 CU가 12월 17일부터 편의점 제품으로 내놨습니다.",
+        "evidence_level": "indirect",
+        "evidence": "네이버 검색 관심도가 4일 만에 19에서 100으로 5배 넘게 올랐다는 보도(위키트리). SNS 조회수는 기사에 없음",
+        "evidence_date": "2026-11-26 (CU 출시 기사 2026-12-13)",
+        "metric": "검색 관심도 4일 만에 5배",
+        "embed_url": "https://www.youtube.com/watch?v=c-hmSvuPQzM",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국에서 줄 서서 사는 머랭롤 단면을 자르는 장면과 편의점 버전 비교",
+        "sources": [
+          {
+            "label": "유행 기사",
+            "url": "https://www.wikitree.co.kr/articles/1177950"
+          },
+          {
+            "label": "CU 출시 기사",
+            "url": "https://viva100.com/article/20261213500170"
+          }
+        ],
+        "id": "kr-2026-12-23-c1",
+        "regulation": ""
+      },
+      {
+        "category": "편의점 간식",
+        "name_ko": "GS25 떡볶퀸 치즈폭탄라볶퀸",
+        "name_orig": "치즈폭탄라볶퀸",
+        "price": "확인 못 함",
+        "why": "구독자 65만 떡볶이 유튜버 떡볶퀸과 GS25가 함께 만든 시리즈입니다. 치즈가 늘어나는 모습 때문에 인증 영상이 많이 올라온다고 기사가 전합니다.",
+        "evidence_level": "indirect",
+        "evidence": "시리즈 누적 판매 150만 개, 치즈폭탄라볶퀸은 출시 약 한 달 만에 30만 개 (GS25 발표, 신아일보). SNS 조회수는 기사에 없음",
+        "evidence_date": "2026-12-20",
+        "metric": "한 달 만에 30만 개",
+        "embed_url": "https://www.youtube.com/shorts/tUOIQzGHvjM",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 편의점 치즈 떡볶이의 치즈 늘어나는 장면",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097098"
+          }
+        ],
+        "id": "kr-2026-12-23-c2",
+        "regulation": ""
+      },
+      {
+        "category": "카페 메뉴",
+        "name_ko": "메가MGC커피 컵어묵탕",
+        "name_orig": "엠지씨네 컵어묵탕",
+        "price": "3,300원",
+        "why": "저가 커피 가게에서 파는 컵 어묵탕입니다. 삼진어묵과 함께 만들었고 12월 3일 전국 매장에 나왔습니다.",
+        "evidence_level": "indirect",
+        "evidence": "전국 출시 7일 만에 누적 18만 개 판매 (회사 발표, 한국경제). 온라인 후기가 이어졌다는 언급만 있고 SNS 수치는 없음",
+        "evidence_date": "2026-12-10",
+        "metric": "7일 만에 18만 개",
+        "content_idea": "한국 카페에서 커피 대신 어묵탕을 사 먹는 겨울 풍경",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.hankyung.com/article/202612100688g"
+          }
+        ],
+        "id": "kr-2026-12-23-c3",
+        "regulation": ""
+      },
+      {
+        "category": "의류",
+        "name_ko": "다이소 5,000원 니트",
+        "name_orig": "다이소 니트 상의, 니트 긴팔 티",
+        "price": "5,000원",
+        "why": "다이소가 5,000원 균일가로 내놓은 니트입니다. 여성용 상의는 검정과 아이보리 두 색입니다.",
+        "evidence_level": "indirect",
+        "evidence": "상품 페이지를 하루 6,000명 이상이 조회했다는 보도(위키트리). 품절 수량이나 SNS 조회수는 기사에 없음",
+        "evidence_date": "2026-12-15",
+        "metric": "하루 6,000명 조회",
+        "embed_url": "https://www.youtube.com/watch?v=WqVYqp800mE",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
+        "content_idea": "한국 다이소에서 5,000원으로 사는 겨울 옷 입어 보기",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://www.wikitree.co.kr/articles/1183475"
+          }
+        ],
+        "id": "kr-2026-12-23-c4",
+        "regulation": ""
+      },
+      {
+        "category": "베이커리",
+        "name_ko": "호떡모찌 베이글 릴스",
+        "name_orig": "호떡모찌 베이글",
+        "price": "확인 못 함",
+        "why": "호떡모찌 베이글을 다룬 릴스가 12월 8~11일 게시분 분류 1위였습니다. 메가MGC커피도 같은 이름의 빵을 12월 10일 내놨지만 릴스 속 제품과 같은지는 확인하지 못했습니다.",
+        "evidence_level": "direct",
+        "evidence": "인스타그램 릴스 조회수 461,182회 (hypenow 분석 리포트, 패션 분류 1위로 표기). 계정과 릴스 주소는 확인 못 함",
+        "evidence_date": "2026-12-08~12-11 게시, 리포트 2026-12-18",
+        "metric": "릴스 조회 46만",
+        "content_idea": "호떡과 모찌를 합친 한국식 베이글을 반으로 가르는 장면",
+        "sources": [
+          {
+            "label": "분석 리포트",
+            "url": "https://www.hypenow.io/contents/2026-12-08_2026-12-11/analysis-report"
+          },
+          {
+            "label": "메가커피 기사",
+            "url": "https://www.hankyung.com/article/202612100688g"
+          }
+        ],
+        "id": "kr-2026-12-23-c5",
+        "regulation": ""
+      }
     ]
-   }
-  ]
- },
- {
-  "date": "2026-12-24",
-  "window": "2026-12-18~2026-12-24",
-  "note": "12월 24일 오후 5시 기준으로 다시 조사했습니다. 근거가 최근 1주일(12월 18~24일)에 나온 10개입니다. 순위는 SNS 조회수가 큰 순, 그다음 검색량, 판매량, 줄 서기 보도 순으로 제가 매긴 것이고 공식 집계가 아닙니다. 1위와 3위 릴스는 12월 16일 무렵 게시분이고 리포트가 12월 23일에 나왔습니다.",
-  "items": [
-   {
-    "id": "kr-2026-12-24-f1",
-    "category": "생활용품",
-    "name_ko": "다이소 장우산 릴스",
-    "name_orig": "다이소 장우산",
-    "price": "확인 못 함",
-    "why": "다이소 장우산을 소재로 한 웃긴 릴스가 12월 16~19일 게시분 가운데 홈·리빙 분류 1위였습니다. 이 계정 평소 조회수(약 16만 회)의 20배가 넘습니다.",
-    "evidence_level": "direct",
-    "evidence": "인스타그램 릴스 조회수 3,545,439회, 계정 @qseolneon (hypenow 분석 리포트). 제품 판매량 자료는 아님",
-    "evidence_date": "2026-12-23 발표 (릴스 게시는 12월 16일 무렵)",
-    "metric": "릴스 조회 354만",
-    "embed_url": "https://www.instagram.com/reel/Dg_cURTT5_R/",
-    "content_idea": "한국 다이소 물건으로 만든 유머 릴스 형식을 대만용으로 따라 하기",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "분석 리포트",
-      "url": "https://www.hypenow.io/contents/2026-12-16_2026-12-19/analysis-report"
-     }
-    ]
-   },
-   {
-    "category": "라면",
-    "name_ko": "오뚜기 스낵면 누룽지",
-    "name_orig": "오뚜기 스낵면 누룽지",
-    "price": "확인 못 함",
-    "why": "스낵면에 누룽지를 넣은 신제품입니다. 리뷰 영상 조회수가 닷새 만에 두 배 가까이 늘었다고 기사가 전합니다.",
-    "evidence_level": "direct",
-    "evidence": "관련 유튜브 영상 조회수가 12월 18일 363,123회에서 23일 692,780회로 약 1.9배 (미디어펜). 어느 영상들의 합계인지는 기사에 자세히 없음",
-    "evidence_date": "2026-12-23",
-    "metric": "유튜브 조회 69만",
-    "embed_url": "https://www.youtube.com/watch?v=T2YlhgT3IC4",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 신상 라면에 누룽지가 들어간 모습과 끓이는 장면",
-    "regulation": "라면은 수입 신고와 표시 기준 확인이 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.mediapen.com/news/view/1146838"
-     }
+  },
+  {
+    "date": "2026-12-22",
+    "items": [
+      {
+        "category": "패션 소품",
+        "content_idea": "한국 사람들이 줄 서서 사는 1만 원 스카프 6장을 펼쳐 보여 주는 릴스",
+        "evidence": "관련 인스타그램 릴스 조회수 130만~412만 회 (헤럴드경제 보도)",
+        "evidence_date": "2026-12-13",
+        "evidence_level": "direct",
+        "id": "kr-2026-12-22-b1",
+        "name_ko": "남대문 스카프 6장에 1만 원",
+        "name_orig": "남대문시장 한양사",
+        "price": "6장 1만 원",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://biz.heraldcorp.com/article/10967678"
+          }
+        ],
+        "why": "남대문시장 스카프 가게 영상이 인스타그램에서 퍼지면서 줄을 서서 사는 물건이 됐다고 기사가 전합니다.",
+        "metric": "릴스 조회 130만~412만",
+        "embed_url": "https://www.youtube.com/shorts/t4xxNIXy6UQ",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "간식",
+        "content_idea": "한국에서 유행하는 젤리 얼려 먹기를 직접 해 보는 짧은 영상",
+        "evidence": "인스타그램 릴스 1편 조회 453,748회. 릴스 1편의 수치라 넓은 유행인지는 확인 못 함",
+        "evidence_date": "2026-12-12 게시, 12-18 집계",
+        "evidence_level": "direct",
+        "id": "kr-2026-12-22-b2",
+        "name_ko": "하리보 파스타바스타 젤리 얼려 먹기",
+        "name_orig": "하리보 파스타바스타",
+        "price": "확인 못 함",
+        "regulation": "식품은 대만 반입·판매 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
+        "sources": [
+          {
+            "label": "릴스 분석 리포트",
+            "url": "https://www.hypenow.io/contents/2026-12-12_2026-12-15/analysis-report"
+          }
+        ],
+        "why": "새로 나온 하리보 젤리를 얼려 먹는 리뷰 릴스가 12월 12일 게시분 음식 분야 1위였습니다.",
+        "embed_url": "https://www.instagram.com/reel/Dg2V72aRn2V/",
+        "metric": "릴스 조회 45만"
+      },
+      {
+        "category": "완구",
+        "content_idea": "손에서 놓기 힘든 장난감이라는 한 줄과 함께 만지는 장면만 보여 주는 영상",
+        "evidence": "인스타그램 릴스 1편 조회 443,532회. 릴스 1편의 수치라 넓은 유행인지는 확인 못 함",
+        "evidence_date": "2026-12-12 게시, 12-18 집계",
+        "evidence_level": "direct",
+        "id": "kr-2026-12-22-b3",
+        "name_ko": "탱글 피젯 토이",
+        "name_orig": "Tangle fidget toy",
+        "price": "확인 못 함",
+        "regulation": "어린이용으로 팔면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
+        "sources": [
+          {
+            "label": "릴스 분석 리포트",
+            "url": "https://www.hypenow.io/contents/2026-12-12_2026-12-15/analysis-report"
+          }
+        ],
+        "why": "손으로 꼬고 푸는 피젯 토이를 보여 주는 릴스가 12월 12일 게시분 홈·리빙 분야 3위였습니다.",
+        "embed_url": "https://www.instagram.com/reel/Dg2W4GRSg9G/",
+        "metric": "릴스 조회 44만"
+      },
+      {
+        "category": "캐릭터 굿즈",
+        "content_idea": "한국의 치이카와 줄 서기 현장과 굿즈 가격을 정리한 카드 게시물",
+        "evidence": "지그재그에서 치이카와 검색량 전년 대비 1850%, 거래액 4127% 증가. SNS 조회수 같은 직접 수치는 기사에 없음",
+        "evidence_date": "2026-12-13",
+        "evidence_level": "indirect",
+        "id": "kr-2026-12-22-b4",
+        "name_ko": "치이카와 굿즈 오픈런 (맥도날드 해피밀 피규어 등)",
+        "name_orig": "먼작귀, ちいかわ",
+        "price": "랏코 키링 정가 2만 7천 원, 되팔이 14만 원대 매물",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://biz.heraldcorp.com/article/10967678"
+          }
+        ],
+        "why": "9월 극장판 개봉 뒤 굿즈 줄 서기가 이어지고 있습니다. 용산 팝업에는 새벽 3시부터 기다린 사람이 있었고, 맥도날드 해피밀 피규어는 12월 10일과 17일에 나뉘어 나왔습니다.",
+        "metric": "검색량 +1850%",
+        "embed_url": "https://www.youtube.com/shorts/2wPcsvJLKFA",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다."
+      },
+      {
+        "category": "컵·텀블러",
+        "content_idea": "한국 스타벅스 한정 컵 실물과 구하는 방법 소개",
+        "evidence": "스레드에 자기 앞에서 품절됐다는 글이 올라왔다고 기사가 전함. 조회수나 게시물 수는 없음",
+        "evidence_date": "2026-12-13",
+        "evidence_level": "indirect",
+        "id": "kr-2026-12-22-b5",
+        "name_ko": "스타벅스 헬로키티 리유저블 컵",
+        "name_orig": "스타벅스 코리아",
+        "price": "개당 1만~2만 원대",
+        "regulation": "",
+        "sources": [
+          {
+            "label": "기사 보기",
+            "url": "https://biz.heraldcorp.com/article/10967678"
+          }
+        ],
+        "why": "매장에서 바로 품절되는 굿즈로 기사에 소개됐습니다.",
+        "metric": "품절 보도",
+        "embed_url": "https://www.youtube.com/shorts/laagFWQsmbY",
+        "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다."
+      }
     ],
-    "id": "kr-2026-12-24-d1"
-   },
-   {
-    "id": "kr-2026-12-24-f2",
-    "category": "디저트",
-    "name_ko": "배스킨라빈스 무제한 이용 릴스",
-    "name_orig": "배스킨라빈스 무제한 이용",
-    "price": "확인 못 함",
-    "why": "배스킨라빈스 아이스크림을 정해진 시간 동안 무제한으로 먹는 내용의 릴스가 F&B 분류 8위였습니다. 가격과 이용 조건은 출처에 없어 확인하지 못했습니다.",
-    "evidence_level": "direct",
-    "evidence": "인스타그램 릴스 조회수 667,703회 (hypenow 분석 리포트, F&B 8위). 계정과 릴스 주소는 확인 못 함",
-    "evidence_date": "2026-12-23 발표 (릴스 게시는 12월 16일 무렵)",
-    "metric": "릴스 조회 66만",
-    "embed_url": "https://www.youtube.com/shorts/RvVI6nrD5XU",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 리포트 속 릴스와 같은 내용인지, 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 아이스크림 가게 무제한 이용 체험",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "분석 리포트",
-      "url": "https://www.hypenow.io/contents/2026-12-16_2026-12-19/analysis-report"
-     }
-    ]
-   },
-   {
-    "category": "디저트",
-    "name_ko": "머랭롤",
-    "name_orig": "머랭롤 (CU 피스타치오, 라즈베리 요거트)",
-    "price": "CU 4,900원",
-    "why": "밀가루 반죽 대신 머랭 시트를 말아 만든 디저트입니다. 가로수길과 동대문 가게에 줄이 생겼고 CU가 12월 17일부터 편의점 제품으로 내놨습니다.",
-    "evidence_level": "indirect",
-    "evidence": "네이버 검색 관심도가 4일 만에 19에서 100으로 5배 넘게 올랐다는 보도(위키트리). SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-11-26 (CU 출시 기사 2026-12-13)",
-    "metric": "검색 관심도 4일 만에 5배",
-    "embed_url": "https://www.youtube.com/watch?v=c-hmSvuPQzM",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국에서 줄 서서 사는 머랭롤 단면을 자르는 장면과 편의점 버전 비교",
-    "sources": [
-     {
-      "label": "유행 기사",
-      "url": "https://www.wikitree.co.kr/articles/1177950"
-     },
-     {
-      "label": "CU 출시 기사",
-      "url": "https://viva100.com/article/20261213500170"
-     }
-    ],
-    "id": "kr-2026-12-23-c1",
-    "regulation": ""
-   },
-   {
-    "category": "디저트",
-    "name_ko": "과일 찹쌀떡",
-    "name_orig": "과일 찹쌀떡",
-    "price": "확인 못 함",
-    "why": "과일을 통째로 넣은 찹쌀떡입니다. 디저트 검색량 집계에서 머랭롤을 제치고 1위였습니다.",
-    "evidence_level": "indirect",
-    "evidence": "최근 30일 디저트 검색량 1위 (디저트레이더 집계, 미디어펜 인용). 2위 머랭롤이 406,980회이고 과일 찹쌀떡의 수치는 기사에 없음",
-    "evidence_date": "2026-12-23",
-    "metric": "디저트 검색량 1위",
-    "embed_url": "https://www.youtube.com/watch?v=2lrUIqe8iLA",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "과일 찹쌀떡을 반으로 자르는 단면 영상",
-    "regulation": "유명 가게의 위생 적발을 다룬 뉴스 제목이 검색에 보였습니다. 내용은 확인하지 못했으니 특정 가게를 소개할 때는 확인이 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.mediapen.com/news/view/1146838"
-     }
-    ],
-    "id": "kr-2026-12-24-d5"
-   },
-   {
-    "id": "kr-2026-12-24-e1",
-    "category": "편의점 간식",
-    "name_ko": "CU 리센느 협업 빵과 호빵",
-    "name_orig": "BAKE405 리센느 빵, 리센느 호빵",
-    "price": "확인 못 함",
-    "why": "걸그룹 리센느와 협업한 CU 빵과 도시락입니다. 스티커(띠부씰)를 모으는 팬 구매가 이어져 12월 23일 호빵 3종이 새로 나왔습니다.",
-    "evidence_level": "indirect",
-    "evidence": "빵과 도시락 합계가 출시 3개월 만에 800만 개 돌파, 빵 5종만 680만 개 (뉴스핌). SNS 수치는 기사에 없음",
-    "evidence_date": "2026-12-20",
-    "metric": "3개월 만에 800만 개",
-    "content_idea": "한국 편의점 아이돌 협업 빵과 스티커 뽑기 장면",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.newspim.com/news/view/20261220000062"
-     }
-    ]
-   },
-   {
-    "category": "편의점 간식",
-    "name_ko": "GS25 떡볶퀸 치즈폭탄라볶퀸",
-    "name_orig": "치즈폭탄라볶퀸",
-    "price": "확인 못 함",
-    "why": "구독자 65만 떡볶이 유튜버 떡볶퀸과 GS25가 함께 만든 시리즈입니다. 치즈가 늘어나는 모습 때문에 인증 영상이 많이 올라온다고 기사가 전합니다.",
-    "evidence_level": "indirect",
-    "evidence": "시리즈 누적 판매 150만 개, 치즈폭탄라볶퀸은 출시 약 한 달 만에 30만 개 (GS25 발표, 신아일보). SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-12-20",
-    "metric": "한 달 만에 30만 개",
-    "embed_url": "https://www.youtube.com/shorts/tUOIQzGHvjM",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 편의점 치즈 떡볶이의 치즈 늘어나는 장면",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097098"
-     }
-    ],
-    "id": "kr-2026-12-23-c2",
-    "regulation": ""
-   },
-   {
-    "category": "뷰티",
-    "name_ko": "다이소 바다포도 시트팩",
-    "name_orig": "다이소 바다포도 시트팩 80매",
-    "price": "5,000원",
-    "why": "다이소에서 5,000원에 80매가 든 시트팩입니다. 한 사람당 2개로 구매를 제한할 만큼 재입고 때마다 빨리 팔린다고 합니다.",
-    "evidence_level": "indirect",
-    "evidence": "9월 말까지 160만 개 넘게 판매, 12월 초 재입고 알림 신청 50,575명 (아시아경제). SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-12-21",
-    "metric": "재입고 알림 5만 명",
-    "embed_url": "https://www.youtube.com/shorts/zhGB8rWBfAk",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 다이소에서 구하기 어려운 5,000원 팩 사용 장면",
-    "regulation": "화장품은 수출입 시 성분과 표시 규정 확인이 필요합니다.",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://view.asiae.co.kr/visual-news/article/2026122100133224569"
-     }
-    ],
-    "id": "kr-2026-12-24-d4"
-   },
-   {
-    "category": "케이크",
-    "name_ko": "성심당 딸기시루",
-    "name_orig": "성심당 딸기시루",
-    "price": "확인 못 함",
-    "why": "대전 성심당의 겨울 한정 딸기 케이크입니다. 최근 일주일 식품·외식 화제 1위로 꼽혔고, 2.3kg 큰 제품은 케익부띠끄 본점에서만 팝니다.",
-    "evidence_level": "indirect",
-    "evidence": "구매 후기 기준 결제까지 40분, 받기까지 20분 더 대기 (미디어펜). SNS 조회수나 언급량 수치는 기사에 없음",
-    "evidence_date": "2026-12-23",
-    "metric": "결제까지 40분 줄",
-    "embed_url": "https://www.youtube.com/watch?v=5IbkHoxVvVY",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국에서 케이크 하나 사려고 줄 서는 풍경과 딸기가 쏟아지는 단면",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.mediapen.com/news/view/1146838"
-     }
-    ],
-    "id": "kr-2026-12-24-d3",
-    "regulation": ""
-   },
-   {
-    "category": "캐릭터 굿즈",
-    "content_idea": "한국의 치이카와 줄 서기 현장과 굿즈 가격을 정리한 카드 게시물",
-    "evidence": "지그재그에서 치이카와 검색량 전년 대비 1850%, 거래액 4127% 증가. SNS 조회수 같은 직접 수치는 기사에 없음",
-    "evidence_date": "2026-12-13",
-    "evidence_level": "indirect",
-    "id": "kr-2026-12-22-b4",
-    "name_ko": "치이카와 굿즈 오픈런 (맥도날드 해피밀 피규어 등)",
-    "name_orig": "먼작귀, ちいかわ",
-    "price": "랏코 키링 정가 2만 7천 원, 되팔이 14만 원대 매물",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://biz.heraldcorp.com/article/10967678"
-     }
-    ],
-    "why": "9월 극장판 개봉 뒤 굿즈 줄 서기가 이어지고 있습니다. 용산 팝업에는 새벽 3시부터 기다린 사람이 있었고, 맥도날드 해피밀 피규어는 12월 10일과 17일에 나뉘어 나왔습니다.",
-    "metric": "검색량 +1850%",
-    "embed_url": "https://www.youtube.com/shorts/2wPcsvJLKFA",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다."
-   }
-  ]
- },
- {
-  "date": "2026-12-23",
-  "note": "직접 근거 1개, 간접 근거 4개입니다. 판매량과 검색량 기사는 SNS 조회수가 아니라서 간접 근거로 분류했습니다.",
-  "items": [
-   {
-    "category": "디저트",
-    "name_ko": "머랭롤",
-    "name_orig": "머랭롤 (CU 피스타치오, 라즈베리 요거트)",
-    "price": "CU 4,900원",
-    "why": "밀가루 반죽 대신 머랭 시트를 말아 만든 디저트입니다. 가로수길과 동대문 가게에 줄이 생겼고 CU가 12월 17일부터 편의점 제품으로 내놨습니다.",
-    "evidence_level": "indirect",
-    "evidence": "네이버 검색 관심도가 4일 만에 19에서 100으로 5배 넘게 올랐다는 보도(위키트리). SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-11-26 (CU 출시 기사 2026-12-13)",
-    "metric": "검색 관심도 4일 만에 5배",
-    "embed_url": "https://www.youtube.com/watch?v=c-hmSvuPQzM",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국에서 줄 서서 사는 머랭롤 단면을 자르는 장면과 편의점 버전 비교",
-    "sources": [
-     {
-      "label": "유행 기사",
-      "url": "https://www.wikitree.co.kr/articles/1177950"
-     },
-     {
-      "label": "CU 출시 기사",
-      "url": "https://viva100.com/article/20261213500170"
-     }
-    ],
-    "id": "kr-2026-12-23-c1",
-    "regulation": ""
-   },
-   {
-    "category": "편의점 간식",
-    "name_ko": "GS25 떡볶퀸 치즈폭탄라볶퀸",
-    "name_orig": "치즈폭탄라볶퀸",
-    "price": "확인 못 함",
-    "why": "구독자 65만 떡볶이 유튜버 떡볶퀸과 GS25가 함께 만든 시리즈입니다. 치즈가 늘어나는 모습 때문에 인증 영상이 많이 올라온다고 기사가 전합니다.",
-    "evidence_level": "indirect",
-    "evidence": "시리즈 누적 판매 150만 개, 치즈폭탄라볶퀸은 출시 약 한 달 만에 30만 개 (GS25 발표, 신아일보). SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-12-20",
-    "metric": "한 달 만에 30만 개",
-    "embed_url": "https://www.youtube.com/shorts/tUOIQzGHvjM",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 편의점 치즈 떡볶이의 치즈 늘어나는 장면",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097098"
-     }
-    ],
-    "id": "kr-2026-12-23-c2",
-    "regulation": ""
-   },
-   {
-    "category": "카페 메뉴",
-    "name_ko": "메가MGC커피 컵어묵탕",
-    "name_orig": "엠지씨네 컵어묵탕",
-    "price": "3,300원",
-    "why": "저가 커피 가게에서 파는 컵 어묵탕입니다. 삼진어묵과 함께 만들었고 12월 3일 전국 매장에 나왔습니다.",
-    "evidence_level": "indirect",
-    "evidence": "전국 출시 7일 만에 누적 18만 개 판매 (회사 발표, 한국경제). 온라인 후기가 이어졌다는 언급만 있고 SNS 수치는 없음",
-    "evidence_date": "2026-12-10",
-    "metric": "7일 만에 18만 개",
-    "content_idea": "한국 카페에서 커피 대신 어묵탕을 사 먹는 겨울 풍경",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.hankyung.com/article/202612100688g"
-     }
-    ],
-    "id": "kr-2026-12-23-c3",
-    "regulation": ""
-   },
-   {
-    "category": "의류",
-    "name_ko": "다이소 5,000원 니트",
-    "name_orig": "다이소 니트 상의, 니트 긴팔 티",
-    "price": "5,000원",
-    "why": "다이소가 5,000원 균일가로 내놓은 니트입니다. 여성용 상의는 검정과 아이보리 두 색입니다.",
-    "evidence_level": "indirect",
-    "evidence": "상품 페이지를 하루 6,000명 이상이 조회했다는 보도(위키트리). 품절 수량이나 SNS 조회수는 기사에 없음",
-    "evidence_date": "2026-12-15",
-    "metric": "하루 6,000명 조회",
-    "embed_url": "https://www.youtube.com/watch?v=WqVYqp800mE",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다.",
-    "content_idea": "한국 다이소에서 5,000원으로 사는 겨울 옷 입어 보기",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://www.wikitree.co.kr/articles/1183475"
-     }
-    ],
-    "id": "kr-2026-12-23-c4",
-    "regulation": ""
-   },
-   {
-    "category": "베이커리",
-    "name_ko": "호떡모찌 베이글 릴스",
-    "name_orig": "호떡모찌 베이글",
-    "price": "확인 못 함",
-    "why": "호떡모찌 베이글을 다룬 릴스가 12월 8~11일 게시분 분류 1위였습니다. 메가MGC커피도 같은 이름의 빵을 12월 10일 내놨지만 릴스 속 제품과 같은지는 확인하지 못했습니다.",
-    "evidence_level": "direct",
-    "evidence": "인스타그램 릴스 조회수 461,182회 (hypenow 분석 리포트, 패션 분류 1위로 표기). 계정과 릴스 주소는 확인 못 함",
-    "evidence_date": "2026-12-08~12-11 게시, 리포트 2026-12-18",
-    "metric": "릴스 조회 46만",
-    "content_idea": "호떡과 모찌를 합친 한국식 베이글을 반으로 가르는 장면",
-    "sources": [
-     {
-      "label": "분석 리포트",
-      "url": "https://www.hypenow.io/contents/2026-12-08_2026-12-11/analysis-report"
-     },
-     {
-      "label": "메가커피 기사",
-      "url": "https://www.hankyung.com/article/202612100688g"
-     }
-    ],
-    "id": "kr-2026-12-23-c5",
-    "regulation": ""
-   }
-  ]
- },
- {
-  "date": "2026-12-22",
-  "items": [
-   {
-    "category": "패션 소품",
-    "content_idea": "한국 사람들이 줄 서서 사는 1만 원 스카프 6장을 펼쳐 보여 주는 릴스",
-    "evidence": "관련 인스타그램 릴스 조회수 130만~412만 회 (헤럴드경제 보도)",
-    "evidence_date": "2026-12-13",
-    "evidence_level": "direct",
-    "id": "kr-2026-12-22-b1",
-    "name_ko": "남대문 스카프 6장에 1만 원",
-    "name_orig": "남대문시장 한양사",
-    "price": "6장 1만 원",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://biz.heraldcorp.com/article/10967678"
-     }
-    ],
-    "why": "남대문시장 스카프 가게 영상이 인스타그램에서 퍼지면서 줄을 서서 사는 물건이 됐다고 기사가 전합니다.",
-    "metric": "릴스 조회 130만~412만",
-    "embed_url": "https://www.youtube.com/shorts/t4xxNIXy6UQ",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "간식",
-    "content_idea": "한국에서 유행하는 젤리 얼려 먹기를 직접 해 보는 짧은 영상",
-    "evidence": "인스타그램 릴스 1편 조회 453,748회. 릴스 1편의 수치라 넓은 유행인지는 확인 못 함",
-    "evidence_date": "2026-12-12 게시, 12-18 집계",
-    "evidence_level": "direct",
-    "id": "kr-2026-12-22-b2",
-    "name_ko": "하리보 파스타바스타 젤리 얼려 먹기",
-    "name_orig": "하리보 파스타바스타",
-    "price": "확인 못 함",
-    "regulation": "식품은 대만 반입·판매 규정 확인이 필요합니다. 세부 규정은 확인하지 않았습니다.",
-    "sources": [
-     {
-      "label": "릴스 분석 리포트",
-      "url": "https://www.hypenow.io/contents/2026-12-12_2026-12-15/analysis-report"
-     }
-    ],
-    "why": "새로 나온 하리보 젤리를 얼려 먹는 리뷰 릴스가 12월 12일 게시분 음식 분야 1위였습니다.",
-    "embed_url": "https://www.instagram.com/reel/Dg2V72aRn2V/",
-    "metric": "릴스 조회 45만"
-   },
-   {
-    "category": "완구",
-    "content_idea": "손에서 놓기 힘든 장난감이라는 한 줄과 함께 만지는 장면만 보여 주는 영상",
-    "evidence": "인스타그램 릴스 1편 조회 443,532회. 릴스 1편의 수치라 넓은 유행인지는 확인 못 함",
-    "evidence_date": "2026-12-12 게시, 12-18 집계",
-    "evidence_level": "direct",
-    "id": "kr-2026-12-22-b3",
-    "name_ko": "탱글 피젯 토이",
-    "name_orig": "Tangle fidget toy",
-    "price": "확인 못 함",
-    "regulation": "어린이용으로 팔면 안전 확인 대상일 수 있습니다. 세부 규정은 확인하지 않았습니다.",
-    "sources": [
-     {
-      "label": "릴스 분석 리포트",
-      "url": "https://www.hypenow.io/contents/2026-12-12_2026-12-15/analysis-report"
-     }
-    ],
-    "why": "손으로 꼬고 푸는 피젯 토이를 보여 주는 릴스가 12월 12일 게시분 홈·리빙 분야 3위였습니다.",
-    "embed_url": "https://www.instagram.com/reel/Dg2W4GRSg9G/",
-    "metric": "릴스 조회 44만"
-   },
-   {
-    "category": "캐릭터 굿즈",
-    "content_idea": "한국의 치이카와 줄 서기 현장과 굿즈 가격을 정리한 카드 게시물",
-    "evidence": "지그재그에서 치이카와 검색량 전년 대비 1850%, 거래액 4127% 증가. SNS 조회수 같은 직접 수치는 기사에 없음",
-    "evidence_date": "2026-12-13",
-    "evidence_level": "indirect",
-    "id": "kr-2026-12-22-b4",
-    "name_ko": "치이카와 굿즈 오픈런 (맥도날드 해피밀 피규어 등)",
-    "name_orig": "먼작귀, ちいかわ",
-    "price": "랏코 키링 정가 2만 7천 원, 되팔이 14만 원대 매물",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://biz.heraldcorp.com/article/10967678"
-     }
-    ],
-    "why": "9월 극장판 개봉 뒤 굿즈 줄 서기가 이어지고 있습니다. 용산 팝업에는 새벽 3시부터 기다린 사람이 있었고, 맥도날드 해피밀 피규어는 12월 10일과 17일에 나뉘어 나왔습니다.",
-    "metric": "검색량 +1850%",
-    "embed_url": "https://www.youtube.com/shorts/2wPcsvJLKFA",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다."
-   },
-   {
-    "category": "컵·텀블러",
-    "content_idea": "한국 스타벅스 한정 컵 실물과 구하는 방법 소개",
-    "evidence": "스레드에 자기 앞에서 품절됐다는 글이 올라왔다고 기사가 전함. 조회수나 게시물 수는 없음",
-    "evidence_date": "2026-12-13",
-    "evidence_level": "indirect",
-    "id": "kr-2026-12-22-b5",
-    "name_ko": "스타벅스 헬로키티 리유저블 컵",
-    "name_orig": "스타벅스 코리아",
-    "price": "개당 1만~2만 원대",
-    "regulation": "",
-    "sources": [
-     {
-      "label": "기사 보기",
-      "url": "https://biz.heraldcorp.com/article/10967678"
-     }
-    ],
-    "why": "매장에서 바로 품절되는 굿즈로 기사에 소개됐습니다.",
-    "metric": "품절 보도",
-    "embed_url": "https://www.youtube.com/shorts/laagFWQsmbY",
-    "embed_note": "유튜브 검색으로 찾은 관련 영상입니다. 조회수와 게시일은 확인하지 못했습니다."
-   }
-  ],
-  "note": "오늘 한국 카드는 SNS 수치가 기사나 분석 리포트에 적힌 것만 골랐습니다."
- }
+    "note": "오늘 한국 카드는 SNS 수치가 기사나 분석 리포트에 적힌 것만 골랐습니다."
+  }
 ]
