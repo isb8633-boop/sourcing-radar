@@ -103,7 +103,7 @@
     $("btn-start").hidden=false;
     var d=0,n=0;today.items.forEach(function(it){if(it.evidence_level==="direct")d++;else n++});
     var s=$("summary");s.textContent="";
-    s.appendChild(el("b",null,"최근 1주일 TOP "+today.items.length));
+    s.appendChild(el("b",null,"오늘 새로 뜨는 것 "+today.items.length+"개"));
     s.appendChild(document.createTextNode(" · SNS 직접 근거 "+d+"개, 간접 근거 "+n+"개"));
     if(today.note){var nt=el("li","lnote",today.note);rank.appendChild(nt)}
     var cats=[];today.items.forEach(function(it){if(it.category&&cats.indexOf(it.category)<0)cats.push(it.category)});
@@ -236,7 +236,7 @@
     var deck=$("deck");
     var likes=today.items.filter(function(it){return picks[it.id]&&picks[it.id].decision==="like"}).length;
     var p=el("div","panel");
-    p.appendChild(el("h2",null,"TOP "+today.items.length+"을 모두 봤습니다"));
+    p.appendChild(el("h2",null,"오늘 "+today.items.length+"개를 모두 봤습니다"));
     p.appendChild(el("p",null,"관심 "+likes+"개를 골랐습니다. 내일 아침에 새 카드가 올라옵니다."));
     if(today.note)p.appendChild(el("p","small",today.note));
     var b=el("button","btn","관심 목록 보기");b.type="button";b.addEventListener("click",function(){show("saved")});p.appendChild(b);
